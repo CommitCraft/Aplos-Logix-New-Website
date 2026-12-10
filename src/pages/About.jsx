@@ -146,10 +146,10 @@ export default function About() {
                 The Platform Architecture
               </span>
               <h2 className="mt-3 text-3xl font-black text-blue-950 sm:text-4xl">
-                The AI-Native SDLC &amp; IIoT Platform for Every Team
+                Unified IIoT, Quality &amp; Execution Platform for Every Plant Team
               </h2>
               <p className="mt-2 text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">
-                Measure and improve your developer productivity, software quality, shop floor automation, and team velocity.
+                Connect PLCs, automated test benches, energy meters, and shop-floor operators into one real-time manufacturing intelligence layer.
               </p>
             </div>
 

@@ -21,6 +21,7 @@ export const digiqaModules = [
   icon: ChartNoAxesCombined,
   title: "EMS Dashboard",
   text: "Track energy consumption, demand and power parameters with real-time trends and alerts.",
+  preview: "Load 142 kW • PF 0.98 • Peak Alert Active",
 },  { icon: ClipboardCheck, title: "QMS Suite", text: "Manage audits, quality plans, inspection records, NCR/CAPA workflows and compliance status.", preview: "Open NCR 18 • CAPA 7 • Compliance 98.2%" },
   { icon: Gauge, title: "OEE Dashboard", text: "Track OEE by line, machine and shift with availability, performance and quality breakdown.", preview: "OEE 92.1 • A 96.8 • P 91.6 • Q 98.2" },
   { icon: TimerReset, title: "Downtime Monitoring", text: "Capture planned and unplanned downtime with reason codes, owners and root-cause visibility.", preview: "Events 128 • Open 22 • MTTR 12 min" },

@@ -31,7 +31,7 @@ export const homeHero = {
   title: "Industrial Quality, Production & Live Factory Intelligence",
   description:
     "Aplos Logix connects machines, test stations, operators and production data into one intelligent platform for quality, OEE, downtime, traceability, live visibility and automated reporting.",
-  services: ["EMS & QMS", "OEE & Downtime", "Autometic Label Printing", "Safety & Performance Tests", "Live Data", "Daily Reports"],
+  services: ["EMS & QMS", "OEE & Downtime", "Automatic Label Printing", "Safety & Performance Tests", "Live Data", "Daily Reports"],
   factoryVideo: new URL("../assets/video/homepage_banner.mp4", import.meta.url).href,
   factoryImageMobile: new URL("../assets/video/banner_img.webp", import.meta.url).href,
 };
@@ -54,7 +54,7 @@ export const quickHighlights = [
   { icon: Gauge,           value: "OEE",   label: "Performance monitoring" },
   { icon: TimerReset,      value: "DOWN",  label: "Downtime control" },
   { icon: FileSpreadsheet, value: "AUTO",  label: "Daily reports" },
-  { icon: QrCode,          value: "LABEL", label: "Autometic Label Printing" },
+  { icon: QrCode,          value: "LABEL", label: "Automatic Label Printing" },
   { icon: Boxes,           value: "TRACE", label: "End-to-end genealogy" },
 ];
 
@@ -69,7 +69,7 @@ export const solutionModules = [
     title: "Manufacturing Execution",
     description:
       "Real-time production tracking, work order management and shop-floor control from a single pane of glass.",
-    to: "/solutions",
+    to: "/solutions#solutions-grid",
     ctaLabel: "Explore MES Solutions",
     features: [
       "Work Order Management",
@@ -149,7 +149,7 @@ export const solutionModules = [
     title: "Maintenance Management",
     description:
       "Schedule preventive maintenance, track breakdowns, manage work orders and reduce unplanned stoppages.",
-    to: "/solutions",
+    to: "/solutions#maintenance",
     ctaLabel: "Explore Maintenance SLA",
     features: [
       "Preventive Scheduling",

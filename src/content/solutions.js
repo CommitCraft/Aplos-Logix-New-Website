@@ -410,6 +410,7 @@ export const solutionCards = [
     badge: "Energy",
     category: "energy",
     status: "Active Monitoring",
+    to: "/solutions#ems",
     features: ["kWh & Peak Demand Tracking", "Power Factor & Voltage Logging", "CO2 ESG Carbon Reports"]
   },
   {
@@ -419,7 +420,8 @@ export const solutionCards = [
     badge: "Quality",
     category: "quality",
     status: "ISO Compliant",
-    features: ["Digital Quality Checkpoints", "Defect Pareto & CAPA Action", "ISO Audit Trial Logging"]
+    to: "/digiqa",
+    features: ["Digital Quality Checkpoints", "Defect Pareto & CAPA Action", "ISO Audit Trail Logging"]
   },
   {
     icon: Gauge,
@@ -428,6 +430,7 @@ export const solutionCards = [
     badge: "OEE & Losses",
     category: "oee",
     status: "Live OEE Engine",
+    to: "/solutions#oee",
     features: ["Availability, Performance & Quality", "Real-Time Downtime Capture", "Multi-Plant OEE Benchmarking"]
   },
   {
@@ -437,15 +440,17 @@ export const solutionCards = [
     badge: "Downtime",
     category: "oee",
     status: "Auto Classification",
+    to: "/solutions#oee",
     features: ["Stop Reason Categorization", "Micro-Stoppage Tracking", "Pareto Downtime Analytics"]
   },
   {
     icon: QrCode,
-    title: "Label Printing",
-    text: "Print accurate product, rating plate, QR and MRP labels directly from production data.",
+    title: "Automatic Label Printing",
+    text: "Print accurate product, rating plate, QR, XML batch and MRP labels directly from validated production data.",
     badge: "Traceability",
     category: "quality",
     status: "Auto Print Engine",
+    to: "/case-studies",
     features: ["QR & Barcode Generation", "Rating Plate & MRP Print", "Zebra / SATO Printer Interfacing"]
   },
   {
@@ -455,6 +460,7 @@ export const solutionCards = [
     badge: "Reporting",
     category: "energy",
     status: "Automated PDF/Excel",
+    to: "/solutions#shiftsandjobsallocation",
     features: ["Shift End Report Dispatch", "LAN Excel Data Export", "Management Summary KPI Mail"]
   },
   {
@@ -464,6 +470,7 @@ export const solutionCards = [
     badge: "Live Streams",
     category: "energy",
     status: "1 KHz Data Stream",
+    to: "/solutions#machinemonitoring",
     features: ["High-Frequency Sensor Logging", "Live Gauge Widgets", "Vibration & Temp Streaming"]
   },
   {
@@ -473,6 +480,7 @@ export const solutionCards = [
     badge: "Alerts",
     category: "oee",
     status: "WhatsApp/SMS Live",
+    to: "/solutions#andon",
     features: ["WhatsApp & SMS Instant Alerts", "Shop Floor ANDON TV Display", "Multi-Tier Escalation Matrix"]
   },
   {
@@ -482,6 +490,7 @@ export const solutionCards = [
     badge: "Testing",
     category: "quality",
     status: "EOL Safety Gate",
+    to: "/test-rig",
     features: ["HV Insulation & Safety Test", "RPM & Runout Validation", "Pass/Fail Serial Pass Gate"]
   },
 ];

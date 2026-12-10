@@ -117,26 +117,42 @@ export default function Solutions() {
   useEffect(() => {
     const rawHash = location.hash.replace("#", "").toLowerCase();
     if (rawHash) {
-      let targetModuleId = "";
-      if (rawHash === "oee") targetModuleId = "oeemonitoring";
-      else if (rawHash === "ems") targetModuleId = "energymonitoring";
-      else if (rawHash === "qms") targetModuleId = "qualitymonitoring";
-      else if (rawHash === "andon") targetModuleId = "linemonitoring";
-      else targetModuleId = rawHash;
+      const hashMap = {
+        oee: "overallequipmenteffectiveness",
+        ems: "energyandsustainability",
+        qms: "qualityanalysis",
+        andon: "productionlinemonitoring",
+        maintenance: "maintenanceandsla",
+        cmms: "maintenanceandsla",
+        machines: "machinemonitoring",
+        utilities: "utilitiesmonitoring",
+        safety: "safetyandcontrol",
+        traceability: "assetandinventorytracking",
+        "label-printing": "qualityanalysis",
+      };
 
+      const targetModuleId = hashMap[rawHash] || rawHash;
       const found = holisticModules.find((m) => m.id === targetModuleId);
       if (found) {
         setActiveModuleId(found.id);
       }
 
+      const targetElemId =
+        rawHash === "label-printing" || rawHash === "solutions-grid"
+          ? "solutions-grid"
+          : found
+            ? "holistic-mastery"
+            : rawHash;
+
       setTimeout(() => {
-        const elem = document.getElementById("holistic-mastery") || document.getElementById("solutions-grid");
+        const elem =
+          document.getElementById(targetElemId) ||
+          document.getElementById("holistic-mastery") ||
+          document.getElementById("solutions-grid");
         if (elem) {
           elem.scrollIntoView({ behavior: "smooth" });
         }
       }, 100);
-    } else {
-      window.scrollTo(0, 0);
     }
   }, [location]);
 
@@ -808,10 +824,13 @@ export default function Solutions() {
                     )}
                   </div>
 
-                  <div className={`mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-black ${theme.link}`}>
+                  <Link
+                    to={card.to || "/contact"}
+                    className={`mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-black ${theme.link}`}
+                  >
                     <span>Explore Module Details</span>
                     <ArrowRight size={14} className="transition group-hover:translate-x-1.5" />
-                  </div>
+                  </Link>
                 </div>
               );
             })}

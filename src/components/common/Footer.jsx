@@ -1,4 +1,4 @@
-import { ChevronRight, Linkedin, Mail, MapPin, Phone, Youtube } from "lucide-react";
+import { ChevronRight, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { footerColumns, company } from "../../content/site";
@@ -20,24 +20,31 @@ export default function Footer() {
             Aplos Logix delivers IIoT, digital quality, smart automation and production intelligence solutions for connected Industry 4.0 manufacturing.
           </p>
 
-          {/* Social Badges */}
+          {/* Social & Direct Contact */}
           <div className="mt-6 flex gap-3">
-            {[
-              { icon: Linkedin, href: "#", label: "LinkedIn" },
-              { icon: Youtube, href: "#", label: "YouTube" },
-            ].map((soc) => {
-              const Icon = soc.icon;
-              return (
-                <a
-                  key={soc.label}
-                  href={soc.href}
-                  aria-label={soc.label}
-                  className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-slate-200 transition hover:bg-orange-600 hover:text-white"
-                >
-                  <Icon size={16} />
-                </a>
-              );
-            })}
+            <a
+              href="https://www.linkedin.com/company/aplos-logix"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Aplos Logix on LinkedIn"
+              className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-slate-200 transition hover:bg-orange-600 hover:text-white"
+            >
+              <Linkedin size={16} />
+            </a>
+            <a
+              href={`mailto:${emails[0]}`}
+              aria-label="Email Aplos Logix"
+              className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-slate-200 transition hover:bg-orange-600 hover:text-white"
+            >
+              <Mail size={16} />
+            </a>
+            <a
+              href={`tel:${uniquePhones[0].replace(/\s/g, "")}`}
+              aria-label="Call Aplos Logix"
+              className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-slate-200 transition hover:bg-orange-600 hover:text-white"
+            >
+              <Phone size={16} />
+            </a>
           </div>
 
           {/* Direct Support Box */}

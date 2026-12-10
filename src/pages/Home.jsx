@@ -136,6 +136,7 @@ export default function Home() {
               {/* Desktop/tablet: video */}
               <video
                 src={homeHero.factoryVideo}
+                poster={homeHero.factoryImageMobile}
                 autoPlay muted loop playsInline
                 className="hidden md:block h-full max-h-[560px] w-full object-cover"
                 aria-label="Connected industrial factory"
@@ -498,6 +499,8 @@ export default function Home() {
                       <img
                         src={ind.image}
                         alt={ind.industry}
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-cover opacity-85 transition-transform duration-500 group-hover:scale-110"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent" />
@@ -697,7 +700,7 @@ export default function Home() {
                         />
                         {/* Trend line */}
                         <polyline
-                          points="10,38 30,29 50,32 70,25 90,20 L110,22 L130,15 L150,12 L170,10 L190,8"
+                          points="10,38 30,29 50,32 70,25 90,20 110,22 130,15 150,12 170,10 190,8"
                           fill="none"
                           stroke="#34d399"
                           strokeWidth="2"

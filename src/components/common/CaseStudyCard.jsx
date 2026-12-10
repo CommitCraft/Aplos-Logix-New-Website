@@ -5,7 +5,7 @@ export default function CaseStudyCard({ item, featured = false }) {
     <article className={`overflow-hidden rounded-3xl border border-slate-200 bg-white ${featured ? "shadow-xl shadow-blue-950/5" : ""}`}>
       <div className={`grid ${featured ? "lg:grid-cols-[0.92fr_1.08fr]" : ""}`}>
         <div className="relative min-h-72 overflow-hidden">
-          <img src={item.image} alt={item.title} className="absolute inset-0 h-full w-full object-cover" />
+          <img src={item.image} alt={item.title} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-blue-950/55 via-transparent to-transparent" />
           <div className="absolute bottom-5 left-5 right-5 flex flex-wrap gap-2">
             {item.modules.slice(0, 4).map((module) => (

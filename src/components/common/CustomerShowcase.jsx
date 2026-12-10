@@ -1,5 +1,5 @@
-import { useState, useEffect } from "react";
-import { Check, ChevronLeft, ChevronRight, Pause, Play, Sparkles } from "lucide-react";
+import { useState } from "react";
+import { Check, Pause, Play } from "lucide-react";
 
 import {
   customerSection,
@@ -11,34 +11,13 @@ import Container from "./Container";
 import SectionHeading from "./SectionHeading";
 
 export default function CustomerShowcase({ compact = false }) {
-  const [currentSlide, setCurrentSlide] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
-
-  // Group customer logos into slides of 6 for interactive paginated slider
-  const itemsPerPage = 6;
-  const totalSlides = Math.ceil(customers.length / itemsPerPage);
-
-  const nextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % totalSlides);
-  };
-
-  const prevSlide = () => {
-    setCurrentSlide((prev) => (prev - 1 + totalSlides) % totalSlides);
-  };
-
-  // Auto-advance slider every 4 seconds when playing
-  useEffect(() => {
-    if (!isPlaying) return;
-    const interval = setInterval(() => {
-      nextSlide();
-    }, 4000);
-    return () => clearInterval(interval);
-  }, [isPlaying, totalSlides]);
 
   // Split customers into two halves for dual-row marquee
   const halfLength = Math.ceil(customers.length / 2);
   const row1Customers = customers.slice(0, halfLength);
   const row2Customers = customers.slice(halfLength);
+  const trackStyle = { animationPlayState: isPlaying ? "running" : "paused" };
 
   return (
     <section
@@ -76,7 +55,7 @@ export default function CustomerShowcase({ compact = false }) {
               <div className="pointer-events-none absolute left-0 top-0 bottom-0 z-10 w-16 bg-gradient-to-r from-white to-transparent" />
               <div className="pointer-events-none absolute right-0 top-0 bottom-0 z-10 w-16 bg-gradient-to-l from-white to-transparent" />
 
-              <div className="marquee-track flex items-center gap-6">
+              <div className="marquee-track flex items-center gap-6" style={trackStyle}>
                 {[...row1Customers, ...row1Customers, ...row1Customers].map((customer, idx) => (
                   <div
                     key={`${customer.name}-r1-${idx}`}
@@ -86,6 +65,7 @@ export default function CustomerShowcase({ compact = false }) {
                       src={customer.logo}
                       alt={`${customer.name} logo`}
                       loading="lazy"
+                      decoding="async"
                       className="h-12 w-full max-w-[130px] object-contain transition duration-300 group-hover:scale-110"
                     />
                   </div>
@@ -98,7 +78,7 @@ export default function CustomerShowcase({ compact = false }) {
               <div className="pointer-events-none absolute left-0 top-0 bottom-0 z-10 w-16 bg-gradient-to-r from-white to-transparent" />
               <div className="pointer-events-none absolute right-0 top-0 bottom-0 z-10 w-16 bg-gradient-to-l from-white to-transparent" />
 
-              <div className="marquee-track-reverse flex items-center gap-6">
+              <div className="marquee-track-reverse flex items-center gap-6" style={trackStyle}>
                 {[...row2Customers, ...row2Customers, ...row2Customers].map((customer, idx) => (
                   <div
                     key={`${customer.name}-r2-${idx}`}
@@ -108,6 +88,7 @@ export default function CustomerShowcase({ compact = false }) {
                       src={customer.logo}
                       alt={`${customer.name} logo`}
                       loading="lazy"
+                      decoding="async"
                       className="h-12 w-full max-w-[130px] object-contain transition duration-300 group-hover:scale-110"
                     />
                   </div>
@@ -117,54 +98,21 @@ export default function CustomerShowcase({ compact = false }) {
           </div>
 
           {/* ══════════════════════════════════════
-              § 2 — INTERACTIVE PAGINATED CAROUSEL CONTROLS
+              § 2 — MARQUEE PLAY / PAUSE CONTROL
           ══════════════════════════════════════ */}
-          <div className="mt-8 flex items-center justify-between border-t border-slate-200 pt-6">
-            <div className="flex items-center gap-2">
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-5">
+            <div className="flex items-center gap-3">
               <button
+                type="button"
                 onClick={() => setIsPlaying(!isPlaying)}
-                className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 shadow-xs hover:bg-slate-100 transition"
+                className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-bold text-slate-700 shadow-xs hover:bg-slate-100 transition"
               >
                 {isPlaying ? <Pause size={13} className="text-orange-500" /> : <Play size={13} className="text-emerald-500" />}
-                <span>{isPlaying ? "Pause Auto-Slide" : "Play Auto-Slide"}</span>
+                <span>{isPlaying ? "Pause Logos" : "Play Logos"}</span>
               </button>
-              <span className="text-xs text-slate-500 font-medium hidden sm:inline-block">
-                Hover logos to inspect
+              <span className="text-xs text-slate-500 font-medium">
+                {customers.length}+ industrial &amp; manufacturing deployments across India
               </span>
-            </div>
-
-            {/* Slider Dots */}
-            <div className="flex items-center gap-1.5">
-              {Array.from({ length: totalSlides }).map((_, idx) => (
-                <button
-                  key={idx}
-                  onClick={() => setCurrentSlide(idx)}
-                  className={`h-2.5 rounded-full transition-all duration-300 ${
-                    currentSlide === idx
-                      ? "w-8 bg-orange-500 shadow-sm"
-                      : "w-2.5 bg-slate-300 hover:bg-slate-400"
-                  }`}
-                  aria-label={`Go to slide ${idx + 1}`}
-                />
-              ))}
-            </div>
-
-            {/* Prev / Next Arrow Buttons */}
-            <div className="flex items-center gap-2">
-              <button
-                onClick={prevSlide}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-xs transition hover:bg-blue-950 hover:text-white hover:border-blue-950"
-                aria-label="Previous slide"
-              >
-                <ChevronLeft size={18} />
-              </button>
-              <button
-                onClick={nextSlide}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-xs transition hover:bg-blue-950 hover:text-white hover:border-blue-950"
-                aria-label="Next slide"
-              >
-                <ChevronRight size={18} />
-              </button>
             </div>
           </div>
 

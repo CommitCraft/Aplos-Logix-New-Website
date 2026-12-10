@@ -24,8 +24,8 @@ export default function AppRoutes() {
         <Route path="technology" element={<Technology />} />
         <Route path="case-studies" element={<CaseStudies />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
-      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }
