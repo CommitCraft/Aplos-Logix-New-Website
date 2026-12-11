@@ -1,8 +1,7 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
-  Check,
   ChevronRight,
   Cpu,
   Quote,
@@ -16,9 +15,9 @@ import Container from "../components/common/Container";
 import CTASection from "../components/common/CTASection";
 import CustomerShowcase from "../components/common/CustomerShowcase";
 import DashboardMockup from "../components/common/DashboardMockup";
+import HeroMagicSlider from "../components/common/HeroMagicSlider";
 
 import {
-  homeHero,
   animatedStats,
   solutionModules,
   platformFeatures,
@@ -42,36 +41,10 @@ const COLOR = {
   rose: { bar: "bg-rose-600", icon: "bg-rose-50 text-rose-700", dot: "bg-rose-600", ring: "ring-rose-100", badge: "bg-rose-50 text-rose-700" },
 };
 
-/* Word rotation hook */
-function useWordRotation(words, ms = 3000) {
-  const [idx, setIdx] = useState(0);
-  const [visible, setVisible] = useState(true);
-
-  useEffect(() => {
-    let timeoutId;
-    const t = setInterval(() => {
-      setVisible(false);
-      timeoutId = setTimeout(() => {
-        setIdx((i) => (i + 1) % words.length);
-        setVisible(true);
-      }, 320);
-    }, ms);
-    return () => {
-      clearInterval(t);
-      clearTimeout(timeoutId);
-    };
-  }, [words, ms]);
-
-  return { word: words[idx], visible };
-}
-
-const HERO_WORDS = ["Quality", "Efficiency", "Automation", "Visibility"];
-
 /* ═══════════════════════════════════════════
    HOME PAGE
 ═══════════════════════════════════════════ */
 export default function Home() {
-  const { word, visible } = useWordRotation(HERO_WORDS);
   const [activeTab, setActiveTab] = useState("machine-monitoring");
   const activeFeature = platformFeatures.find((f) => f.id === activeTab) || platformFeatures[0];
   const [activeSubIndex, setActiveSubIndex] = useState(0);
@@ -81,116 +54,26 @@ export default function Home() {
     <main className="overflow-hidden">
 
       {/* ══════════════════════════════════════
-          § 1 — HERO
+          § 1 — HERO (MAGIC SLIDER CYAN + CUSTOMER MARQUEE)
       ══════════════════════════════════════ */}
-      <section className="relative overflow-hidden bg-[#04264c] aplos-grid">
-        <Container className="relative z-10 grid gap-6 py-4 lg:grid-cols-[54%_46%] lg:items-center lg:gap-8 lg:py-4 xl:py-6">
-
-          {/* LEFT — headline + CTA */}
-          <div className="flex flex-col gap-2.5 lg:gap-3 animate-fade-in-left">
-            {/* Eyebrow */}
-            <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-0.5 text-[10px] font-bold uppercase tracking-widest text-orange-400">
-              DigiQA • EMS • QMS • IIoT Platform
-            </span>
-
-            {/* Headline with rotating word */}
-            <h1 className="text-[1.65rem] font-black leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[2.35rem] xl:text-[2.95rem]">
-              <span className="block whitespace-nowrap">
-                Industrial{" "}
-                <span
-                  className={`inline-block text-orange-400 transition-all duration-300 ${
-                    visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-1.5"
-                  }`}
-                >
-                  {word}
-                </span>
-              </span>
-              <span className="block">&amp; Factory Intelligence</span>
-            </h1>
-
-            <p className="max-w-lg text-[13px] leading-5 text-blue-100/80 sm:text-sm sm:leading-5.5">
-              {homeHero.description}
-            </p>
-
-            {/* CTA row */}
-            <div className="flex flex-wrap gap-2.5 pt-0.5">
-              <ButtonLink to="/solutions" arrow className="px-4 py-2 text-xs sm:text-sm">
-                Explore Platform
-              </ButtonLink>
-              <Link
-                to="/contact"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-4 py-2 text-xs sm:text-sm font-bold text-white transition hover:bg-white/20"
-              >
-                Book a Demo <ChevronRight size={15} />
-              </Link>
-            </div>
-
-            {/* Service pills */}
-            <div className="flex flex-wrap gap-1.5 pt-0.5">
-              {homeHero.services.map((s) => (
-                <span
-                  key={s}
-                  className="flex items-center gap-1.5 rounded-full border border-white/15 bg-white/8 px-2.5 py-0.5 text-[10.5px] font-semibold text-blue-100 backdrop-blur"
-                >
-                  <Check size={10} className="text-orange-400 shrink-0" />
-                  {s}
-                </span>
-              ))}
-            </div>
-          </div>
-
-          {/* RIGHT — video / image + floating badges */}
-          <div className="relative animate-fade-in-up delay-200 lg:px-2">
-            <div className="relative overflow-hidden rounded-3xl shadow-2xl shadow-black/50 ring-1 ring-white/10">
-              {/* Desktop/tablet: video */}
-              <video
-                src={homeHero.factoryVideo}
-                poster={homeHero.factoryImageMobile}
-                autoPlay muted loop playsInline
-                className="hidden md:block w-full h-[270px] lg:h-[290px] xl:h-[345px] object-cover"
-                aria-label="Connected industrial factory"
-              />
-              {/* Mobile: webp image */}
-              <img
-                src={homeHero.factoryImageMobile}
-                alt="Connected industrial factory"
-                className="block md:hidden w-full max-h-[260px] object-cover"
-              />
-              {/* Gradient overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#04264c]/55 via-transparent to-transparent pointer-events-none" />
-            </div>
-
-            {/* Floating OEE badge */}
-            <div className="absolute -bottom-2.5 -left-2 lg:-left-2 glass-card rounded-2xl px-3 py-2 shadow-xl animate-float">
-              <p className="text-[9px] font-bold uppercase tracking-widest text-orange-400">OEE Live</p>
-              <p className="mt-0.5 text-xl font-black text-white">92.4%</p>
-              <p className="text-[10px] text-blue-200">↑ +2.1% vs last shift</p>
-            </div>
-
-            {/* Floating machines badge */}
-            <div className="absolute -top-2.5 -right-2 lg:-right-2 glass-card rounded-2xl px-3 py-2 shadow-xl">
-              <p className="text-[9px] font-bold uppercase tracking-widest text-emerald-400">Machines Active</p>
-              <p className="mt-0.5 text-xl font-black text-white">128</p>
-              <p className="text-[10px] text-blue-200">of 134 total online</p>
-            </div>
-          </div>
-        </Container>
+      <section className="relative overflow-hidden bg-[#021329]">
+        <HeroMagicSlider />
 
         {/* HERO BOTTOM CUSTOMER MARQUEE STRIP */}
-        <div className="relative z-10 border-t border-white/10 bg-[#031d3b]/85 backdrop-blur-md">
+        <div className="relative z-10 border-t border-cyan-400/20 bg-[#021329]/95 backdrop-blur-md">
           <Container className="py-2 lg:py-2.5">
             <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-              <p className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-orange-400">
+              <p className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-cyan-400">
                 Trusted by {customers.length}+ Leading Manufacturing &amp; Industrial Brands
               </p>
-              <span className="text-[10.5px] font-semibold text-blue-200/80 hidden sm:inline">
+              <span className="text-[10.5px] font-semibold text-slate-300/80 hidden sm:inline">
                 Proven across appliances, EV, automotive &amp; discrete factories
               </span>
             </div>
 
             <div className="marquee-wrapper relative">
-              <div className="pointer-events-none absolute left-0 top-0 bottom-0 z-10 w-10 bg-gradient-to-r from-[#031d3b] to-transparent" />
-              <div className="pointer-events-none absolute right-0 top-0 bottom-0 z-10 w-10 bg-gradient-to-l from-[#031d3b] to-transparent" />
+              <div className="pointer-events-none absolute left-0 top-0 bottom-0 z-10 w-10 bg-gradient-to-r from-[#021329] to-transparent" />
+              <div className="pointer-events-none absolute right-0 top-0 bottom-0 z-10 w-10 bg-gradient-to-l from-[#021329] to-transparent" />
 
               <div className="marquee-track flex items-center gap-3">
                 {[...customers, ...customers].map((c, idx) => (

@@ -156,6 +156,32 @@ button, a { -webkit-tap-highlight-color: transparent; }
   border-radius: 2px;
 }
 
+@keyframes magicReveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes magicProgress {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+
+.magic-reveal {
+  animation: magicReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.magic-progress-bar {
+  animation: magicProgress 6s linear forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;
