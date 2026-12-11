@@ -140,47 +140,17 @@ function TensionPulleyAssembly() {
   );
 }
 
-function TrustPointsGrid({ className = "mt-10" }) {
-  return (
-    <div className={`${className} rounded-3xl border border-blue-100 bg-white p-6 shadow-sm lg:p-8`}>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {customerTrustPoints.map((item) => (
-          <div
-            key={item}
-            className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-slate-50/80 p-3"
-          >
-            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white shadow-xs">
-              <Check size={16} strokeWidth={3} />
-            </span>
-            <span className="text-xs font-bold leading-snug text-slate-800">{item}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-export default function CustomerShowcase({ compact = false, variant = "default" }) {
+export default function CustomerShowcase({ compact = false }) {
   const [isPaused, setIsPaused] = useState(false);
-
-  if (variant === "trust-only") {
-    return <TrustPointsGrid className="mt-12" />;
-  }
-
-  const isHero = variant === "hero";
 
   return (
     <section
-      className={
-        isHero
-          ? "relative z-10 overflow-hidden border-t border-cyan-400/20 bg-[#021329]/95 py-3 lg:py-3.5"
-          : `relative overflow-hidden ${
-              compact ? "py-12" : "bg-slate-50 py-16 lg:py-24 border-y border-slate-200"
-            }`
-      }
+      className={`relative overflow-hidden ${
+        compact ? "py-12" : "bg-slate-50 py-16 lg:py-24 border-y border-slate-200"
+      }`}
     >
       {/* Decorative ambient background */}
-      {!compact && !isHero && (
+      {!compact && (
         <>
           <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-blue-100/50 blur-3xl" />
           <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-orange-100/40 blur-3xl" />
@@ -190,42 +160,21 @@ export default function CustomerShowcase({ compact = false, variant = "default" 
       <Container>
         <div className="relative">
           {/* Section Heading */}
-          {isHero ? (
-            <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-2.5">
-                <span className="rounded-full border border-cyan-400/35 bg-cyan-400/10 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-[0.18em] text-cyan-300">
-                  {customerSection.eyebrow}
-                </span>
-                <h2 className="text-sm sm:text-base font-black tracking-tight text-white">
-                  {customerSection.title}{" "}
-                  <span className="text-orange-400">{customerSection.highlight}</span>
-                </h2>
-              </div>
-              <span className="hidden md:inline text-[11px] font-semibold text-slate-300/85">
-                Proven across appliances, EV, automotive &amp; discrete factories
-              </span>
-            </div>
-          ) : (
-            <div className="mx-auto max-w-3xl text-center">
-              <SectionHeading
-                eyebrow={customerSection.eyebrow}
-                title={customerSection.title}
-                highlight={customerSection.highlight}
-                description={customerSection.description}
-                center
-              />
-            </div>
-          )}
+          <div className="mx-auto max-w-3xl text-center">
+            <SectionHeading
+              eyebrow={customerSection.eyebrow}
+              title={customerSection.title}
+              highlight={customerSection.highlight}
+              description={customerSection.description}
+              center
+            />
+          </div>
 
           {/* ══════════════════════════════════════
               § 1 — INDUSTRIAL WIRE-PULLING CONVEYOR SYSTEM
           ══════════════════════════════════════ */}
           <div
-            className={`conveyor-stage relative overflow-hidden bg-gradient-to-b from-slate-200/80 via-slate-50 to-slate-200/70 shadow-xl ${
-              isHero
-                ? "mt-1.5 rounded-2xl border border-cyan-400/35"
-                : "mt-10 rounded-3xl border-2 border-slate-300/90"
-            }`}
+            className="conveyor-stage relative mt-10 overflow-hidden rounded-3xl border-2 border-slate-300/90 bg-gradient-to-b from-slate-200/80 via-slate-50 to-slate-200/70 shadow-xl"
             data-paused={isPaused ? "true" : "false"}
             aria-label="Our Valued Customers industrial wire-pulling conveyor"
           >
@@ -268,11 +217,7 @@ export default function CustomerShowcase({ compact = false, variant = "default" 
             </div>
 
             {/* Mechanical Conveyor Bay */}
-            <div
-              className={`relative select-none ${
-                isHero ? "min-h-[212px] sm:min-h-[232px]" : "min-h-[250px] sm:min-h-[280px]"
-              }`}
-            >
+            <div className="relative min-h-[250px] sm:min-h-[280px] select-none">
               {/* Subtle Industrial Wall Grid Texture */}
               <div
                 className="pointer-events-none absolute inset-0 opacity-45"
@@ -309,11 +254,7 @@ export default function CustomerShowcase({ compact = false, variant = "default" 
               </div>
 
               {/* MOVING CUSTOMER LOGO CARRIERS SUSPENDED FROM CABLE */}
-              <div
-                className={`conveyor-viewport relative z-20 mx-[68px] sm:mx-[98px] overflow-hidden pt-[39px] ${
-                  isHero ? "pb-4" : "pb-7"
-                }`}
-              >
+              <div className="conveyor-viewport relative z-20 mx-[68px] sm:mx-[98px] overflow-hidden pb-7 pt-[39px]">
                 <div className="conveyor-track conveyor-anim flex items-start">
                   {[...customers, ...customers].map((customer, idx) => {
                     const isDuplicate = idx >= customers.length;
@@ -347,33 +288,23 @@ export default function CustomerShowcase({ compact = false, variant = "default" 
                             <div className="-mt-0.5 h-3.5 w-3.5 rounded-full border-[3px] border-slate-600 bg-slate-100 shadow-sm ring-1 ring-white/60" />
 
                             {/* Suspended Customer Logo Plaque */}
-                            <div
-                              className={`-mt-1.5 w-36 sm:w-44 md:w-48 rounded-2xl border border-slate-300/90 bg-white shadow-[0_14px_26px_-8px_rgba(15,23,42,0.2)] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:scale-[1.04] group-hover:border-orange-400 group-hover:shadow-[0_22px_38px_-10px_rgba(249,115,22,0.28)] ${
-                                isHero ? "p-2.5 sm:p-3" : "p-3 sm:p-3.5"
-                              }`}
-                            >
+                            <div className="-mt-1.5 w-36 sm:w-44 md:w-48 rounded-2xl border border-slate-300/90 bg-white p-3 sm:p-3.5 shadow-[0_14px_26px_-8px_rgba(15,23,42,0.2)] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:scale-[1.04] group-hover:border-orange-400 group-hover:shadow-[0_22px_38px_-10px_rgba(249,115,22,0.28)]">
                               {/* Top mounting grommet */}
-                              <div className="mx-auto mb-1.5 h-2 w-2 rounded-full border border-slate-400 bg-slate-200" />
+                              <div className="mx-auto mb-2 h-2 w-2 rounded-full border border-slate-400 bg-slate-200" />
 
                               {/* Original Brand Logo Container (Preserves original colors & aspect ratio) */}
-                              <div
-                                className={`flex w-full items-center justify-center rounded-xl bg-white px-2 ${
-                                  isHero ? "h-10 sm:h-11" : "h-12 sm:h-14"
-                                }`}
-                              >
+                              <div className="flex h-12 sm:h-14 w-full items-center justify-center rounded-xl bg-white px-2">
                                 <img
                                   src={customer.logo}
                                   alt={`${customer.name} logo`}
                                   loading="eager"
                                   decoding="async"
-                                  className={`w-full max-w-[130px] object-contain transition-transform duration-300 group-hover:scale-105 ${
-                                    isHero ? "max-h-9 sm:max-h-10" : "max-h-11 sm:max-h-12"
-                                  }`}
+                                  className="max-h-11 sm:max-h-12 w-full max-w-[130px] object-contain transition-transform duration-300 group-hover:scale-105"
                                 />
                               </div>
 
                               {/* Industrial Nameplate */}
-                              <div className="mt-2 border-t border-slate-100 pt-1 text-center">
+                              <div className="mt-2.5 border-t border-slate-100 pt-1.5 text-center">
                                 <p className="truncate text-[10.5px] font-extrabold uppercase tracking-wider text-slate-700 transition-colors group-hover:text-orange-600">
                                   {customer.name}
                                 </p>
@@ -400,7 +331,23 @@ export default function CustomerShowcase({ compact = false, variant = "default" 
           {/* ══════════════════════════════════════
               § 2 — CUSTOMER TRUST POINTS GRID
           ══════════════════════════════════════ */}
-          {!isHero && <TrustPointsGrid />}
+          <div className="mt-10 rounded-3xl border border-blue-100 bg-white p-6 shadow-sm lg:p-8">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {customerTrustPoints.map((item) => (
+                <div
+                  key={item}
+                  className="flex items-center gap-3 rounded-2xl bg-slate-50/80 p-3 border border-slate-100"
+                >
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white shadow-xs">
+                    <Check size={16} strokeWidth={3} />
+                  </span>
+                  <span className="text-xs font-bold leading-snug text-slate-800">
+                    {item}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </Container>
     </section>

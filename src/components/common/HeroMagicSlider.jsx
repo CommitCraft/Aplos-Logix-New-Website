@@ -172,10 +172,10 @@ export default function HeroMagicSlider() {
       </div>
 
       {/* Main Content + Magic Thumbnail Stack */}
-      <Container className="relative z-10 py-4 sm:py-5 lg:py-6">
-        <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
+      <Container className="relative z-10 pt-6 pb-5 sm:pt-8 sm:pb-6 lg:pt-10 lg:pb-6 xl:pt-11 xl:pb-6">
+        <div className="grid gap-6 lg:min-h-[385px] xl:min-h-[415px] lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
           {/* LEFT: Animated Slide Content */}
-          <div key={activeSlide.id} className="flex flex-col justify-center gap-2.5">
+          <div key={activeSlide.id} className="flex flex-col justify-center gap-3 sm:gap-3.5 lg:self-center lg:pb-3">
             <span
               className="magic-reveal inline-flex w-fit items-center gap-2 rounded-full border border-cyan-400/50 bg-[#02152b]/70 px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.2)] backdrop-blur-md"
               style={{ animationDelay: "0ms" }}
@@ -238,7 +238,7 @@ export default function HeroMagicSlider() {
           </div>
 
           {/* RIGHT: Live Telemetry Pod + Magic Slider Thumbnails & Controls */}
-          <div className="flex flex-col items-stretch lg:items-end justify-center gap-2.5">
+          <div className="flex flex-col items-stretch lg:items-end justify-end lg:self-end gap-3 lg:pt-12">
             {/* Active Slide Live Telemetry Pill */}
             <div
               key={`${activeSlide.id}-metric`}
@@ -263,7 +263,7 @@ export default function HeroMagicSlider() {
                     key={slide.id}
                     type="button"
                     onClick={() => setActiveIdx(idx)}
-                    className={`group relative h-20 sm:h-24 overflow-hidden rounded-xl border text-left transition-all duration-300 ${
+                    className={`group relative h-20 sm:h-[104px] overflow-hidden rounded-xl border text-left transition-all duration-300 ${
                       isActive
                         ? "border-cyan-400 ring-2 ring-cyan-400/50 shadow-[0_0_24px_rgba(34,211,238,0.5)] -translate-y-0.5 sm:-translate-y-1"
                         : "border-white/30 bg-[#041d38] opacity-85 hover:opacity-100 hover:border-cyan-300"

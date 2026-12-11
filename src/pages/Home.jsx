@@ -26,6 +26,7 @@ import {
   integrationPartners,
   customerTrustQuotes,
 } from "../content/home";
+import { customers } from "../content/customers";
 
 /* ─────────────────────────────────────────────
    Color maps shared across cards
@@ -51,13 +52,46 @@ export default function Home() {
     <main className="overflow-hidden">
 
       {/* ══════════════════════════════════════
-          § 1 — HERO (MAGIC SLIDER CYAN + WIRE-PULLING CUSTOMER CONVEYOR)
+          § 1 — HERO (MAGIC SLIDER CYAN + CUSTOMER MARQUEE)
       ══════════════════════════════════════ */}
       <section className="relative overflow-hidden bg-[#021329]">
         <HeroMagicSlider />
 
-        {/* OUR VALUED CUSTOMERS — WIRE-PULLING CONVEYOR IN HERO */}
-        <CustomerShowcase variant="hero" />
+        {/* HERO BOTTOM CUSTOMER MARQUEE STRIP */}
+        <div className="relative z-10 border-t border-cyan-400/20 bg-[#021329]/95 backdrop-blur-md">
+          <Container className="py-2 lg:py-2.5">
+            <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+              <p className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-cyan-400">
+                Trusted by {customers.length}+ Leading Manufacturing &amp; Industrial Brands
+              </p>
+              <span className="text-[10.5px] font-semibold text-slate-300/80 hidden sm:inline">
+                Proven across appliances, EV, automotive &amp; discrete factories
+              </span>
+            </div>
+
+            <div className="marquee-wrapper relative">
+              <div className="pointer-events-none absolute left-0 top-0 bottom-0 z-10 w-10 bg-gradient-to-r from-[#021329] to-transparent" />
+              <div className="pointer-events-none absolute right-0 top-0 bottom-0 z-10 w-10 bg-gradient-to-l from-[#021329] to-transparent" />
+
+              <div className="marquee-track flex items-center gap-3">
+                {[...customers, ...customers].map((c, idx) => (
+                  <div
+                    key={`${c.name}-${idx}`}
+                    title={c.name}
+                    className="flex h-10 w-28 sm:w-30 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/95 px-2.5 py-1 shadow-sm transition hover:scale-105"
+                  >
+                    <img
+                      src={c.logo}
+                      alt={`${c.name} logo`}
+                      decoding="async"
+                      className="h-6 w-full max-w-[96px] object-contain"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Container>
+        </div>
       </section>
 
       {/* ══════════════════════════════════════
@@ -824,8 +858,10 @@ export default function Home() {
             ))}
           </div>
 
-          {/* Customer trust points strip */}
-          <CustomerShowcase variant="trust-only" />
+          {/* Customer logo showcase */}
+          <div className="mt-14">
+            <CustomerShowcase compact />
+          </div>
         </Container>
       </section>
 
