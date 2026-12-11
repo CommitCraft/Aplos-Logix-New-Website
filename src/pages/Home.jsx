@@ -59,8 +59,8 @@ export default function Home() {
 
         {/* HERO BOTTOM CUSTOMER MARQUEE STRIP */}
         <div className="relative z-10 border-t border-cyan-400/20 bg-[#021329]/95 backdrop-blur-md">
-          <Container className="py-2 lg:py-2.5">
-            <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+          <Container className="py-1.5 lg:py-2">
+            <div className="mb-1 flex flex-wrap items-center justify-between gap-2">
               <p className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-cyan-400">
                 Trusted by {customers.length}+ Leading Manufacturing &amp; Industrial Brands
               </p>

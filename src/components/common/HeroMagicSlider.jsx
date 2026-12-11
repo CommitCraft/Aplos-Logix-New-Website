@@ -172,10 +172,10 @@ export default function HeroMagicSlider() {
       </div>
 
       {/* Main Content + Magic Thumbnail Stack */}
-      <Container className="relative z-10 py-6 lg:py-7 xl:py-9">
-        <div className="grid gap-6 lg:min-h-[395px] xl:min-h-[435px] lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
+      <Container className="relative z-10 py-4 sm:py-5 lg:py-6">
+        <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
           {/* LEFT: Animated Slide Content */}
-          <div key={activeSlide.id} className="flex flex-col justify-center gap-3 lg:self-center">
+          <div key={activeSlide.id} className="flex flex-col justify-center gap-2.5">
             <span
               className="magic-reveal inline-flex w-fit items-center gap-2 rounded-full border border-cyan-400/50 bg-[#02152b]/70 px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.2)] backdrop-blur-md"
               style={{ animationDelay: "0ms" }}
@@ -195,7 +195,7 @@ export default function HeroMagicSlider() {
             </h1>
 
             <p
-              className="magic-reveal max-w-xl text-[13px] leading-5 text-slate-100/95 drop-shadow-[0_1px_8px_rgba(2,19,41,0.8)] sm:text-sm sm:leading-6"
+              className="magic-reveal max-w-xl 2xl:max-w-2xl text-[13px] leading-5 text-slate-100/95 drop-shadow-[0_1px_8px_rgba(2,19,41,0.8)] sm:text-sm sm:leading-6"
               style={{ animationDelay: "180ms" }}
             >
               {activeSlide.description}
@@ -238,7 +238,7 @@ export default function HeroMagicSlider() {
           </div>
 
           {/* RIGHT: Live Telemetry Pod + Magic Slider Thumbnails & Controls */}
-          <div className="flex flex-col items-stretch lg:items-end justify-end gap-3.5">
+          <div className="flex flex-col items-stretch lg:items-end justify-center gap-2.5">
             {/* Active Slide Live Telemetry Pill */}
             <div
               key={`${activeSlide.id}-metric`}
@@ -255,7 +255,7 @@ export default function HeroMagicSlider() {
             </div>
 
             {/* Magic Slider Thumbnail Cards */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 w-full lg:max-w-[490px]">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 w-full lg:max-w-[490px] 2xl:max-w-[560px]">
               {HERO_SLIDES.map((slide, idx) => {
                 const isActive = idx === activeIdx;
                 return (
@@ -263,7 +263,7 @@ export default function HeroMagicSlider() {
                     key={slide.id}
                     type="button"
                     onClick={() => setActiveIdx(idx)}
-                    className={`group relative h-20 sm:h-28 overflow-hidden rounded-xl border text-left transition-all duration-300 ${
+                    className={`group relative h-20 sm:h-24 overflow-hidden rounded-xl border text-left transition-all duration-300 ${
                       isActive
                         ? "border-cyan-400 ring-2 ring-cyan-400/50 shadow-[0_0_24px_rgba(34,211,238,0.5)] -translate-y-0.5 sm:-translate-y-1"
                         : "border-white/30 bg-[#041d38] opacity-85 hover:opacity-100 hover:border-cyan-300"

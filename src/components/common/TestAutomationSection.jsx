@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 
 import { testAutomationData } from "../../content/testAutomationData";
+import Container from "./Container";
 import TestRigSimulatorBench from "./TestRigSimulatorBench";
 
 export default function TestAutomationSection() {
@@ -134,7 +135,7 @@ export default function TestAutomationSection() {
       <div className="pointer-events-none absolute -top-40 -left-40 h-[500px] w-[500px] rounded-full bg-blue-500/5 blur-[120px]" />
       <div className="pointer-events-none absolute top-1/2 -right-40 h-[600px] w-[600px] rounded-full bg-cyan-500/5 blur-[140px]" />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <Container className="relative z-10">
 
         {/* =====================================================
             § 1 — SECTION HEADER & EYEBROW
@@ -963,7 +964,7 @@ export default function TestAutomationSection() {
           </div>
         </div>
 
-      </div>
+      </Container>
     </section>
   );
 }
