@@ -95,72 +95,147 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════
-          § 2 — ANIMATED STATS STRIP
+          § 2 — COMPACT INDUSTRIAL KPI BENTO STRIP
       ══════════════════════════════════════ */}
-      <section className="relative overflow-hidden bg-gradient-to-r from-blue-950 via-[#04264c] to-blue-950">
-        {/* subtle grid overlay */}
-        <div className="absolute inset-0 aplos-grid opacity-40 pointer-events-none" />
-        <Container className="relative z-10 py-10">
-          {/* Top label */}
-          <p className="mb-6 text-center text-[11px] font-bold uppercase tracking-[0.2em] text-blue-400">
-            Proven at Scale — Across Industries
-          </p>
+      <section className="relative overflow-hidden border-t border-cyan-400/15 bg-gradient-to-r from-[#02152b] via-[#04264c] to-[#02152b]">
+        <div className="pointer-events-none absolute inset-0 aplos-grid opacity-35" />
+        <Container className="relative z-10 py-6 lg:py-7">
+          {/* Compact header bar */}
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+            <p className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.2em] text-cyan-300">
+              <span className="h-1.5 w-1.5 rounded-full bg-orange-400 animate-pulse" />
+              Proven at Scale — Across Industries
+            </p>
+            <span className="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-blue-200/90">
+              Live Edge &amp; Cloud Telemetry Fleet
+            </span>
+          </div>
 
-          <div className="grid grid-cols-2 divide-x divide-white/8 lg:grid-cols-4">
+          {/* 4-column compact precision KPI cards */}
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-3.5 lg:grid-cols-4">
             {[
-              { ...animatedStats[0], trend: '+8 this year', sparkColor: '#fb923c', spark: [30, 45, 42, 60, 55, 70, 65, 85, 80, 100], desc: 'Live factory deployments' },
-              { ...animatedStats[1], trend: '+2K this year', sparkColor: '#34d399', spark: [20, 35, 30, 55, 50, 68, 72, 85, 90, 100], desc: 'Machines & sensors online' },
-              { ...animatedStats[2], trend: 'SLA guaranteed', sparkColor: '#60a5fa', spark: [88, 90, 89, 93, 95, 97, 96, 98, 99, 100], desc: '24/7 cloud infrastructure' },
-              { ...animatedStats[3], trend: 'All year round', sparkColor: '#a78bfa', spark: [100, 100, 100, 100, 100, 100, 100, 100, 100, 100], desc: 'Continuous monitoring' },
-            ].map((stat, idx) => {
+              {
+                ...animatedStats[0],
+                trend: "+8 this year",
+                desc: "Live factory deployments",
+                topBar: "from-orange-400 to-amber-400",
+                iconCls: "text-orange-400 bg-orange-500/12 ring-orange-400/25",
+                badgeCls: "text-orange-300 bg-orange-500/12 border-orange-400/25",
+                sparkColor: "#fb923c",
+                visual: "spark",
+                spark: [34, 48, 44, 62, 58, 74, 70, 86, 82, 100],
+              },
+              {
+                ...animatedStats[1],
+                trend: "+2K this year",
+                desc: "Machines & sensors online",
+                topBar: "from-emerald-400 to-teal-300",
+                iconCls: "text-emerald-400 bg-emerald-500/12 ring-emerald-400/25",
+                badgeCls: "text-emerald-300 bg-emerald-500/12 border-emerald-400/25",
+                sparkColor: "#34d399",
+                visual: "spark",
+                spark: [22, 36, 32, 54, 50, 68, 74, 86, 91, 100],
+              },
+              {
+                ...animatedStats[2],
+                trend: "SLA Guaranteed",
+                desc: "24/7 cloud infrastructure",
+                topBar: "from-cyan-400 to-sky-300",
+                iconCls: "text-cyan-300 bg-cyan-500/12 ring-cyan-400/25",
+                badgeCls: "text-cyan-200 bg-cyan-500/12 border-cyan-400/25",
+                visual: "ring",
+              },
+              {
+                ...animatedStats[3],
+                trend: "365 Days Active",
+                desc: "Continuous monitoring",
+                topBar: "from-violet-400 to-indigo-300",
+                iconCls: "text-violet-300 bg-violet-500/12 ring-violet-400/25",
+                badgeCls: "text-violet-200 bg-violet-500/12 border-violet-400/25",
+                visual: "bars",
+              },
+            ].map((stat) => {
               const Icon = stat.icon;
               return (
                 <div
                   key={stat.label}
-                  className="group flex flex-col items-center gap-4 px-6 py-8 text-center transition hover:bg-white/4"
+                  className="group relative overflow-hidden rounded-2xl border border-white/10 bg-[#031a34]/85 px-3.5 py-3 sm:px-4 sm:py-3.5 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-400/45 hover:bg-[#052548]/95 hover:shadow-[0_14px_30px_-12px_rgba(34,211,238,0.28)]"
                 >
-                  {/* Icon ring */}
-                  <div className="relative">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/15 transition group-hover:ring-white/30">
-                      <Icon size={24} className="text-orange-400" />
+                  {/* Thin metallic top accent */}
+                  <div className={`absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${stat.topBar} opacity-80 group-hover:opacity-100 transition`} />
+
+                  {/* Row 1: Icon + Status Pill */}
+                  <div className="flex items-center justify-between gap-2">
+                    <div className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-xl ring-1 transition ${stat.iconCls}`}>
+                      <Icon size={16} />
                     </div>
-                    <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-emerald-400">
-                      <span className="h-1.5 w-1.5 rounded-full bg-white" />
+                    <span className={`truncate rounded-full border px-2 py-0.5 text-[9.5px] font-bold tracking-wide ${stat.badgeCls}`}>
+                      {stat.trend}
                     </span>
                   </div>
 
-                  {/* Big number */}
-                  <div className="text-5xl font-black text-white sm:text-[3.5rem]">
-                    <AnimatedCounter end={stat.value} suffix={stat.suffix} />
+                  {/* Row 2: Big Counter + Label left | Mini Telemetry Graphic right */}
+                  <div className="mt-2.5 flex items-end justify-between gap-2">
+                    <div className="min-w-0">
+                      <div className="text-2xl font-black leading-none tracking-tight text-white tabular-nums sm:text-3xl lg:text-[2rem]">
+                        <AnimatedCounter end={stat.value} suffix={stat.suffix} />
+                      </div>
+                      <p className="mt-1.5 truncate text-xs font-extrabold text-slate-100">
+                        {stat.label}
+                      </p>
+                      <p className="truncate text-[10px] font-medium text-blue-300/80">
+                        {stat.desc}
+                      </p>
+                    </div>
+
+                    {stat.visual === "spark" && (
+                      <svg viewBox="0 0 80 28" className="hidden sm:block h-7 w-16 shrink-0 opacity-85">
+                        <polyline
+                          points={stat.spark.map((v, i) => `${i * 8.5},${26 - v * 0.22}`).join(" ")}
+                          fill="none"
+                          stroke={stat.sparkColor}
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                        <circle
+                          cx={(stat.spark.length - 1) * 8.5}
+                          cy={26 - stat.spark[stat.spark.length - 1] * 0.22}
+                          r="2.5"
+                          fill={stat.sparkColor}
+                        />
+                      </svg>
+                    )}
+
+                    {stat.visual === "ring" && (
+                      <svg viewBox="0 0 36 36" className="hidden sm:block h-9 w-9 shrink-0 -rotate-90">
+                        <circle cx="18" cy="18" r="14" fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth="3.5" />
+                        <circle
+                          cx="18"
+                          cy="18"
+                          r="14"
+                          fill="none"
+                          stroke="#22d3ee"
+                          strokeWidth="3.5"
+                          strokeDasharray="87.9"
+                          strokeDashoffset="1.8"
+                          strokeLinecap="round"
+                        />
+                      </svg>
+                    )}
+
+                    {stat.visual === "bars" && (
+                      <div className="hidden sm:flex h-7 items-end gap-1 shrink-0 pb-0.5" aria-hidden="true">
+                        {[45, 72, 58, 92, 68, 100].map((h, i) => (
+                          <span
+                            key={i}
+                            className="w-1 rounded-full bg-violet-400/85"
+                            style={{ height: `${Math.round((h / 100) * 24)}px` }}
+                          />
+                        ))}
+                      </div>
+                    )}
                   </div>
-
-                  {/* Label */}
-                  <div>
-                    <p className="text-sm font-black text-white">{stat.label}</p>
-                    <p className="mt-0.5 text-[11px] text-blue-400">{stat.desc}</p>
-                  </div>
-
-                  {/* Mini sparkline */}
-                  <svg viewBox="0 0 100 24" className="w-24 h-6 opacity-70">
-                    <polyline
-                      points={stat.spark.map((v, i) => `${i * 11},${24 - (v * 0.22)}`).join(' ')}
-                      fill="none"
-                      stroke={stat.sparkColor}
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                    {stat.spark.map((v, i) => (
-                      i === stat.spark.length - 1 && (
-                        <circle key={i} cx={i * 11} cy={24 - (v * 0.22)} r="2.5" fill={stat.sparkColor} />
-                      )
-                    ))}
-                  </svg>
-
-                  {/* Trend badge */}
-                  <span className="rounded-full border border-white/15 bg-white/8 px-3 py-1 text-[10px] font-bold text-blue-200">
-                    {stat.trend}
-                  </span>
                 </div>
               );
             })}
