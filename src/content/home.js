@@ -1,6 +1,6 @@
 import modMachine from "../assets/image/mod_machine.webp";
 import modLine from "../assets/image/mod_line.webp";
-import modOee from "../assets/image/mod_oee.webp";
+import modOee from "../assets/image/oee_card_preview.webp";
 import modShift from "../assets/image/mod_shift.webp";
 import modMaint from "../assets/image/mod_maint.webp";
 import modQuality from "../assets/image/mod_quality.webp";

@@ -5,10 +5,13 @@ import Container from "./Container";
 import { homeHero } from "../../content/home";
 import saralHeroImg from "../../assets/image/saral_test_rig_hero.webp";
 import saralCardImg from "../../assets/image/saral_test_rig_card.webp";
-import prodDashboardImg from "../../assets/image/production_dashboard.webp";
+import oeeHeroImg from "../../assets/image/oee_hero_bg.webp";
+import oeeCardImg from "../../assets/image/oee_card_preview.webp";
+import mesBannerImg from "../../assets/image/mes_banner.jpg";
+import modLineImg from "../../assets/image/mod_line.webp";
+import modEnergyImg from "../../assets/image/mod_energy.webp";
 import modQualityImg from "../../assets/image/mod_quality.webp";
-import modOeeImg from "../../assets/image/mod_oee.webp";
-import iiotBannerImg from "../../assets/image/iiot_banner.webp";
+import modMaintImg from "../../assets/image/mod_maint.webp";
 
 const HERO_SLIDES = [
   {
@@ -30,6 +33,25 @@ const HERO_SLIDES = [
     metricSub: "128 / 134 machines active",
   },
   {
+    id: "mes-execution",
+    eyebrow: "MES • Shop-Floor Control",
+    titleTop: "Manufacturing Execution",
+    titleHighlight: "& Live WIP Visibility",
+    description:
+      "Manage work orders, production scheduling, operator step guidance, and real-time WIP tracking across every assembly line from a single unified control pane.",
+    primaryCta: { label: "Explore MES Solutions", to: "/solutions#solutions-grid" },
+    secondaryCta: { label: "Book MES Demo", to: "/contact?type=demo" },
+    pills: ["Work Order Tracking", "Production Scheduling", "Operator Guidance", "Real-Time WIP"],
+    thumbTitle: "MES Suite",
+    thumbTag: "02 • Execution",
+    thumbImage: mesBannerImg,
+    thumbContain: true,
+    image: modLineImg,
+    metricLabel: "Line Output",
+    metricValue: "98.2%",
+    metricSub: "Real-time shift tracking",
+  },
+  {
     id: "test-rig",
     eyebrow: "End-of-Line Test Automation",
     titleTop: "IIoT Smart Test Rig",
@@ -40,7 +62,7 @@ const HERO_SLIDES = [
     secondaryCta: { label: "Request Live Demo", to: "/contact?type=demo" },
     pills: ["5kV HV Withstand", "Earth Bond 30A", "BIS PDF Reports", "WhatsApp Defect Alerts"],
     thumbTitle: "Smart Test Rig",
-    thumbTag: "02 • Testing",
+    thumbTag: "03 • Testing",
     thumbImage: saralCardImg,
     image: saralHeroImg,
     metricLabel: "Pass Gating",
@@ -48,44 +70,78 @@ const HERO_SLIDES = [
     metricSub: "IS 302-1 / IEC 60335",
   },
   {
+    id: "oee-downtime",
+    eyebrow: "OEE • Downtime Intelligence",
+    titleTop: "Real-Time OEE",
+    titleHighlight: "& Downtime Root Cause",
+    description:
+      "Track Availability, Performance, and Quality across machines, lines, and shifts with MTTR/MTBF analytics, automatic downtime loss pareto, and ANDON TV alerts.",
+    primaryCta: { label: "View OEE Analytics", to: "/solutions#oee" },
+    secondaryCta: { label: "Factory Assessment", to: "/contact?type=assessment" },
+    pills: ["Live OEE Engine", "Downtime Reason Codes", "MTTR & MTBF", "Shift Comparison"],
+    thumbTitle: "OEE & Downtime",
+    thumbTag: "04 • Analytics",
+    thumbImage: oeeCardImg,
+    image: oeeHeroImg,
+    metricLabel: "Live OEE Score",
+    metricValue: "78.6%",
+    metricSub: "Avail 85.4% • Perf 91.2%",
+  },
+  {
+    id: "ems-energy",
+    eyebrow: "EMS • Smart Utilities Telemetry",
+    titleTop: "Energy Monitoring",
+    titleHighlight: "& Peak Demand Control",
+    description:
+      "Track real-time kWh consumption, power factor, harmonic distortion, compressors, chillers, and utility meters to lower plant energy costs and carbon footprint.",
+    primaryCta: { label: "Explore EMS Dashboard", to: "/solutions#ems" },
+    secondaryCta: { label: "Book EMS Audit", to: "/contact?type=assessment" },
+    pills: ["Multi-Meter Sync", "Demand Forecasting", "Power Factor KPIs", "Automated Reports"],
+    thumbTitle: "Energy EMS",
+    thumbTag: "05 • Utilities",
+    image: modEnergyImg,
+    metricLabel: "Energy Saved",
+    metricValue: "-18%",
+    metricSub: "ISO 50001 meter telemetry",
+  },
+  {
     id: "digiqa",
     eyebrow: "Digital Quality & Traceability",
     titleTop: "DigiQA Quality Gates",
     titleHighlight: "& Serial Genealogy",
     description:
-      "Enforce Poka-Yoke station inspections, parent-child component traceability, automatic QR & rating plate label printing, and instant defect Pareto analytics.",
-    primaryCta: { label: "Explore DigiQA", to: "/digiqa" },
+      "Enforce Poka-Yoke station inspections, parent-child component traceability, automatic QR & rating plate label printing, and audit-ready CAPA workflows.",
+    primaryCta: { label: "Explore DigiQA Suite", to: "/digiqa" },
     secondaryCta: { label: "View Case Studies", to: "/case-studies" },
-    pills: ["Serial Search", "Parent-Child Tree", "QR / MRP Labels", "Audit-Ready CAPA"],
-    thumbTitle: "DigiQA Suite",
-    thumbTag: "03 • Quality",
-    thumbImage: modQualityImg,
+    pills: ["Digital Inspections", "Serial Search", "CAPA Workflows", "Audit Traceability"],
+    thumbTitle: "DigiQA QMS",
+    thumbTag: "06 • Quality",
     image: modQualityImg,
     metricLabel: "Traceability",
     metricValue: "100%",
     metricSub: "Zero manual QA logs",
   },
   {
-    id: "oee-ems",
-    eyebrow: "OEE • Energy EMS • ANDON TV",
-    titleTop: "Real-Time OEE, EMS",
-    titleHighlight: "& ANDON Escalation",
+    id: "cmms-maintenance",
+    eyebrow: "CMMS • Preventive Maintenance",
+    titleTop: "Maintenance & SLAs",
+    titleHighlight: "& Breakdown Alerts",
     description:
-      "Track Availability, Performance, downtime root causes, multi-meter kWh energy trends, and broadcast live KPIs across factory floor ANDON TVs and WhatsApp alerts.",
-    primaryCta: { label: "Explore OEE & EMS", to: "/solutions#oee" },
-    secondaryCta: { label: "Factory Assessment", to: "/contact?type=assessment" },
-    pills: ["Live OEE Engine", "EMS Power Telemetry", "ANDON TV Displays", "Shift PDF/Excel"],
-    thumbTitle: "OEE & ANDON",
-    thumbTag: "04 • Telemetry",
-    thumbImage: prodDashboardImg,
-    image: modOeeImg,
-    metricLabel: "System Uptime",
-    metricValue: "99.8%",
-    metricSub: "200+ factory installations",
+      "Schedule condition-based preventive maintenance, track equipment breakdown SLAs, assign mobile work orders, and control critical spare-part availability.",
+    primaryCta: { label: "Explore CMMS SLA", to: "/solutions#maintenance" },
+    secondaryCta: { label: "Request Walkthrough", to: "/contact?type=demo" },
+    pills: ["Preventive Schedules", "Breakdown Escalation", "Work Order Tracking", "Spare Parts"],
+    thumbTitle: "Maintenance",
+    thumbTag: "07 • CMMS",
+    image: modMaintImg,
+    metricLabel: "MTTR Gain",
+    metricValue: "-40%",
+    metricSub: "Fast SLA breakdown response",
   },
 ];
 
 const SLIDE_DURATION_MS = 6000;
+const VISIBLE_THUMBS = 4;
 
 export default function HeroMagicSlider() {
   const [activeIdx, setActiveIdx] = useState(0);
@@ -106,6 +162,12 @@ export default function HeroMagicSlider() {
   }, [isPaused, nextSlide, activeIdx]);
 
   const activeSlide = HERO_SLIDES[activeIdx];
+  const maxWindowStart = Math.max(0, HERO_SLIDES.length - VISIBLE_THUMBS);
+  const windowStart = Math.min(Math.max(0, activeIdx - 1), maxWindowStart);
+  const visibleSlides = HERO_SLIDES.slice(windowStart, windowStart + VISIBLE_THUMBS).map((slide, offset) => ({
+    slide,
+    idx: windowStart + offset,
+  }));
 
   return (
     <div
@@ -254,9 +316,9 @@ export default function HeroMagicSlider() {
               <p className="text-2xl font-black text-cyan-300 font-mono">{activeSlide.metricValue}</p>
             </div>
 
-            {/* Magic Slider Thumbnail Cards */}
+            {/* Magic Slider Thumbnail Cards (Always shows 4 cards in window) */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 w-full lg:max-w-[490px] 2xl:max-w-[560px]">
-              {HERO_SLIDES.map((slide, idx) => {
+              {visibleSlides.map(({ slide, idx }) => {
                 const isActive = idx === activeIdx;
                 return (
                   <button
@@ -272,7 +334,9 @@ export default function HeroMagicSlider() {
                     <img
                       src={slide.thumbImage || slide.image}
                       alt={slide.thumbTitle}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className={`h-full w-full transition-transform duration-500 group-hover:scale-105 ${
+                        slide.thumbContain ? "object-contain bg-white p-1" : "object-cover"
+                      }`}
                     />
                     <div
                       className={`absolute inset-0 ${
@@ -294,8 +358,24 @@ export default function HeroMagicSlider() {
               })}
             </div>
 
-            {/* Prev / Next Arrows + Slide Indicator */}
+            {/* Prev / Next Arrows + Slide Dots + Slide Indicator */}
             <div className="flex items-center justify-between lg:justify-end gap-3 w-full">
+              <div className="flex items-center gap-1.5" role="tablist" aria-label="Hero slides">
+                {HERO_SLIDES.map((s, idx) => (
+                  <button
+                    key={s.id}
+                    type="button"
+                    aria-label={`Go to slide ${idx + 1}: ${s.thumbTitle}`}
+                    aria-selected={idx === activeIdx}
+                    onClick={() => setActiveIdx(idx)}
+                    className={`h-1.5 rounded-full transition-all ${
+                      idx === activeIdx
+                        ? "w-5 bg-cyan-300 shadow-[0_0_8px_#22d3ee]"
+                        : "w-1.5 bg-white/30 hover:bg-white/60"
+                    }`}
+                  />
+                ))}
+              </div>
               <span className="rounded-full border border-white/15 bg-[#02152b]/75 px-3 py-1 text-[11px] font-mono font-bold text-cyan-300 backdrop-blur">
                 0{activeIdx + 1} / 0{HERO_SLIDES.length}
               </span>
