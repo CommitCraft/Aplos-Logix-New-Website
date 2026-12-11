@@ -35,13 +35,6 @@ export const aboutHero = {
     "We design enterprise-grade IIoT, MES, OEE, and DigiQA solutions that simplify complex shop floor operations, connect legacy and modern PLCs, and empower manufacturers with real-time actionable visibility.",
   image: platformChart,
   imageAlt: "Aplos Logix IIoT Platform Architecture & Device Replication Chart",
-  points: [
-    "100% Paperless DigiQA & Quality Gate Enforcements",
-    "Real-time OEE, Downtime Pareto & Rejection Root-Cause Tracking",
-    "Multi-protocol Edge Gateway Integration (OPC-UA, Modbus, MQTT, Profinet)",
-    "Parent-Child Assembly Genealogy & Serial Barcode Label Printing",
-    "Predictive Energy Management (EMS) & Peak Load Optimization"
-  ],
 };
 
 export const heroProductsStrip = [
@@ -184,33 +177,6 @@ export const philosophy = {
     "We don't just write software — we build connected industrial ecosystems that make complex manufacturing operations beautifully simple and completely transparent.",
   author: "Aplos Logix Leadership Team"
 };
-
-/* =========================================================
-   CORE VALUES LIST
-========================================================= */
-
-export const coreValues = [
-  {
-    icon: Lightbulb,
-    title: "Innovation First",
-    description: "Developing custom edge adapters and AI microservices that convert raw PLC registers into actionable shop floor metrics."
-  },
-  {
-    icon: ShieldCheck,
-    title: "Security by Design",
-    description: "Air-gapped local LAN options, encrypted MQTT telemetry, and enterprise role permissions protecting your IP."
-  },
-  {
-    icon: Zap,
-    title: "Real-Time Speed",
-    description: "Sub-second ANDON notifications, live TV gauge displays, and instant serial number test retrieval."
-  },
-  {
-    icon: Scale,
-    title: "Infinite Scale",
-    description: "Modular microservices architecture growing effortlessly from one station to multi-plant networks."
-  }
-];
 
 /* =========================================================
    BUSINESS IMPACT STATS (Animated Counter Compatible)

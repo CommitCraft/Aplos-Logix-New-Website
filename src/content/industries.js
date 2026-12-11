@@ -14,7 +14,7 @@ import {
   Zap,
  
 } from "lucide-react";
-import industryBanner from "../assets/image/industry.png";
+import industryBanner from "../assets/image/industry.webp";
 
 export const industriesHero = {
   title: "Industries We Transform",
@@ -69,9 +69,9 @@ export const industryCards = [
 ];
 
 export const industryStats = [
-  { value: "100+", label: "Active Deployments" },
-  { value: "500+", label: "Projects Delivered" },
-  { value: "99.8%", label: "Platform Availability" },
+  { value: "200+", label: "Factory Installations" },
+  { value: "50K+", label: "Devices Connected" },
+  { value: "99.8%", label: "System Uptime" },
   { value: "24/7", label: "Operational Monitoring" },
 ];
 

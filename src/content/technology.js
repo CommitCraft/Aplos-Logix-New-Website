@@ -24,7 +24,7 @@ import {
   Users,
   Workflow,
 } from "lucide-react";
-import technologyBanner from "../assets/image/technology.png";
+import technologyBanner from "../assets/image/technology.webp";
 
 export const technologyHero = {
   eyebrow: "Industrial Architecture",

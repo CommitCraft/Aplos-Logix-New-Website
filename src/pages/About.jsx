@@ -10,7 +10,6 @@ import {
   missionSection,
   visionSection,
   philosophy,
-  coreValues,
   impactStats,
   iiotExcellence,
   vision2030,

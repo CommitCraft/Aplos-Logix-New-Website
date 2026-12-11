@@ -25,7 +25,6 @@ import {
 
 import Container from "../components/common/Container";
 import CTASection from "../components/common/CTASection";
-import DashboardMockup from "../components/common/DashboardMockup";
 import {
   solutionsHero,
   whatWhyHowData,
@@ -65,6 +64,7 @@ import modInventory from "../assets/image/mod_inventory.webp";
 import modEnergy from "../assets/image/mod_energy.webp";
 import modUtilities from "../assets/image/mod_utilities.webp";
 import modSafety from "../assets/image/mod_safety.webp";
+import prodDashboardImg from "../assets/image/production_dashboard.webp";
 
 import procPhoto1 from "../assets/image/proc_photo_1.svg";
 import procPhoto2 from "../assets/image/proc_photo_2.svg";
@@ -874,6 +874,54 @@ export default function Solutions() {
               >
                 Launch Test Rig Interactive Console <ArrowRight size={14} />
               </Link>
+            </div>
+          </div>
+
+          {/* Real Shop-Floor Production Dashboard Snapshot */}
+          <div className="mt-14 overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-xl sm:p-8">
+            <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
+              <div>
+                <span className="inline-block rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[10px] font-extrabold uppercase tracking-widest text-emerald-700">
+                  Live Production Interface
+                </span>
+                <h3 className="mt-3 text-2xl font-black text-blue-950 sm:text-3xl">
+                  Real-Time Shop-Floor Production Dashboard
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                  Replace manual Excel updates with automated hourly target vs output schedules, live manpower attendance, finished-goods inventory, monthly dispatch gauges, and model-wise output splits.
+                </p>
+                <ul className="mt-5 space-y-2 text-xs font-bold text-slate-800">
+                  {[
+                    "Hourly Target vs Auto-Captured Line Output Table",
+                    "Live Manpower, Today's Output, FG Inventory & Dispatch KPIs",
+                    "Monthly Order vs Achieved Gauge & Model-Wise Production Split",
+                    "Daily Target vs Actual Comparison Charts for Shift Reviews",
+                  ].map((item) => (
+                    <li key={item} className="flex items-center gap-2">
+                      <CheckCircle2 size={15} className="shrink-0 text-emerald-600" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Link
+                  to="/contact?type=demo"
+                  className="mt-6 inline-flex items-center gap-2 rounded-xl bg-blue-700 px-5 py-2.5 text-xs font-black text-white shadow-md transition hover:bg-blue-800"
+                >
+                  Schedule Live Dashboard Walkthrough <ArrowRight size={14} />
+                </Link>
+              </div>
+
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 p-2 shadow-inner">
+                <img
+                  src={prodDashboardImg}
+                  width="1440"
+                  height="682"
+                  loading="eager"
+                  decoding="async"
+                  alt="Aplos Logix Live Factory Floor Production Dashboard"
+                  className="w-full h-auto rounded-xl object-contain"
+                />
+              </div>
             </div>
           </div>
 

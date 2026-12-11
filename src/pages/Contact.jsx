@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { MessageCircle } from "lucide-react";
 import Container from "../components/common/Container";
 import FeatureCard from "../components/common/FeatureCard";
 import PageHero from "../components/common/PageHero";
@@ -241,6 +242,29 @@ export default function Contact() {
                   </article>
                 );
               })}
+
+              {/* Instant WhatsApp Engineering Desk Card */}
+              <article className="flex flex-col justify-between gap-4 rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-white to-white p-5 shadow-sm sm:col-span-2 lg:col-span-1">
+                <div className="flex gap-4">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-md shadow-emerald-600/20">
+                    <MessageCircle size={20} />
+                  </span>
+                  <div>
+                    <h2 className="font-black text-[#04264c]">WhatsApp Engineering Desk</h2>
+                    <p className="mt-1 text-xs text-slate-600 leading-relaxed font-medium">
+                      Need immediate help with DigiQA, PLC connectivity, or SARAL Test Panels?
+                    </p>
+                  </div>
+                </div>
+                <a
+                  href="https://wa.me/918448055732?text=Hi%20Aplos%20Logix%20Team%2C%20I%20would%20like%20to%20discuss%20IIoT%20%2F%20DigiQA%20%2F%20Test%20Rig%20solutions."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-black text-white shadow-sm transition hover:bg-emerald-700"
+                >
+                  <MessageCircle size={15} /> Chat on WhatsApp (+91 84480 55732)
+                </a>
+              </article>
             </div>
 
             {/* Form Right Column */}
@@ -441,9 +465,27 @@ export default function Contact() {
 
               {/* Error Notification Banner */}
               {serverErrorMessage ? (
-                <div className="mt-4 rounded-xl bg-red-50 border border-red-300 p-4 text-xs font-bold text-red-900 flex items-center gap-2.5 shadow-sm">
-                  <span className="h-2.5 w-2.5 rounded-full bg-red-500 shrink-0" />
-                  {serverErrorMessage}
+                <div className="mt-4 rounded-xl bg-red-50 border border-red-300 p-4 text-xs font-bold text-red-900 space-y-2.5 shadow-sm">
+                  <div className="flex items-center gap-2.5">
+                    <span className="h-2.5 w-2.5 rounded-full bg-red-500 shrink-0" />
+                    <span>{serverErrorMessage}</span>
+                  </div>
+                  <div className="flex flex-wrap gap-2 pl-5">
+                    <a
+                      href="https://wa.me/918448055732?text=Hi%20Aplos%20Logix%20Team%2C%20I%20submitted%20an%20enquiry%20on%20the%20website%20and%20would%20like%20to%20connect."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3 py-1.5 text-[11px] font-black text-white hover:bg-emerald-700"
+                    >
+                      <MessageCircle size={13} /> Connect via WhatsApp
+                    </a>
+                    <a
+                      href="mailto:info@aploslogix.com"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-red-300 bg-white px-3 py-1.5 text-[11px] font-bold text-red-900 hover:bg-red-100"
+                    >
+                      Email info@aploslogix.com
+                    </a>
+                  </div>
                 </div>
               ) : null}
             </form>

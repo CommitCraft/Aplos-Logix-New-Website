@@ -39,12 +39,31 @@
     <meta name="twitter:description" content="Aplos Logix delivers Industry 4.0, IIoT, DigiQA digital quality, EMS, QMS, OEE, ANDON alerts, automatic label printing, traceability, and automated end-of-line testing solutions." />
     <meta name="twitter:image" content="https://aploslogix.com/og-image.png" />
 
-    <!-- Performance Preconnects -->
+    <!-- Performance Preconnects & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div
+        style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#021329;color:#e2e8f0;font-family:Inter,system-ui,-apple-system,sans-serif;gap:14px;padding:24px;text-align:center;"
+        aria-label="Loading Aplos Logix"
+      >
+        <div style="font-weight:900;font-size:20px;letter-spacing:-0.02em;color:#ffffff;">
+          APLOS <span style="color:#22d3ee;">LOGIX</span>
+        </div>
+        <div style="width:160px;height:3px;border-radius:999px;background:rgba(255,255,255,0.12);overflow:hidden;">
+          <div style="width:55%;height:100%;background:linear-gradient(90deg,#22d3ee,#f97316);border-radius:999px;"></div>
+        </div>
+        <span style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#94a3b8;font-weight:700;">
+          Industrial Quality &amp; IIoT Platform
+        </span>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

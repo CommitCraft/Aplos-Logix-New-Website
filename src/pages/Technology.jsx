@@ -4,7 +4,6 @@ import Breadcrumbs from "../components/common/Breadcrumbs";
 import ButtonLink from "../components/common/ButtonLink";
 import Container from "../components/common/Container";
 import CTASection from "../components/common/CTASection";
-import DashboardMockup from "../components/common/DashboardMockup";
 import FeatureCard from "../components/common/FeatureCard";
 import MetricStrip from "../components/common/MetricStrip";
 import SectionHeading from "../components/common/SectionHeading";
@@ -12,40 +11,14 @@ import {
   technologyHero,
   technologyStats,
   architectureLayers,
-  protocols,
   integrationSources,
   dataPipeline,
   deploymentModes,
-  techStack,
   technologyHighlights,
   reliabilityFeatures,
   technologyBenefits,
 } from "../content/technology";
 
-function getCirclePosition(index, total, radius = 285) {
-  const angle = (index / total) * 2 * Math.PI - Math.PI / 2;
-  const x = Math.cos(angle) * radius;
-  const y = Math.sin(angle) * radius;
-
-  return {
-    left: "50%",
-    top: "50%",
-    transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`,
-  };
-}
-
-function getArrowPosition(index, total, radius = 205) {
-  const angle = ((index + 0.5) / total) * 2 * Math.PI - Math.PI / 2;
-  const x = Math.cos(angle) * radius;
-  const y = Math.sin(angle) * radius;
-  const rotation = (angle * 180) / Math.PI + 90;
-
-  return {
-    left: "50%",
-    top: "50%",
-    transform: `translate(-50%, -50%) translate(${x}px, ${y}px) rotate(${rotation}deg)`,
-  };
-}
 export default function Technology() {
   return (
     <main className="overflow-hidden">

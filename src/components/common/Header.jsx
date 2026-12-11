@@ -124,9 +124,11 @@ export default function Header() {
 
         {/* MOBILE MENU TOGGLE BUTTON */}
         <button
+          type="button"
           onClick={() => setMobileOpen((v) => !v)}
           className="rounded-lg border border-slate-200 p-2 text-slate-700 lg:hidden hover:bg-slate-50"
           aria-label="Toggle menu"
+          aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
@@ -164,7 +166,10 @@ export default function Header() {
                       {item.label}
                     </Link>
                     <button
+                      type="button"
                       onClick={() => toggleMobileSubmenu(item.label)}
+                      aria-label={`Toggle ${item.label} submenu`}
+                      aria-expanded={Boolean(isExpanded)}
                       className="p-1 text-slate-500 hover:text-orange-600"
                     >
                       <ChevronDown

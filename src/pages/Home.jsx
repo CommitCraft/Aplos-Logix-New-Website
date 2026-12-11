@@ -14,7 +14,6 @@ import ButtonLink from "../components/common/ButtonLink";
 import Container from "../components/common/Container";
 import CTASection from "../components/common/CTASection";
 import CustomerShowcase from "../components/common/CustomerShowcase";
-import DashboardMockup from "../components/common/DashboardMockup";
 import HeroMagicSlider from "../components/common/HeroMagicSlider";
 
 import {
@@ -47,7 +46,6 @@ const COLOR = {
 export default function Home() {
   const [activeTab, setActiveTab] = useState("machine-monitoring");
   const activeFeature = platformFeatures.find((f) => f.id === activeTab) || platformFeatures[0];
-  const [activeSubIndex, setActiveSubIndex] = useState(0);
   const [activeIndustryFilter, setActiveIndustryFilter] = useState("all");
 
   return (
@@ -489,7 +487,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid gap-16 lg:grid-cols-2 lg:items-start">
+          <div className="grid gap-16 lg:grid-cols-2 lg:items-center">
 
             {/* LEFT: numbered benefits (LIGHT THEME CARDS) */}
             <div>
@@ -530,53 +528,8 @@ export default function Home() {
               </div>
             </div>
 
-            {/* RIGHT: live metrics panel (LIGHT CARDS + DARK TELEMETRY POD) */}
-            <div className="flex flex-col gap-4">
-
-              {/* 4 stat cards — rich light design */}
-              <div className="grid grid-cols-2 gap-3">
-                {[
-                  { ...animatedStats[0], delta: '+18', deltaLabel: 'this year', progress: 82, accent: 'text-orange-600', bar: 'bg-orange-500', ring: 'ring-orange-200', iconBg: 'bg-orange-50' },
-                  { ...animatedStats[1], delta: '+12K', deltaLabel: 'this year', progress: 74, accent: 'text-emerald-600', bar: 'bg-emerald-500', ring: 'ring-emerald-200', iconBg: 'bg-emerald-50' },
-                  { ...animatedStats[2], delta: 'SLA', deltaLabel: 'guaranteed', progress: 99, accent: 'text-blue-700', bar: 'bg-blue-600', ring: 'ring-blue-200', iconBg: 'bg-blue-50' },
-                  { ...animatedStats[3], delta: '365', deltaLabel: 'days/year', progress: 100, accent: 'text-violet-700', bar: 'bg-violet-600', ring: 'ring-violet-200', iconBg: 'bg-violet-50' },
-                ].map((s) => {
-                  const Icon = s.icon;
-                  return (
-                    <div
-                      key={s.label}
-                      className={`group flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm ring-1 ${s.ring} transition hover:shadow-lg`}
-                    >
-                      {/* Top row */}
-                      <div className="flex items-center justify-between">
-                        <div className={`flex h-9 w-9 items-center justify-center rounded-xl ${s.iconBg}`}>
-                          <Icon size={16} className={s.accent} />
-                        </div>
-                        <div className="text-right">
-                          <p className={`text-[10px] font-black ${s.accent}`}>{s.delta}</p>
-                          <p className="text-[9px] text-slate-500 font-medium">{s.deltaLabel}</p>
-                        </div>
-                      </div>
-
-                      {/* Value */}
-                      <div>
-                        <p className="text-2xl font-black text-slate-950">{s.value}{s.suffix}</p>
-                        <p className="mt-0.5 text-[10px] font-semibold text-slate-600 leading-tight">{s.label}</p>
-                      </div>
-
-                      {/* Progress bar */}
-                      <div className="h-1 w-full rounded-full bg-slate-100">
-                        <div
-                          className={`h-full rounded-full ${s.bar} transition-all duration-1000`}
-                          style={{ width: `${s.progress}%` }}
-                        />
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-
-
+            {/* RIGHT: live metrics panel (DARK TELEMETRY POD + MACHINE STATUS GRID) */}
+            <div className="flex flex-col gap-5">
               {/* OEE Analytics Live Pod (Dark Telemetry Screen for Maximum Readability) */}
               <div className="rounded-2xl border border-slate-800 bg-[#021329] p-5 text-white shadow-xl">
                 {/* Header */}

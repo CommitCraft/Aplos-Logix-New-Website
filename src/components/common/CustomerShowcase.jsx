@@ -229,10 +229,10 @@ export default function CustomerShowcase({ compact = false }) {
               />
 
               {/* Upper Guide Rail / Return Cable Track */}
-              <div className="pointer-events-none absolute left-8 right-8 top-[16px] z-10 h-[2px] bg-gradient-to-r from-slate-500 via-slate-400 to-slate-500 opacity-75" />
+              <div className="pointer-events-none absolute left-9 right-9 sm:left-14 sm:right-14 top-[16px] z-10 h-[2px] bg-gradient-to-r from-slate-500 via-slate-400 to-slate-500 opacity-75" />
 
               {/* PRIMARY MOVING BRAIDED STEEL WIRE CABLE (Pulling R -> L) */}
-              <div className="pointer-events-none absolute left-6 right-6 sm:left-10 sm:right-10 top-[46px] z-10 overflow-hidden">
+              <div className="pointer-events-none absolute left-9 right-9 sm:left-14 sm:right-14 top-[46px] z-10 overflow-hidden">
                 {/* Cable Drop Shadow */}
                 <div className="absolute inset-x-0 top-[7px] h-[3px] rounded-full bg-slate-900/20 blur-[1.5px]" />
                 {/* Taut Steel Cable Body with Moving Helical Braid */}
@@ -243,18 +243,18 @@ export default function CustomerShowcase({ compact = false }) {
                 </div>
               </div>
 
-              {/* LEFT SIDE: MOTOR & DRIVE PULLEY HOUSING */}
-              <div className="pointer-events-none absolute left-0 top-0 bottom-0 z-30 flex items-start bg-gradient-to-r from-slate-200 via-slate-100/95 to-transparent pl-2 pr-6 pt-[43px] sm:pt-[41px] sm:pl-4 sm:pr-12">
+              {/* LEFT SIDE: MOTOR & DRIVE PULLEY STANCHION BAY */}
+              <div className="pointer-events-none absolute left-0 top-0 bottom-0 z-30 flex w-[68px] sm:w-[98px] items-start justify-center border-r border-slate-300/90 bg-gradient-to-r from-slate-200 via-slate-100 to-slate-100/95 px-1 pt-[43px] sm:pt-[41px] shadow-[6px_0_16px_-6px_rgba(15,23,42,0.18)]">
                 <DriveMotorAssembly isPaused={isPaused} />
               </div>
 
-              {/* RIGHT SIDE: IDLER PULLEY & TENSIONER HOUSING */}
-              <div className="pointer-events-none absolute right-0 top-0 bottom-0 z-30 flex items-start bg-gradient-to-l from-slate-200 via-slate-100/95 to-transparent pr-2 pl-6 pt-[43px] sm:pt-[41px] sm:pr-4 sm:pl-12">
+              {/* RIGHT SIDE: IDLER PULLEY & TENSIONER STANCHION BAY */}
+              <div className="pointer-events-none absolute right-0 top-0 bottom-0 z-30 flex w-[68px] sm:w-[98px] items-start justify-center border-l border-slate-300/90 bg-gradient-to-l from-slate-200 via-slate-100 to-slate-100/95 px-1 pt-[43px] sm:pt-[41px] shadow-[-6px_0_16px_-6px_rgba(15,23,42,0.18)]">
                 <TensionPulleyAssembly />
               </div>
 
               {/* MOVING CUSTOMER LOGO CARRIERS SUSPENDED FROM CABLE */}
-              <div className="conveyor-viewport relative z-20 overflow-hidden pb-7 pt-[39px]">
+              <div className="conveyor-viewport relative z-20 mx-[68px] sm:mx-[98px] overflow-hidden pb-7 pt-[39px]">
                 <div className="conveyor-track conveyor-anim flex items-start">
                   {[...customers, ...customers].map((customer, idx) => {
                     const isDuplicate = idx >= customers.length;
@@ -297,7 +297,7 @@ export default function CustomerShowcase({ compact = false }) {
                                 <img
                                   src={customer.logo}
                                   alt={`${customer.name} logo`}
-                                  loading="lazy"
+                                  loading="eager"
                                   decoding="async"
                                   className="max-h-11 sm:max-h-12 w-full max-w-[130px] object-contain transition-transform duration-300 group-hover:scale-105"
                                 />

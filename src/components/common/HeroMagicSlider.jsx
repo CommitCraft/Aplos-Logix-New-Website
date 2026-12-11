@@ -3,6 +3,11 @@ import { ArrowRight, Check, ChevronLeft, ChevronRight, Sparkles } from "lucide-r
 import { Link } from "react-router-dom";
 import Container from "./Container";
 import { homeHero } from "../../content/home";
+import saralPanelImg from "../../assets/image/panel.webp";
+import prodDashboardImg from "../../assets/image/production_dashboard.webp";
+import modQualityImg from "../../assets/image/mod_quality.webp";
+import modOeeImg from "../../assets/image/mod_oee.webp";
+import iiotBannerImg from "../../assets/image/iiot_banner.webp";
 
 const HERO_SLIDES = [
   {
@@ -18,8 +23,7 @@ const HERO_SLIDES = [
     thumbTitle: "Factory IIoT",
     thumbTag: "01 • Platform",
     video: homeHero.factoryVideo,
-    image:
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=90",
+    image: homeHero.factoryImageMobile,
     metricLabel: "OEE Live",
     metricValue: "92.4%",
     metricSub: "128 / 134 machines active",
@@ -34,10 +38,11 @@ const HERO_SLIDES = [
     primaryCta: { label: "Launch Test Rig", to: "/test-rig" },
     secondaryCta: { label: "Request Live Demo", to: "/contact?type=demo" },
     pills: ["5kV HV Withstand", "Earth Bond 30A", "BIS PDF Reports", "WhatsApp Defect Alerts"],
-    thumbTitle: "Smart Test Rig",
+    thumbTitle: "SARAL Test Panel",
     thumbTag: "02 • Testing",
-    image:
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1600&q=90",
+    thumbImage: saralPanelImg,
+    thumbContain: true,
+    image: iiotBannerImg,
     metricLabel: "Pass Gating",
     metricValue: "0.15s",
     metricSub: "IS 302-1 / IEC 60335",
@@ -54,8 +59,8 @@ const HERO_SLIDES = [
     pills: ["Serial Search", "Parent-Child Tree", "QR / MRP Labels", "Audit-Ready CAPA"],
     thumbTitle: "DigiQA Suite",
     thumbTag: "03 • Quality",
-    image:
-      "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1600&q=90",
+    thumbImage: modQualityImg,
+    image: modQualityImg,
     metricLabel: "Traceability",
     metricValue: "100%",
     metricSub: "Zero manual QA logs",
@@ -72,8 +77,8 @@ const HERO_SLIDES = [
     pills: ["Live OEE Engine", "EMS Power Telemetry", "ANDON TV Displays", "Shift PDF/Excel"],
     thumbTitle: "OEE & ANDON",
     thumbTag: "04 • Telemetry",
-    image:
-      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=90",
+    thumbImage: prodDashboardImg,
+    image: modOeeImg,
     metricLabel: "System Uptime",
     metricValue: "99.8%",
     metricSub: "200+ factory installations",
@@ -139,6 +144,7 @@ export default function HeroMagicSlider() {
                     muted
                     loop
                     playsInline
+                    preload="metadata"
                     className="hidden md:block h-full w-full object-cover opacity-90 brightness-[0.82] contrast-[1.05]"
                   />
                   <img
@@ -249,7 +255,7 @@ export default function HeroMagicSlider() {
             </div>
 
             {/* Magic Slider Thumbnail Cards */}
-            <div className="grid grid-cols-4 gap-2 sm:gap-2.5 w-full lg:max-w-[470px]">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 w-full lg:max-w-[490px]">
               {HERO_SLIDES.map((slide, idx) => {
                 const isActive = idx === activeIdx;
                 return (
@@ -257,29 +263,31 @@ export default function HeroMagicSlider() {
                     key={slide.id}
                     type="button"
                     onClick={() => setActiveIdx(idx)}
-                    className={`group relative h-24 sm:h-28 overflow-hidden rounded-xl border text-left transition-all duration-300 ${
+                    className={`group relative h-20 sm:h-28 overflow-hidden rounded-xl border text-left transition-all duration-300 ${
                       isActive
-                        ? "border-cyan-400 ring-2 ring-cyan-400/50 shadow-[0_0_24px_rgba(34,211,238,0.5)] -translate-y-1"
-                        : "border-white/30 opacity-85 hover:opacity-100 hover:border-cyan-300"
+                        ? "border-cyan-400 ring-2 ring-cyan-400/50 shadow-[0_0_24px_rgba(34,211,238,0.5)] -translate-y-0.5 sm:-translate-y-1"
+                        : "border-white/30 bg-[#041d38] opacity-85 hover:opacity-100 hover:border-cyan-300"
                     }`}
                   >
                     <img
-                      src={slide.image}
+                      src={slide.thumbImage || slide.image}
                       alt={slide.thumbTitle}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      className={`h-full w-full transition-transform duration-500 group-hover:scale-105 ${
+                        slide.thumbContain ? "object-contain bg-slate-100 p-1.5" : "object-cover"
+                      }`}
                     />
                     <div
                       className={`absolute inset-0 ${
                         isActive
-                          ? "bg-gradient-to-t from-[#02152b]/95 via-[#02152b]/25 to-transparent"
-                          : "bg-gradient-to-t from-[#02152b]/95 via-[#02152b]/35 to-transparent"
+                          ? "bg-gradient-to-t from-[#02152b]/95 via-[#02152b]/30 to-transparent"
+                          : "bg-gradient-to-t from-[#02152b]/95 via-[#02152b]/40 to-transparent"
                       }`}
                     />
                     <div className="absolute inset-x-0 bottom-0 p-2">
-                      <span className="block text-[8.5px] font-extrabold uppercase tracking-wider text-cyan-300 truncate">
+                      <span className="block text-[9px] font-extrabold uppercase tracking-wider text-cyan-300 leading-tight">
                         {slide.thumbTag}
                       </span>
-                      <span className="block text-[10.5px] font-black text-white leading-tight truncate">
+                      <span className="block text-[11px] font-black text-white leading-tight">
                         {slide.thumbTitle}
                       </span>
                     </div>

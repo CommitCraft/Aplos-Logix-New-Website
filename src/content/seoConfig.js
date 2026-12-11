@@ -4,7 +4,7 @@ export const defaultSEO = {
   defaultTitle: "Aplos Logix | Industrial Quality & IIoT Smart Manufacturing Solutions",
   titleTemplate: "%s | Aplos Logix",
   defaultDescription:
-    "Aplos Logix provides Industry 4.0, IIoT, DigiQA digital quality assurance, EMS, QMS, OEE, ANDON visual alerts, automatic label printing, traceability, and automated end-of-line test rig solutions.",
+    "Aplos Logix delivers Industry 4.0 IIoT, DigiQA quality gating, OEE analytics, EMS telemetry, ANDON alerts, label printing & automated test rigs.",
   defaultKeywords: [
     "Industrial Quality Control",
     "IIoT Smart Manufacturing",
@@ -53,7 +53,7 @@ export const routesSEO = {
   "/": {
     title: "Aplos Logix | Industrial Quality & IIoT Smart Manufacturing Solutions",
     description:
-      "Transform manufacturing operations with Aplos Logix. Leading provider of IIoT Smart Test Rigs, DigiQA digital quality, EMS, QMS, OEE analytics, ANDON dashboards, automatic label printing, and factory traceability.",
+      "Transform shop floors with Aplos Logix: IIoT Smart Test Rigs, DigiQA quality gating, OEE analytics, EMS telemetry, ANDON & full factory traceability.",
     keywords:
       "IIoT Manufacturing, DigiQA Software, End-of-Line Test Rigs, OEE Dashboard, EMS Energy Monitoring, QMS Suite, ANDON Systems, Automatic Label Printing, Traceability Systems, Industry 4.0 India",
     canonical: "https://aploslogix.com/",
@@ -112,7 +112,7 @@ export const routesSEO = {
   "/about": {
     title: "About Us - Industrial Automation & IIoT Pioneers | Aplos Logix",
     description:
-      "Learn about Aplos Logix Pvt. Ltd. Founded by manufacturing experts in Gurugram to engineer zero-defect quality systems, end-of-line test rigs, and Industry 4.0 software solutions.",
+      "Founded in Gurugram by automation experts, Aplos Logix builds zero-defect DigiQA systems, end-of-line test rigs, and Industry 4.0 IIoT software.",
     keywords:
       "Aplos Logix About, Industrial Engineering Team, Manufacturing Excellence India, IIoT Pioneers Gurugram, Factory Digitization Experts",
     canonical: "https://aploslogix.com/about",
@@ -126,7 +126,7 @@ export const routesSEO = {
   "/solutions": {
     title: "IIoT, MES, OEE, EMS, QMS & ANDON Solutions | Aplos Logix",
     description:
-      "Explore comprehensive IIoT solutions: OEE & Downtime Intelligence, Energy Telemetry (EMS), Quality Management (QMS), ANDON TV Dashboards, Automatic Label Printing, CMMS Maintenance, and Test Automation.",
+      "Explore Aplos Logix IIoT solutions: real-time OEE & downtime intelligence, EMS energy monitoring, QMS, ANDON TVs, label printing & CMMS.",
     keywords:
       "OEE Software, Energy Monitoring System EMS, Quality Management QMS, ANDON Systems, Automatic Label Printing, CMMS Preventive Maintenance, Shop Floor Visibility, Manufacturing Telemetry",
     canonical: "https://aploslogix.com/solutions",
@@ -171,7 +171,7 @@ export const routesSEO = {
   "/digiqa": {
     title: "DigiQA - Digital Quality Assurance & Traceability Software | Aplos Logix",
     description:
-      "DigiQA is an enterprise digital quality inspection suite providing 100% component genealogy, barcode scanning, Poka-Yoke validation, automatic label printing, ANDON alerts, and defect tracking.",
+      "DigiQA delivers paperless quality inspection, 100% component genealogy, Poka-Yoke gating, automatic QR/MRP label printing & defect analytics.",
     keywords:
       "DigiQA, Digital Quality Inspection, Serial Number Traceability, Poka-Yoke Software, Component Genealogy, Defect Tracking, Automatic Label Printing, Industry 4.0 QMS",
     canonical: "https://aploslogix.com/digiqa",
@@ -204,7 +204,7 @@ export const routesSEO = {
   "/test-rig": {
     title: "IIoT Smart Test Rig - Automated End-of-Line Quality Testing | Aplos Logix",
     description:
-      "High-voltage withstand, earth bond, insulation resistance, leakage current, RPM, vibration FFT, and full-load automated test benches engineered for BIS compliance and zero-defect production.",
+      "Automated end-of-line HV withstand, earth bond, insulation, leakage, RPM & load test benches engineered for BIS compliance & zero defects.",
     keywords:
       "End of Line Test Rig, HV Safety Bench, Automated Electrical Testing, High Voltage Withstand Bench, Earth Contact Resistance, Leakage Current Test, Appliance Safety Testing, Battery Pack Tester",
     canonical: "https://aploslogix.com/test-rig",
@@ -232,7 +232,7 @@ export const routesSEO = {
   "/industries": {
     title: "Industries Served - Appliances, EV, Automotive & Manufacturing | Aplos Logix",
     description:
-      "Specialized IIoT, DigiQA, and test automation solutions tailored for White Goods & Appliances, EV Battery Production, Automotive Component Tier 1/2 suppliers, and Discrete Manufacturing.",
+      "Tailored IIoT, DigiQA, and automated test benches for White Goods appliances, EV battery packs, automotive Tier-1/2 & discrete manufacturing.",
     keywords:
       "White Goods QA, EV Battery Testing, Automotive Component Quality, Manufacturing Automation India, IATF 16949 Compliance Software",
     canonical: "https://aploslogix.com/industries",
@@ -246,7 +246,7 @@ export const routesSEO = {
   "/technology": {
     title: "Technology Stack & Architecture - Edge Computing & PLC Connectivity | Aplos Logix",
     description:
-      "Discover Aplos Logix IIoT architecture. Seamless multi-brand PLC connectivity (Siemens, Allen Bradley, Mitsubishi, Omron), OPC-UA, Modbus, MQTT protocols, edge computing, and hybrid/on-premise deployment.",
+      "Discover Aplos Logix IIoT architecture: multi-brand PLC connectivity, OPC-UA, Modbus, MQTT edge gateways, hybrid & on-premise deployment.",
     keywords:
       "PLC Connectivity, OPC-UA, Modbus TCP, MQTT Industrial, Edge Gateway, SCADA IIoT Integration, Siemens PLC Collector, Store and Forward",
     canonical: "https://aploslogix.com/technology",
@@ -260,7 +260,7 @@ export const routesSEO = {
   "/case-studies": {
     title: "Customer Case Studies & ROI Success Stories | Aplos Logix",
     description:
-      "See how leading manufacturers improved quality, achieved 100% traceability, automated XML batch QR printing, reduced warranty claims, and boosted OEE using Aplos Logix solutions.",
+      "See how Indian factories achieved 100% serial traceability, automated XML QR label printing, fewer warranty claims & higher OEE with Aplos Logix.",
     keywords:
       "Manufacturing Case Studies, OEE Success Story, Zero Defect ROI, Traceability Case Study, QR Batch Label Printing, Aplos Logix Proof Points",
     canonical: "https://aploslogix.com/case-studies",
@@ -274,7 +274,7 @@ export const routesSEO = {
   "/contact": {
     title: "Contact Us & Book a Live Factory Demo | Aplos Logix",
     description:
-      "Get in touch with Aplos Logix engineering experts in Gurugram. Request a live DigiQA/IIoT demo, schedule an on-site factory assessment, or contact technical support.",
+      "Contact Aplos Logix engineers in Gurugram to book a live DigiQA or IIoT demo, schedule an on-site factory audit, or reach technical support.",
     keywords:
       "Contact Aplos Logix, Book IIoT Demo, Gurugram Automation Office, Factory Audit Request, Quality Engineering Support",
     canonical: "https://aploslogix.com/contact",
