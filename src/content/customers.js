@@ -18,11 +18,11 @@ import prem from "../assets/customers/prem_logo.png";
 import ukbElectronics from "../assets/customers/ukb_electronics.jpg";
 
 export const customerSection = {
-  eyebrow: "Our Customers",
-  title: "Trusted by Leading",
-  highlight: "Manufacturing & Industrial Brands",
+  eyebrow: "Trusted by Leading Industries",
+  title: "Our Valued",
+  highlight: "Customers",
   description:
-    "Aplos Logix partners with manufacturing and industrial organizations to implement practical automation, quality digitization, traceability, live production intelligence and IIoT solutions.",
+    "Aplos Logix partners with leading manufacturing and industrial organizations across India to deliver reliable automation, DigiQA quality systems, traceability, and live shop-floor intelligence.",
 };
 
 export const customers = [

@@ -182,6 +182,82 @@ button, a { -webkit-tap-highlight-color: transparent; }
   animation: magicProgress 6s linear forwards;
 }
 
+/* ──────────────────────────────────────────
+   Industrial Wire-Pulling Conveyor System
+────────────────────────────────────────── */
+@keyframes conveyorTrack {
+  0%   { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes conveyorCable {
+  0%   { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-96px, 0, 0); }
+}
+
+@keyframes conveyorPulleyCCW {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(-360deg); }
+}
+
+@keyframes conveyorSway {
+  0%, 100% { transform: rotate(-1.35deg); }
+  50%      { transform: rotate(1.35deg); }
+}
+
+.conveyor-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: conveyorTrack 46s linear infinite;
+}
+
+.conveyor-cable-strand {
+  will-change: transform;
+  background-image: repeating-linear-gradient(
+    115deg,
+    #cbd5e1 0px,
+    #475569 3px,
+    #f8fafc 6px,
+    #64748b 9px,
+    #94a3b8 12px
+  );
+  animation: conveyorCable 1.2s linear infinite;
+}
+
+.conveyor-pulley-spin {
+  will-change: transform;
+  animation: conveyorPulleyCCW 3.2s linear infinite;
+}
+
+.conveyor-motor-spin {
+  will-change: transform;
+  animation: conveyorPulleyCCW 0.85s linear infinite;
+}
+
+.conveyor-hanger-sway {
+  transform-origin: top center;
+  will-change: transform;
+  animation: conveyorSway 3.8s ease-in-out infinite;
+}
+
+.conveyor-stage:hover .conveyor-anim,
+.conveyor-stage[data-paused="true"] .conveyor-anim {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .conveyor-viewport {
+    overflow-x: auto !important;
+  }
+  .conveyor-track {
+    width: auto !important;
+  }
+  .conveyor-duplicate {
+    display: none !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;
