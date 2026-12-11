@@ -15,6 +15,7 @@ import inflame from "../assets/customers/inflame_logo.png";
 import western from "../assets/customers/western_logo.png";
 import aditya from "../assets/customers/aditya_logo.png";
 import prem from "../assets/customers/prem_logo.png";
+import ukbElectronics from "../assets/customers/ukb_electronics.jpg";
 
 export const customerSection = {
   eyebrow: "Our Customers",
@@ -25,6 +26,10 @@ export const customerSection = {
 };
 
 export const customers = [
+  {
+    name: "UKB Electronics",
+    logo: ukbElectronics,
+  },
   {
     name: "Eastman",
     logo: eastman,
