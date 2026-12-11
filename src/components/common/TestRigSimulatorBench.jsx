@@ -155,7 +155,7 @@ export default function TestRigSimulatorBench({ panelVisual }) {
     <div
       id="live-simulator-bench"
       ref={containerRef}
-      className="mt-16 rounded-3xl border-2 border-blue-200 bg-white p-6 md:p-10 shadow-2xl shadow-blue-900/10 relative overflow-hidden"
+      className="scroll-mt-28 mt-16 rounded-3xl border-2 border-blue-200 bg-white p-6 md:p-10 shadow-2xl shadow-blue-900/10 relative overflow-hidden"
     >
       {/* Simulator Top Bar */}
       <div className="relative z-10 flex flex-col gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-center md:justify-between">

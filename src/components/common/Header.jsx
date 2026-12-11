@@ -1,14 +1,19 @@
 import { ChevronDown, Mail, Menu, Phone, X } from "lucide-react";
-import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import { company, navigation } from "../../content/site";
 import BrandLogo from "./BrandLogo";
 import ButtonLink from "./ButtonLink";
 import Container from "./Container";
 
 export default function Header() {
+  const { pathname, hash, search } = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileExpanded, setMobileExpanded] = useState({});
+
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [pathname, hash, search]);
   const topPhones = company.phone.slice(0, 2);
   const topEmail = Array.isArray(company.email) ? company.email[0] : company.email;
 

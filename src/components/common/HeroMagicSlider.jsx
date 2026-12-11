@@ -317,7 +317,7 @@ export default function HeroMagicSlider() {
             </div>
 
             {/* Magic Slider Thumbnail Cards (Always shows 4 cards in window) */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 w-full lg:max-w-[490px] 2xl:max-w-[560px]">
+            <div id="hero-thumb-strip" className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 w-full lg:max-w-[490px] 2xl:max-w-[560px]">
               {visibleSlides.map(({ slide, idx }) => {
                 const isActive = idx === activeIdx;
                 return (

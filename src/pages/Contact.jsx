@@ -43,13 +43,6 @@ export default function Contact() {
   useEffect(() => {
     const initReq = getInitialRequirement();
     setFormData((prev) => ({ ...prev, requirement: initReq }));
-
-    if (typeParam) {
-      const formElem = document.getElementById("contact-form-section");
-      if (formElem) {
-        formElem.scrollIntoView({ behavior: "smooth" });
-      }
-    }
   }, [typeParam]);
 
   // Handle Input Changes
@@ -216,7 +209,7 @@ export default function Contact() {
         image={contactHero.image}
       />
 
-      <section id="contact-form-section" className="py-12">
+      <section id="contact-form-section" className="scroll-mt-28 py-12">
         <Container>
           <div className="grid gap-6 lg:grid-cols-[0.72fr_1.28fr]">
             {/* Contact Cards Left Column */}

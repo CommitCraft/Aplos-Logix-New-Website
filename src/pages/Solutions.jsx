@@ -144,15 +144,24 @@ export default function Solutions() {
             ? "holistic-mastery"
             : rawHash;
 
-      setTimeout(() => {
+      const scrollToTarget = () => {
         const elem =
           document.getElementById(targetElemId) ||
           document.getElementById("holistic-mastery") ||
           document.getElementById("solutions-grid");
         if (elem) {
-          elem.scrollIntoView({ behavior: "smooth" });
+          const headerHeight = document.querySelector("header")?.getBoundingClientRect().height || 92;
+          const top = Math.max(0, elem.getBoundingClientRect().top + window.scrollY - headerHeight - 8);
+          window.scrollTo({ top, behavior: "instant" });
         }
-      }, 100);
+      };
+
+      const raf = requestAnimationFrame(scrollToTarget);
+      const t1 = setTimeout(scrollToTarget, 160);
+      return () => {
+        cancelAnimationFrame(raf);
+        clearTimeout(t1);
+      };
     }
   }, [location]);
 
@@ -631,7 +640,7 @@ export default function Solutions() {
       {/* ══════════════════════════════════════
           § 5 — HOLISTIC SHOP-FLOOR MASTERY MODULE SWITCHER (Single Destination)
       ══════════════════════════════════════ */}
-      <section id="holistic-mastery" className="py-20 bg-slate-900 text-white aplos-grid overflow-hidden">
+      <section id="holistic-mastery" className="scroll-mt-28 py-20 bg-slate-900 text-white aplos-grid overflow-hidden">
         <Container>
           <div className="mb-14 text-center">
             <span className="inline-block rounded-full border border-blue-400/30 bg-blue-400/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-blue-400">
@@ -734,7 +743,7 @@ export default function Solutions() {
       {/* ══════════════════════════════════════
           § 6 — CORE SOLUTION MODULES GRID & 10 ESSENTIAL CAPABILITIES
       ══════════════════════════════════════ */}
-      <section id="solutions-grid" className="py-20 bg-gradient-to-b from-slate-50 via-white to-slate-50">
+      <section id="solutions-grid" className="scroll-mt-28 py-20 bg-gradient-to-b from-slate-50 via-white to-slate-50">
         <Container>
           <div className="mb-12 text-center">
             <span className="inline-block rounded-full bg-blue-100 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-blue-700">

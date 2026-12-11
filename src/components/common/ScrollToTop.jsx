@@ -1,15 +1,15 @@
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-/** Scroll to the top whenever the active route changes without a hash target. */
+/** Reset window scroll cleanly on every route transition without a hash target. */
 export default function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, search } = useLocation();
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!hash) {
       window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     }
-  }, [pathname, hash]);
+  }, [pathname, hash, search]);
 
   return null;
 }

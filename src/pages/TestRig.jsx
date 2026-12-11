@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowDown, CheckCircle2, Cpu } from "lucide-react";
 import Container from "../components/common/Container";
@@ -7,10 +6,6 @@ import CTASection from "../components/common/CTASection";
 import saralCardImg from "../assets/image/saral_test_rig_card.webp";
 
 export default function TestRig() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
-
   return (
     <main className="bg-slate-50">
       {/* Page Hero Header */}

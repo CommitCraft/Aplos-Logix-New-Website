@@ -207,7 +207,7 @@ export default function TestAutomationSection() {
         {/* =====================================================
             § 4 — COMPREHENSIVE COVERAGE (LIGHT THEME)
         ===================================================== */}
-        <div className="mt-24" id="comprehensive-coverage">
+        <div className="scroll-mt-28 mt-24" id="comprehensive-coverage">
           
           <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
             <div>
@@ -624,7 +624,7 @@ export default function TestAutomationSection() {
         {/* =====================================================
             § 6 — ENDLESS POSSIBILITIES & INTERACTIVE PLAYGROUND (LIGHT THEME)
         ===================================================== */}
-        <div className="mt-24" id="endless-possibilities">
+        <div className="scroll-mt-28 mt-24" id="endless-possibilities">
           
           <div className="text-center">
             <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-widest text-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
