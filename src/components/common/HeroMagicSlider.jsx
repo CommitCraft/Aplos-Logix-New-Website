@@ -3,7 +3,8 @@ import { ArrowRight, Check, ChevronLeft, ChevronRight, Sparkles } from "lucide-r
 import { Link } from "react-router-dom";
 import Container from "./Container";
 import { homeHero } from "../../content/home";
-import saralPanelImg from "../../assets/image/panel.webp";
+import saralHeroImg from "../../assets/image/saral_test_rig_hero.webp";
+import saralCardImg from "../../assets/image/saral_test_rig_card.webp";
 import prodDashboardImg from "../../assets/image/production_dashboard.webp";
 import modQualityImg from "../../assets/image/mod_quality.webp";
 import modOeeImg from "../../assets/image/mod_oee.webp";
@@ -38,11 +39,10 @@ const HERO_SLIDES = [
     primaryCta: { label: "Launch Test Rig", to: "/test-rig" },
     secondaryCta: { label: "Request Live Demo", to: "/contact?type=demo" },
     pills: ["5kV HV Withstand", "Earth Bond 30A", "BIS PDF Reports", "WhatsApp Defect Alerts"],
-    thumbTitle: "SARAL Test Panel",
+    thumbTitle: "Smart Test Rig",
     thumbTag: "02 • Testing",
-    thumbImage: saralPanelImg,
-    thumbContain: true,
-    image: iiotBannerImg,
+    thumbImage: saralCardImg,
+    image: saralHeroImg,
     metricLabel: "Pass Gating",
     metricValue: "0.15s",
     metricSub: "IS 302-1 / IEC 60335",
@@ -272,9 +272,7 @@ export default function HeroMagicSlider() {
                     <img
                       src={slide.thumbImage || slide.image}
                       alt={slide.thumbTitle}
-                      className={`h-full w-full transition-transform duration-500 group-hover:scale-105 ${
-                        slide.thumbContain ? "object-contain bg-slate-100 p-1.5" : "object-cover"
-                      }`}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div
                       className={`absolute inset-0 ${

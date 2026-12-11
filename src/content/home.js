@@ -1,3 +1,16 @@
+import modMachine from "../assets/image/mod_machine.webp";
+import modLine from "../assets/image/mod_line.webp";
+import modOee from "../assets/image/mod_oee.webp";
+import modShift from "../assets/image/mod_shift.webp";
+import modMaint from "../assets/image/mod_maint.webp";
+import modQuality from "../assets/image/mod_quality.webp";
+import modInventory from "../assets/image/mod_inventory.webp";
+import modEnergy from "../assets/image/mod_energy.webp";
+import modUtilities from "../assets/image/mod_utilities.webp";
+import modSafety from "../assets/image/mod_safety.webp";
+import prodDashboardImg from "../assets/image/mes_banner.jpg";
+import saralCardImg from "../assets/image/saral_test_rig_card.webp";
+
 import {
   Activity,
   BarChart3,
@@ -49,6 +62,8 @@ export const solutionModules = [
     icon: BarChart3,
     color: "blue",
     badge: "MES",
+    categoryLabel: "MES Software",
+    image: prodDashboardImg,
     title: "Manufacturing Execution",
     description:
       "Real-time production tracking, work order management and shop-floor control from a single pane of glass.",
@@ -65,6 +80,8 @@ export const solutionModules = [
     icon: Network,
     color: "violet",
     badge: "IIoT",
+    categoryLabel: "Test Rig Suite",
+    image: saralCardImg,
     title: "IIoT & Test Automation",
     description:
       "Connect PLCs, sensors, safety test benches and legacy machines with secure edge-to-cloud telemetry.",
@@ -72,7 +89,7 @@ export const solutionModules = [
     ctaLabel: "Launch Test Rig Console",
     features: [
       "HV Electrical Safety Test",
-      "Oscilloscope Signal Telemetry",
+      "Oscilloscope Telemetry",
       "Protocol Bridging (OPC-UA)",
       "WhatsApp Defect Alerts",
     ],
@@ -81,6 +98,8 @@ export const solutionModules = [
     icon: Gauge,
     color: "orange",
     badge: "OEE",
+    categoryLabel: "OEE Analytics",
+    image: modOee,
     title: "OEE & Downtime Intelligence",
     description:
       "Track Availability, Performance and Quality across machines, lines, shifts and plants in real time.",
@@ -97,6 +116,8 @@ export const solutionModules = [
     icon: ChartNoAxesCombined,
     color: "emerald",
     badge: "EMS",
+    categoryLabel: "EMS Telemetry",
+    image: modEnergy,
     title: "Energy Monitoring",
     description:
       "Monitor energy consumption, demand trends, power factor and utility costs with real-time metering data.",
@@ -113,6 +134,8 @@ export const solutionModules = [
     icon: ClipboardCheck,
     color: "sky",
     badge: "QMS",
+    categoryLabel: "DigiQA Suite",
+    image: modQuality,
     title: "Digital Quality (DigiQA)",
     description:
       "Digitize inspections, manage CAPAs, track rejections and maintain audit-ready quality records end to end.",
@@ -129,6 +152,8 @@ export const solutionModules = [
     icon: Wrench,
     color: "rose",
     badge: "CMMS",
+    categoryLabel: "CMMS Software",
+    image: modMaint,
     title: "Maintenance Management",
     description:
       "Schedule preventive maintenance, track breakdowns, manage work orders and reduce unplanned stoppages.",
@@ -146,17 +171,6 @@ export const solutionModules = [
 /* ──────────────────────────────────────────
    PLATFORM FEATURES — 10 Shop-Floor Modules
 ────────────────────────────────────────── */
-import modMachine from "../assets/image/mod_machine.webp";
-import modLine from "../assets/image/mod_line.webp";
-import modOee from "../assets/image/mod_oee.webp";
-import modShift from "../assets/image/mod_shift.webp";
-import modMaint from "../assets/image/mod_maint.webp";
-import modQuality from "../assets/image/mod_quality.webp";
-import modInventory from "../assets/image/mod_inventory.webp";
-import modEnergy from "../assets/image/mod_energy.webp";
-import modUtilities from "../assets/image/mod_utilities.webp";
-import modSafety from "../assets/image/mod_safety.webp";
-
 import {
   Cpu,
   Workflow as IconWorkflow,

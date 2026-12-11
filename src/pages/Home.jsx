@@ -244,24 +244,24 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════
-          § 3 — SOLUTION MODULES GRID
+          § 3 — SOLUTION MODULES GRID (Software Showcase Cards)
       ══════════════════════════════════════ */}
-      <section className="py-20 bg-white soft-grid">
+      <section id="solution-modules-grid" className="py-16 lg:py-20 bg-slate-50/70 soft-grid">
         <Container>
           {/* Section header */}
-          <div className="mb-14 text-center">
-            <span className="inline-block rounded-full bg-blue-50 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-blue-700">
+          <div className="mb-12 text-center">
+            <span className="inline-block rounded-full border border-blue-200 bg-blue-50 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-blue-700">
               Complete Platform
             </span>
-            <h2 className="mt-4 text-4xl font-black tracking-tight text-blue-950 sm:text-5xl">
-              One Platform for Every Industrial Need
+            <h2 className="mt-3.5 text-3xl font-black tracking-tight text-blue-950 sm:text-5xl">
+              One Platform for <span className="text-blue-700">Every Industrial Need</span>
             </h2>
-            <p className="mt-4 mx-auto max-w-2xl text-base leading-7 text-slate-600">
-              From MES and IIoT connectivity to OEE, energy monitoring and quality management — all in one intelligent system built for manufacturing.
+            <p className="mt-3 mx-auto max-w-2xl text-sm sm:text-base leading-7 text-slate-600">
+              From MES and IIoT connectivity to OEE, energy monitoring and quality management — built for modern smart factories.
             </p>
           </div>
 
-          {/* Grid */}
+          {/* 3x2 Product Showcase Grid */}
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {solutionModules.map((mod) => {
               const Icon = mod.icon;
@@ -269,40 +269,103 @@ export default function Home() {
               return (
                 <article
                   key={mod.badge}
-                  className="group relative flex flex-col overflow-hidden rounded-3xl border-2 border-slate-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-slate-200"
+                  className="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-blue-300 hover:shadow-2xl hover:shadow-blue-950/10"
                 >
-                  {/* Accent top bar */}
-                  <div className={`absolute top-0 left-0 right-0 h-1 ${c.bar}`} />
+                  {/* Top Accent Line */}
+                  <div className={`absolute top-0 left-0 right-0 z-20 h-1 ${c.bar}`} />
 
-                  {/* Icon + badge row */}
-                  <div className="mb-5 flex items-start justify-between">
-                    <div className={`flex h-12 w-12 items-center justify-center rounded-2xl ${c.icon}`}>
-                      <Icon size={22} />
-                    </div>
-                    <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-black ${c.badge}`}>
-                      {mod.badge}
-                    </span>
-                  </div>
-
-                  <h3 className="text-lg font-black text-blue-950">{mod.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-slate-600 flex-1">{mod.description}</p>
-
-                  {/* Features */}
-                  <ul className="mt-5 space-y-1.5">
-                    {mod.features.map((f) => (
-                      <li key={f} className="flex items-center gap-2 text-xs font-semibold text-slate-700">
-                        <span className={`h-1.5 w-1.5 rounded-full shrink-0 ${c.dot}`} />
-                        {f}
-                      </li>
-                    ))}
-                  </ul>
-
+                  {/* Product Visual Preview Stage */}
                   <Link
                     to={mod.to || "/solutions"}
-                    className="mt-6 inline-flex items-center gap-1.5 text-xs font-black text-orange-600 transition-all group-hover:gap-2.5 group-hover:text-orange-700"
+                    className="relative block p-3 pb-0"
+                    aria-label={mod.ctaLabel || mod.title}
                   >
-                    {mod.ctaLabel || "Learn More"} <ArrowRight size={13} />
+                    <div
+                      className={`relative h-48 w-full overflow-hidden rounded-2xl border border-slate-200/80 ${
+                        mod.imageContain
+                          ? "bg-gradient-to-br from-[#02152b] via-[#04264c] to-slate-900 p-2.5"
+                          : "bg-slate-100"
+                      }`}
+                    >
+                      <img
+                        src={mod.image}
+                        alt={`${mod.title} interface preview`}
+                        loading="lazy"
+                        decoding="async"
+                        className={`h-full w-full transition-transform duration-500 group-hover:scale-105 ${
+                          mod.imageContain
+                            ? "object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.45)]"
+                            : "object-cover object-top"
+                        }`}
+                      />
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent" />
+
+                      {/* Corner Brand Tag */}
+                      <span className="absolute left-2.5 top-2.5 inline-flex items-center gap-1 rounded-lg bg-[#021329]/85 px-2 py-0.5 text-[10px] font-extrabold tracking-wide text-white backdrop-blur-sm">
+                        <span className="text-sky-400">{"{"}</span>
+                        <span className="text-orange-400">APLÓS</span>
+                        <span className="text-sky-400">{"}"}</span>
+                      </span>
+
+                      {/* Floating Module Icon + Badge */}
+                      <div className="absolute right-2.5 top-2.5 flex items-center gap-1.5 rounded-xl bg-white/95 px-2.5 py-1 shadow-md backdrop-blur-sm">
+                        <Icon size={13} className="text-blue-700" />
+                        <span className="text-[10px] font-black tracking-wider text-slate-900">
+                          {mod.badge}
+                        </span>
+                      </div>
+                    </div>
                   </Link>
+
+                  {/* Card Body */}
+                  <div className="flex flex-1 flex-col p-5 pt-4">
+                    <Link to={mod.to || "/solutions"} className="block">
+                      <h3 className="text-lg font-black text-blue-950 transition-colors group-hover:text-orange-600">
+                        {mod.title}
+                      </h3>
+                    </Link>
+
+                    <p className="mt-1.5 text-[13px] leading-5 text-slate-600 flex-1">
+                      {mod.description}
+                    </p>
+
+                    {/* Compact 2x2 Capability Chips */}
+                    <div className="mt-4 grid grid-cols-2 gap-1.5">
+                      {mod.features.map((f) => (
+                        <div
+                          key={f}
+                          className="flex items-center gap-1.5 rounded-lg border border-slate-100 bg-slate-50/90 px-2.5 py-1.5 text-[11px] font-semibold text-slate-700"
+                        >
+                          <span className={`h-1.5 w-1.5 rounded-full shrink-0 ${c.dot}`} />
+                          <span className="truncate">{f}</span>
+                        </div>
+                      ))}
+                    </div>
+
+                    {/* Action Footer: Category Pill + Book Demo + Explore Arrow */}
+                    <div className="mt-5 flex items-center justify-between gap-2 border-t border-slate-100 pt-4">
+                      <span className="rounded-lg border border-slate-200/80 bg-slate-100 px-3 py-1.5 text-[11px] font-bold text-slate-600">
+                        {mod.categoryLabel || mod.badge}
+                      </span>
+
+                      <div className="flex items-center gap-2">
+                        <Link
+                          to="/contact?type=demo"
+                          className="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-orange-600 to-amber-500 px-3.5 py-2 text-xs font-black text-white shadow-sm shadow-orange-600/20 transition hover:from-orange-500 hover:to-amber-500 hover:shadow-md"
+                        >
+                          Book Demo
+                        </Link>
+                        <Link
+                          to={mod.to || "/solutions"}
+                          aria-label={mod.ctaLabel || `Explore ${mod.title}`}
+                          title={mod.ctaLabel || `Explore ${mod.title}`}
+                          className="inline-flex h-8.5 w-8.5 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-sm transition hover:bg-blue-700 hover:scale-105"
+                        >
+                          <ArrowRight size={15} />
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
                 </article>
               );
             })}

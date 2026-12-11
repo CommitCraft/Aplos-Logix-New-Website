@@ -4,7 +4,7 @@ import { ArrowDown, CheckCircle2, Cpu } from "lucide-react";
 import Container from "../components/common/Container";
 import TestAutomationSection from "../components/common/TestAutomationSection";
 import CTASection from "../components/common/CTASection";
-import saralPanelImg from "../assets/image/panel.webp";
+import saralCardImg from "../assets/image/saral_test_rig_card.webp";
 
 export default function TestRig() {
   useEffect(() => {
@@ -41,14 +41,14 @@ export default function TestRig() {
       {/* Field-Deployed Hardware Showcase: SARAL Test Panel */}
       <section className="border-b border-slate-200 bg-white py-14">
         <Container>
-          <div className="grid items-center gap-10 rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-blue-50/40 p-6 sm:p-10 shadow-lg lg:grid-cols-[0.8fr_1.2fr]">
-            <div className="mx-auto flex max-w-xs justify-center rounded-2xl border border-slate-200 bg-white p-5 shadow-md">
+          <div className="grid items-center gap-10 rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-blue-50/40 p-6 sm:p-10 shadow-lg lg:grid-cols-[0.95fr_1.05fr]">
+            <div className="overflow-hidden rounded-2xl border border-slate-800 bg-[#02152b] shadow-xl">
               <img
-                src={saralPanelImg}
-                width="374"
-                height="666"
-                alt="SARAL Automated End-of-Line Test Panel with embedded HMI"
-                className="max-h-[420px] w-auto object-contain"
+                src={saralCardImg}
+                width="780"
+                height="460"
+                alt="SARAL Automated End-of-Line Test Panel testing a connected appliance"
+                className="w-full h-auto object-cover"
               />
             </div>
 
