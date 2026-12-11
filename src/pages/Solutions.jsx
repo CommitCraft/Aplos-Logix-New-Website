@@ -190,8 +190,8 @@ export default function Solutions() {
             </span>
 
             <h1 className="text-4xl font-black leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Manufacturing Analytics &amp;{" "}
-              <span className="text-orange-400">Shop Floor Automation</span>
+              Factory Automation &amp;{" "}
+              <span className="text-orange-400">Live Production Control</span>
             </h1>
 
             <p className="max-w-xl text-base leading-7 text-blue-100/80 md:text-lg">
@@ -200,16 +200,16 @@ export default function Solutions() {
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
-                to="/contact"
+                to="/contact?type=demo"
                 className="inline-flex items-center gap-2 rounded-xl bg-orange-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-orange-500/25 transition hover:bg-orange-600 hover:shadow-orange-500/40"
               >
-                Request IIoT Demo <ChevronRight size={16} />
+                Book a Live Demo <ChevronRight size={16} />
               </Link>
               <a
                 href="#solutions-grid"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/20"
               >
-                Explore Modules
+                Explore Solutions
               </a>
             </div>
 
@@ -286,10 +286,10 @@ export default function Solutions() {
         <Container>
           <div className="mx-auto max-w-3xl text-center">
             <span className="inline-block rounded-full bg-blue-100 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-blue-700">
-              Understanding IIoT
+              How It Helps
             </span>
             <h2 className="mt-4 text-3xl font-black text-blue-950 sm:text-4xl">
-              Smart Factory Intelligence Decoded
+              Practical Factory Automation Made Simple
             </h2>
           </div>
 
@@ -297,9 +297,9 @@ export default function Solutions() {
           <div className="mt-10 flex justify-center border-b border-slate-200">
             <div className="flex gap-4 sm:gap-8">
               {[
-                { id: "what", label: "What is IIoT?" },
-                { id: "why", label: "Why Do You Need It?" },
-                { id: "how", label: "How Do You Start?" }
+                { id: "what", label: "What We Do" },
+                { id: "why", label: "Why Factories Need It" },
+                { id: "how", label: "How We Start" }
               ].map((tab) => (
                 <button
                   key={tab.id}
@@ -334,7 +334,7 @@ export default function Solutions() {
                       to="/contact"
                       className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
                     >
-                      Talk to an IIoT Expert <ArrowRight size={16} />
+                      Talk to Our Team <ArrowRight size={16} />
                     </Link>
                   </div>
                 </div>
@@ -367,13 +367,13 @@ export default function Solutions() {
         <Container>
           <div className="mb-14 text-center">
             <span className="inline-block rounded-full border border-orange-400/30 bg-orange-400/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-orange-400">
-              The IIoT Architecture
+              Step-by-Step Workflow
             </span>
             <h2 className="mt-4 text-3xl font-black sm:text-4xl text-white">
-              From Edge Data Signals to Enterprise Action
+              From Shop-Floor Machines to Daily Action
             </h2>
             <p className="mt-3 text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
-              Explore how raw PLC and sensor signals are captured at the edge, transmitted securely, analyzed for OEE, and converted into automated actions.
+              See how Aplos Logix collects data from your machines, checks quality automatically, shows live delays, and sends reports to your team.
             </p>
           </div>
 
@@ -521,13 +521,13 @@ export default function Solutions() {
         <Container>
           <div className="mb-14 text-center">
             <span className="inline-block rounded-full bg-orange-100 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-orange-700">
-              Industry Multi-Verticals
+              Factory Types
             </span>
             <h2 className="mt-4 text-3xl font-black text-blue-950 sm:text-4xl">
-              Intelligent Shop Floor Automation
+              Built for Both Assembly Lines &amp; Process Plants
             </h2>
             <p className="mt-3 text-slate-600 max-w-2xl mx-auto">
-              Industry 4.0 is just a click away. Whether you want to monitor one machine or automate your entire factory, we've got you covered. Explore Aplos Logix's expansive multi-vertical IIoT solutions now.
+              Whether you want to monitor a single test bench or automate an entire factory, our solutions adapt cleanly to how your plant runs.
             </p>
           </div>
 
@@ -644,13 +644,13 @@ export default function Solutions() {
         <Container>
           <div className="mb-14 text-center">
             <span className="inline-block rounded-full border border-blue-400/30 bg-blue-400/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-blue-400">
-              Single Destination
+              Factory Areas Covered
             </span>
             <h2 className="mt-4 text-3xl font-black text-white sm:text-4xl">
-              Single Destination for Shop-Floor Automation Mastery
+              Complete Control Across Your Factory Floor
             </h2>
             <p className="mt-3 text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
-              A holistic portfolio of 10 interconnected factory intelligence modules designed to monitor, analyze, and optimize every machine, line, and operational workflow.
+              Explore 10 focused factory solutions — from live machine tracking and quality checklists to energy monitoring and plant safety.
             </p>
           </div>
 
@@ -747,22 +747,22 @@ export default function Solutions() {
         <Container>
           <div className="mb-12 text-center">
             <span className="inline-block rounded-full bg-blue-100 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-blue-700">
-              Connected Modules
+              Solution Directory
             </span>
             <h2 className="mt-4 text-3xl font-black text-blue-950 sm:text-4xl">
-              One Connected Solution Portfolio
+              Explore Solutions by Factory Need
             </h2>
             <p className="mt-3 text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">
-              Plug-and-play IIoT software applications that connect directly to physical shop floor machines to automate production, quality, and energy reporting.
+              Pick the exact solution you need today — and add more as your factory grows.
             </p>
 
             {/* Category Filter Pills */}
             <div className="mt-8 flex flex-wrap justify-center gap-2">
               {[
-                { id: "all", label: "All Modules (9)" },
-                { id: "oee", label: "OEE & Downtime" },
-                { id: "quality", label: "Quality & DigiQA" },
-                { id: "energy", label: "Energy & Telemetry" }
+                { id: "all", label: "All Solutions (9)" },
+                { id: "oee", label: "Downtime & Efficiency" },
+                { id: "quality", label: "Quality & Testing" },
+                { id: "energy", label: "Energy & Reports" }
               ].map((cat) => (
                 <button
                   key={cat.id}
@@ -850,38 +850,38 @@ export default function Solutions() {
             {/* DigiQA Banner Card */}
             <div className="group relative overflow-hidden rounded-3xl border-2 border-cyan-100 bg-gradient-to-br from-cyan-50 via-white to-slate-50 p-7 shadow-md transition-all duration-300 hover:border-cyan-400 hover:shadow-2xl hover:-translate-y-1">
               <span className="inline-block rounded-full bg-cyan-100 border border-cyan-200 px-3 py-1 text-[10px] font-extrabold uppercase tracking-widest text-cyan-800 mb-3">
-                Dedicated Software Suite
+                Flagship Software
               </span>
               <h3 className="text-xl font-black text-slate-900">
-                DigiQA Digital Inspection &amp; Traceability
+                DigiQA — Paperless Quality &amp; Product Tracking
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-slate-600 font-medium">
-                Full stage quality gating, serial genealogy search, rejection analytics, automated BIS test certificate generation, and supplier CAPA tracking.
+                Digital station checks, complete serial-number tracking, rejection root-cause logs, automatic label printing, and ready quality audit reports.
               </p>
               <Link
                 to="/digiqa"
                 className="mt-6 inline-flex items-center gap-2 rounded-xl bg-cyan-700 px-5 py-2.5 text-xs font-black text-white shadow-md transition hover:bg-cyan-800"
               >
-                Launch DigiQA Dedicated Suite <ArrowRight size={14} />
+                Explore DigiQA Software <ArrowRight size={14} />
               </Link>
             </div>
 
             {/* IIoT Test Rig Banner Card */}
             <div className="group relative overflow-hidden rounded-3xl border-2 border-orange-100 bg-gradient-to-br from-orange-50 via-white to-slate-50 p-7 shadow-md transition-all duration-300 hover:border-orange-400 hover:shadow-2xl hover:-translate-y-1">
               <span className="inline-block rounded-full bg-orange-100 border border-orange-200 px-3 py-1 text-[10px] font-extrabold uppercase tracking-widest text-orange-800 mb-3">
-                Dedicated Hardware &amp; Rig Suite
+                Automated Testing Panel
               </span>
               <h3 className="text-xl font-black text-slate-900">
-                IIoT Smart Test Rig &amp; Inspection Bench
+                SARAL Automated Safety &amp; Performance Testing
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-slate-600 font-medium">
-                HV withstand, insulation resistance, earth bond testing, real-time SVG oscilloscope waveform telemetry, WhatsApp defect alerts, and barcode label printing.
+                Automatic electrical safety and load checks, live measurement screen, instant WhatsApp alerts, and automatic barcode label printing for passed products.
               </p>
               <Link
                 to="/test-rig"
                 className="mt-6 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 px-5 py-2.5 text-xs font-black text-white shadow-md transition hover:scale-[1.02]"
               >
-                Launch Test Rig Interactive Console <ArrowRight size={14} />
+                Explore Test Panel &amp; Simulator <ArrowRight size={14} />
               </Link>
             </div>
           </div>
@@ -938,13 +938,13 @@ export default function Solutions() {
           <div className="mt-20 rounded-3xl border border-white/15 bg-gradient-to-br from-[#031d3b] via-[#04264c] to-[#021329] p-7 sm:p-10 text-white shadow-2xl backdrop-blur-2xl">
             <div className="mb-12 text-center max-w-3xl mx-auto">
               <span className="inline-block rounded-full border border-orange-400/40 bg-orange-400/10 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-orange-400">
-                Determine Cause &amp; Effect
+                How Issues Get Solved Faster
               </span>
               <h3 className="mt-3 text-2xl font-black sm:text-4xl text-white leading-tight">
-                Holistic Cause &amp; Effect Intelligence Powered by 10 Essential Capabilities
+                10 Practical Ways Our System Helps Your Daily Operations
               </h3>
               <p className="mt-3 text-xs sm:text-sm text-blue-100/80 leading-relaxed">
-                Directly connect physical machine signals to root-cause diagnosis, automated ANDON escalation, and zero downtime.
+                Catch machine stops early, alert the right person automatically, and fix problems before production hours are lost.
               </p>
             </div>
 
@@ -964,7 +964,7 @@ export default function Solutions() {
                             <Icon size={18} />
                           </div>
                           <span className="text-[10px] font-black text-orange-400/60 group-hover/cap:text-orange-400 transition">
-                            0{i + 1}
+                            {String(i + 1).padStart(2, "0")}
                           </span>
                         </div>
                         <h4 className="text-sm font-black text-white">{cap.name}</h4>
@@ -982,10 +982,10 @@ export default function Solutions() {
                 <div className="mb-5 flex items-center justify-between border-b border-white/10 pb-3">
                   <span className="text-xs font-black uppercase tracking-wider text-orange-400 flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-orange-400 animate-pulse" />
-                    Live Cause &amp; Effect Simulation
+                    Real-World Example Flow
                   </span>
                   <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-400/20 px-2.5 py-0.5 rounded-full">
-                    Auto Resolution Loop
+                    Automatic Response
                   </span>
                 </div>
 
@@ -993,14 +993,14 @@ export default function Solutions() {
                   {/* Step 1: CAUSE */}
                   <div className="rounded-2xl border border-rose-500/40 bg-rose-950/30 p-4 relative">
                     <span className="text-[9px] font-black uppercase tracking-widest text-rose-400 block mb-1">
-                      1. PHYSICAL MACHINE CAUSE
+                      1. MACHINE ISSUE DETECTED
                     </span>
                     <h5 className="text-xs font-bold text-white flex items-center justify-between">
-                      <span>Machine #04 Motor Vibration Peak</span>
-                      <span className="text-rose-400 font-mono text-[10px]">&gt;85°C Temp Spike</span>
+                      <span>Line #04 Motor Overheating</span>
+                      <span className="text-rose-400 font-mono text-[10px]">&gt;85°C Warning</span>
                     </h5>
                     <p className="mt-1 text-[11px] text-slate-300">
-                      1 KHz sensor streams abnormal vibration harmonics directly to edge node.
+                      System notices unusual heat and vibration on the machine immediately.
                     </p>
                   </div>
 
@@ -1012,14 +1012,14 @@ export default function Solutions() {
                   {/* Step 2: DIAGNOSIS */}
                   <div className="rounded-2xl border border-amber-500/40 bg-amber-950/30 p-4">
                     <span className="text-[9px] font-black uppercase tracking-widest text-amber-400 block mb-1">
-                      2. AUTOMATED EDGE DIAGNOSIS
+                      2. CLEAR DELAY REASON RECORDED
                     </span>
                     <h5 className="text-xs font-bold text-white flex items-center justify-between">
-                      <span>Pareto Root-Cause Classification</span>
-                      <span className="text-amber-400 font-mono text-[10px]">Bearing Wear (Cat #2)</span>
+                      <span>Exact Stoppage Category Logged</span>
+                      <span className="text-amber-400 font-mono text-[10px]">Bearing Check Needed</span>
                     </h5>
                     <p className="mt-1 text-[11px] text-slate-300">
-                      Edge AI classifies downtime stop reason &amp; computes remaining lifecycle hours.
+                      Supervisors see the exact reason and machine affected without walking the floor.
                     </p>
                   </div>
 
@@ -1031,20 +1031,20 @@ export default function Solutions() {
                   {/* Step 3: EFFECT & ACTION */}
                   <div className="rounded-2xl border border-emerald-500/40 bg-emerald-950/30 p-4">
                     <span className="text-[9px] font-black uppercase tracking-widest text-emerald-400 block mb-1">
-                      3. AUTOMATED EFFECT &amp; ACTION
+                      3. FAST ACTION &amp; PREVENTION
                     </span>
                     <ul className="space-y-2 mt-2 text-[11px] text-slate-200">
                       <li className="flex items-center gap-2">
                         <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0" />
-                        <span>Instant WhatsApp &amp; ANDON Siren Callout to Maintenance SLA Lead</span>
+                        <span>Instant WhatsApp &amp; floor TV alert sent to the maintenance lead</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0" />
-                        <span>PLC Feed Rate auto-throttled to prevent catastrophic motor failure</span>
+                        <span>Early warning prevents costly motor damage or long shift delays</span>
                       </li>
                       <li className="flex items-center gap-2">
                         <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0" />
-                        <span>Digital Mobile Work Order generated with 30-min technician SLA timer</span>
+                        <span>Repair task assigned on mobile with automatic time tracking</span>
                       </li>
                     </ul>
                   </div>
@@ -1155,9 +1155,9 @@ export default function Solutions() {
           § 9 — CTA SECTION
       ══════════════════════════════════════ */}
       <CTASection
-        title="Ready to Transform Your Shop Floor?"
-        text="Experience how Aplos Logix IIoT & MES solutions can boost your OEE, eliminate manual paperwork, and provide complete factory visibility."
-        button="Schedule Live Demo"
+        title="Ready to Simplify Your Factory Operations?"
+        text="See how Aplos Logix helps boost daily output, eliminate manual paperwork, and automate quality checks across your lines."
+        button="Book a Live Demo"
       />
     </main>
   );

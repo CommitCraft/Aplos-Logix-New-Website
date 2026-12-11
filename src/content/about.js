@@ -28,74 +28,74 @@ import modQuality from "../assets/image/mod_quality.webp";
 import modInventory from "../assets/image/mod_inventory.webp";
 
 export const aboutHero = {
-  eyebrow: "Aplos Logix IIoT & MES Suite",
-  title: "Transform Factory Operations with Smart Technology.",
-  highlight: "Fast.",
+  eyebrow: "About Aplos Logix",
+  title: "Practical Factory Automation.",
+  highlight: "Built Simple.",
   description:
-    "We design enterprise-grade IIoT, MES, OEE, and DigiQA solutions that simplify complex shop floor operations, connect legacy and modern PLCs, and empower manufacturers with real-time actionable visibility.",
+    "We help manufacturers automate product testing, monitor live factory production, replace manual paperwork, and track every unit from assembly to dispatch — without complicated tech setup.",
   image: platformChart,
-  imageAlt: "Aplos Logix IIoT Platform Architecture & Device Replication Chart",
+  imageAlt: "Aplos Logix Connected Factory Overview",
 };
 
 export const heroProductsStrip = [
   {
     icon: Cpu,
-    title: "Aplos Edge AI",
-    desc: "Agentic PLC ingestion & edge nodes"
+    title: "Live Production Tracking",
+    desc: "Monitor line output & orders live"
   },
   {
     icon: Gauge,
-    title: "OEE Intelligence",
-    desc: "Measure uptime & downtime impact"
+    title: "Downtime Reduction",
+    desc: "Spot & fix machine delays fast"
   },
   {
     icon: Workflow,
-    title: "DigiQA Pipelines",
-    desc: "Automated test stations & quality gates"
+    title: "DigiQA & Automated Testing",
+    desc: "Paperless checks & SARAL test panels"
   },
   {
     icon: Database,
-    title: "Traceability SCM",
-    desc: "Parent-child serial genealogy & BOM"
+    title: "Product Traceability",
+    desc: "Serial-number tracking & label printing"
   }
 ];
 
 export const platformTabsData = [
   {
     id: "aplos-edge",
-    name: "Aplos Edge AI",
+    name: "Machine Monitoring",
     icon: Cpu,
-    title: "Focus on zero-downtime manufacturing while AI edge nodes monitor PLCs continuously",
-    desc: "Aplos Edge AI works across Siemens, Fanuc, Omron, and Modbus PLCs to streamline shop floor telemetry. Capture 1 KHz high-frequency signals, validate test station parameters, troubleshoot downtime causes, and automate ANDON siren alerts — all while keeping production lines running smoothly.",
+    title: "Connect existing machines automatically with zero disturbance to production",
+    desc: "Our system connects cleanly to both modern assembly lines and older factory equipment. Collect live part counts, cycle speeds, test results, and floor alerts automatically so teams can focus on output.",
     image: modMachine,
     link: "/solutions"
   },
   {
     id: "oee-analytics",
-    name: "OEE & Plant Intelligence",
+    name: "Downtime & Efficiency",
     icon: Gauge,
-    title: "Real-time OEE intelligence & downtime Pareto for modern plant leaders",
-    desc: "Measure overall equipment effectiveness (OEE), accelerate line velocity with empirical data, and eliminate hidden machine stops across discrete and process manufacturing lines.",
+    title: "See machine delays clearly and boost daily factory productivity",
+    desc: "Track running hours, line speed, and good output across lines and shifts automatically — eliminating manual spreadsheets and repeated machine stoppages.",
     image: modOee,
-    link: "/solutions"
+    link: "/solutions#oee"
   },
   {
     id: "digi-qa",
-    name: "DigiQA & Test Gates",
+    name: "DigiQA & Testing",
     icon: Workflow,
-    title: "Build automated test station pipelines & paperless quality gates",
-    desc: "Connect electrical safety testers, leak detectors, and performance panels directly to digital quality gates where parts are tested, with AI pass/fail interlocking and zero manual logbooks.",
+    title: "Automate product testing & replace paper quality sheets",
+    desc: "Connect electrical safety testers, leak checks, and performance benches with guided digital quality checks so faulty products are caught automatically before packing.",
     image: modQuality,
-    link: "/solutions"
+    link: "/digiqa"
   },
   {
     id: "traceability",
-    name: "Serial Traceability & ERP Sync",
+    name: "Tracking & Labels",
     icon: Database,
-    title: "100% Parent-child serial genealogy & seamless ERP integration",
-    desc: "Elevate your manufacturing delivery from assembly planning to final dispatch, with built-in barcode label printing, SAP REST API connectors, and full warranty genealogy.",
+    title: "Complete product history & automatic label printing",
+    desc: "Link every inspection and test result to each product serial number, print QR/rating labels automatically after passing, and keep records synced with your ERP.",
     image: modInventory,
-    link: "/solutions"
+    link: "/solutions#label-printing"
   }
 ];
 
@@ -105,36 +105,36 @@ export const platformTabsData = [
 
 export const aboutIntro = {
   eyebrow: "Who We Are",
-  title: "Making Industrial Automation",
-  highlight: "Powerful Yet Simple",
+  title: "Making Factory Automation",
+  highlight: "Simple & Practical",
   paragraphs: [
-    "At Aplos Logix Pvt. Ltd., we believe that the most transformative industrial technology is technology that operates transparently and reliably in the background.",
-    "We build non-intrusive IIoT, DigiQA, EMS, QMS, traceability, and production intelligence platforms that give plant leaders 24/7 visibility into Availability, Performance, and Quality.",
-    "We bridge hardware engineering with cloud analytics — combining PLC integration, edge computing, high-frequency sampling, and modern web applications into unified smart factory ecosystems."
+    "At Aplos Logix Pvt. Ltd., we believe factory software and automation should work quietly and reliably in the background — without making daily operations complicated for your team.",
+    "We build practical solutions including DigiQA, automated SARAL safety testing panels, live production monitoring, downtime tracking, energy monitoring, and complete product tracking.",
+    "Our team combines industrial hardware knowledge with clean software so operators, supervisors, and plant heads always see the exact information they need."
   ],
   coreValues: {
     heading: "Our Core Principles",
-    description: "Built upon four foundational pillars engineered specifically for Indian and global manufacturing environments.",
+    description: "Four practical commitments that guide every factory project we deliver.",
     items: [
       {
         icon: Lightbulb,
-        title: "Innovation First",
-        description: "Cutting-edge edge gateways and IIoT microservices driving real operational transformation."
+        title: "Practical Solutions",
+        description: "Focused on solving real shop-floor problems — zero unnecessary features or jargon."
       },
       {
         icon: LockKeyhole,
-        title: "Security by Design",
-        description: "Local LAN isolation, SSL encryption, role-based access, and audit trail security."
+        title: "Safe & Private Data",
+        description: "Keep records securely inside your factory network or protected cloud with clear permissions."
       },
       {
         icon: Zap,
-        title: "Lightning Fast Data Stream",
-        description: "1 KHz high-frequency sensor sampling and sub-second ANDON notification alerts."
+        title: "Instant Floor Visibility",
+        description: "Live machine updates and instant WhatsApp alerts so teams respond fast."
       },
       {
         icon: Scale,
-        title: "Enterprise Scalable",
-        description: "Seamlessly scale from a single assembly station to multi-plant enterprise networks."
+        title: "Grows With You",
+        description: "Start with one machine or testing bench and expand easily across entire plants."
       }
     ]
   }
@@ -145,27 +145,27 @@ export const aboutIntro = {
 ========================================================= */
 
 export const missionSection = {
-  eyebrow: "Our Core Mission",
-  title: "Transforming Shop Floors Through",
-  highlight: "Real-Time IIoT Automation",
+  eyebrow: "Our Mission",
+  title: "Helping Factories Eliminate",
+  highlight: "Paperwork & Blind Spots",
   description:
-    "Our mission is to eliminate paper logbooks, hidden machine downtime, and manual quality bottlenecks by connecting every asset, station, and operator to an intelligent data layer.",
+    "Our goal is to replace manual registers, hidden machine delays, and slow quality checking with simple digital tools that save time every single day.",
   points: [
-    "Plug-and-play PLC, SCADA & sensor gateway integration",
-    "Automate electrical safety, performance & EOL test panels",
-    "Deliver instant WhatsApp & ANDON siren escalation alerts",
-    "Enforce 100% component and serial number traceability",
-    "Eliminate manual Excel reporting overhead and human entry error",
-    "Enable data-driven, ROI-focused manufacturing decisions"
+    "Connect seamlessly with your existing factory machines and testers",
+    "Automate product safety and performance checks before dispatch",
+    "Send instant WhatsApp and TV board alerts when lines stop",
+    "Track every product serial number from assembly to final dispatch",
+    "Remove hours of daily manual Excel typing and report writing",
+    "Help plant leaders make clear decisions backed by live facts"
   ]
 };
 
 export const visionSection = {
-  eyebrow: "Our Strategic Vision",
-  title: "Empowering 1,000+ Factories with",
-  highlight: "Industry 4.0 Ecosystems",
+  eyebrow: "Our Vision",
+  title: "Supporting 1,000+ Factories With",
+  highlight: "Simple Smart Systems",
   description:
-    "By 2030, Aplos Logix aims to be the undisputed leader in enterprise Industrial IoT and shop floor MES solutions across Asia and global manufacturing corridors."
+    "By 2030, Aplos Logix aims to be the most trusted partner for factories looking for reliable, easy-to-use automation and zero-defect quality systems."
 };
 
 /* =========================================================
@@ -187,25 +187,25 @@ export const impactStats = [
     numericEnd: 200,
     suffix: "+",
     label: "Factory Deployments",
-    sublabel: "Across Discrete & Process Mfg"
+    sublabel: "Across Manufacturing Plants"
   },
   {
     numericEnd: 50,
     suffix: "K+",
-    label: "Connected Sensors & PLCs",
-    sublabel: "Siemens, Fanuc, ABB & Omron"
+    label: "Connected Machines & Sensors",
+    sublabel: "Works With Major Brands"
   },
   {
     numericEnd: 99.8,
     suffix: "%",
-    label: "System Uptime SLA",
+    label: "Reliable System Uptime",
     sublabel: "24/7 Live Monitoring"
   },
   {
     numericEnd: 35,
     suffix: "%",
     label: "Average Downtime Reduction",
-    sublabel: "Within 90 Days of Launch"
+    sublabel: "Reported Across Active Lines"
   }
 ];
 
@@ -214,32 +214,32 @@ export const impactStats = [
 ========================================================= */
 
 export const iiotExcellence = {
-  eyebrow: "The IIoT Continuum",
-  title: "From Raw Field Signals to",
-  highlight: "Enterprise ROI",
+  eyebrow: "How We Work With You",
+  title: "Simple Rollout from Day One to",
+  highlight: "Daily Results",
   description:
-    "Our unified IIoT platform spans field connectivity, edge compute analytics, automated ANDON alerts, and enterprise ERP integration.",
+    "We guide your team from reviewing existing machines and check sheets all the way to automated testing, live dashboards, and daily reports.",
   stages: [
     {
       icon: Database,
       number: "01",
-      title: "Connect & Ingest",
-      description: "Non-intrusive OPC-UA, Modbus & RS485 edge connectivity capturing high-frequency cycle times, voltages & PMC data.",
-      items: ["PLC/SCADA Adapters", "1 KHz Sensor Sampling", "Multi-Brand Hardware Support"]
+      title: "Study & Connect",
+      description: "We review your production lines, test benches, and reporting needs, then connect safely to your existing equipment.",
+      items: ["Existing Machines", "Safety Test Panels", "Zero Line Disruption"]
     },
     {
       icon: BrainCircuit,
       number: "02",
-      title: "Process & Analyze",
-      description: "Edge and cloud algorithms calculating real-time Availability, Performance, Quality, Downtime Pareto & EMS demand.",
-      items: ["Live OEE Engine", "Defect Pareto Root-Cause", "Energy & CO2 Tracking"]
+      title: "Automate & Track",
+      description: "Digital checklists, automated quality limits, energy tracking, and live downtime screens replace scattered paper logs.",
+      items: ["Paperless Checks", "Downtime Reasons", "Serial Number Tracking"]
     },
     {
       icon: Rocket,
       number: "03",
-      title: "Automate & Scale",
-      description: "Instant WhatsApp ANDON alerts, automated rating label printing, mobile work orders, and bi-directional SAP REST APIs.",
-      items: ["WhatsApp/SMS Alerts", "Rating Label Printing", "SAP/ERP Integration"]
+      title: "Alert, Print & Support",
+      description: "Supervisors get instant WhatsApp alerts, verified units print labels automatically, and our support team stays by your side.",
+      items: ["WhatsApp Alerts", "Automatic Label Printing", "SAP / ERP Sync"]
     }
   ]
 };
@@ -249,50 +249,50 @@ export const iiotExcellence = {
 ========================================================= */
 
 export const vision2030 = {
-  eyebrow: "Strategic Vision 2030",
-  title: "Pioneering the Next Era of",
+  eyebrow: "Looking Ahead",
+  title: "Helping Factories Move Toward",
   highlight: "Zero-Defect Manufacturing",
   description:
-    "Our roadmap focuses on AI predictive maintenance, autonomous ANDON routing, and carbon footprint reduction for green smart factories.",
+    "Our goal is clear: simple systems that catch defects early, reduce machine breakdowns, and cut wasted electricity across every plant.",
   statement:
-    "By bridging legacy plant hardware with cloud AI analytics, Aplos Logix empowers manufacturers to achieve world-class OEE and 100% serial product quality.",
+    "By pairing practical hardware automation with clear, easy-to-use software, Aplos Logix helps manufacturers achieve reliable output and 100% tracked quality.",
   metrics: [
-    { value: "100%", label: "Serial Traceability" },
-    { value: "<50ms", label: "Edge Signal Latency" },
-    { value: "35%", label: "Downtime Reduction" }
+    { value: "100%", label: "Product Tracking" },
+    { value: "24/7", label: "Live Factory View" },
+    { value: "35%", label: "Less Downtime" }
   ]
 };
 
 /* =========================================================
-   TECHNOLOGY EXCELLENCE
+   TECHNOLOGY EXCELLENCE (Kept as Customer-Focused Rollout Pillars)
 ========================================================= */
 
 export const technologyExcellence = {
-  eyebrow: "Our Tech Architecture",
-  title: "Engineered for High-Frequency",
-  highlight: "Industrial Reliability",
+  eyebrow: "Why Our Systems Work",
+  title: "Built for Dependable",
+  highlight: "Shop-Floor Performance",
   description:
-    "Built on resilient edge-computing frameworks, secure encrypted data buses, and modular microservices.",
+    "Practical engineering designed for real factory floors — simple for operators, clear for supervisors, and reliable around the clock.",
   items: [
     {
       icon: Cpu,
-      title: "Edge Gateway Computing",
-      description: "Non-intrusive edge nodes processing sensor data locally with store-and-forward memory."
+      title: "Works Even Offline",
+      description: "Local factory stations continue testing and saving data smoothly even if internet drops."
     },
     {
       icon: Network,
-      title: "Multi-Protocol Hardware Bus",
-      description: "Native support for OPC-UA, Modbus TCP/RTU, Profinet, Profibus, EtherCAT & CANbus."
+      title: "Fits Existing Equipment",
+      description: "Connects cleanly with your current machines, meters, scanners, and printers."
     },
     {
       icon: Cloud,
-      title: "Real-Time Cloud & LAN Sync",
-      description: "Sub-second streaming to local plant servers or secure cloud dashboards over TLS 1.3."
+      title: "Local or Cloud Access",
+      description: "Run privately inside your factory network or view multiple plants securely online."
     },
     {
       icon: Workflow,
-      title: "ERP & MES REST APIs",
-      description: "Bi-directional REST API connectors for SAP, Oracle, Tally, and custom shop floor systems."
+      title: "Business System Ready",
+      description: "Shares daily production and dispatch records smoothly with SAP, Tally, and ERPs."
     }
   ]
 };

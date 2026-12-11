@@ -17,125 +17,125 @@ import {
 import industryBanner from "../assets/image/industry.webp";
 
 export const industriesHero = {
-  title: "Industries We Transform",
-  highlight: "Smart Solutions. Real Impact.",
+  title: "Industries We Help",
+  highlight: "Practical Solutions. Real Results.",
   description:
-    "Aplos Logix delivers data-driven systems for diverse manufacturing industries—helping factories improve quality, achieve full traceability, maximize OEE and gain live production visibility.",
-  image:industryBanner,
+    "Aplos Logix helps factories across industries automate quality checks, track every product from start to dispatch, cut unplanned machine downtime, and view live output clearly.",
+  image: industryBanner,
 };
 
 export const industryCards = [
   {
     title: "White Goods & Home Appliances",
-    text: "Automated safety testing, performance validation, balancing, quality control and production monitoring for appliance manufacturing.",
+    text: "Automated safety testing, load validation, label printing, and live line monitoring for appliance manufacturing.",
     image:
       "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1000&q=85",
   },
 
   {
     title: "Battery Manufacturing",
-    text: "Production monitoring, quality validation, safety testing and process data management across battery manufacturing operations.",
+    text: "Serial-number tracking for cells and packs, automated testing records, and paperless quality checks for EV batteries.",
     image:
       "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1000&q=85",
   },
 
   {
     title: "Automotive Components",
-    text: "Production testing, process monitoring, quality checks and real-time dashboards for automotive component manufacturing.",
+    text: "Station-by-station inspection records, automated testing capture, and live line status for automotive suppliers.",
     image:
       "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1000&q=85",
   },
 
   {
     title: "General Manufacturing",
-    text: "Machine connectivity, OEE monitoring, downtime analysis, quality management and plant-wide production visibility.",
+    text: "Automatic machine data collection, downtime tracking, digital checklists, and daily management reports.",
     image:
       "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=85",
   },
 
   {
     title: "Production & Assembly Lines",
-    text: "Digital production monitoring, ANDON dashboards, station status, quality checks and real-time operational insights.",
+    text: "Live target vs output screens, factory TV alerts, operator checklists, and instant delay notifications.",
     image:
       "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1000&q=85",
   },
 
   {
     title: "Industrial Equipment Manufacturing",
-    text: "Safety testing, performance validation, reliability monitoring and digital quality workflows for industrial equipment production.",
+    text: "Automated safety testing, performance verification, lab test records, and paperless quality sign-offs.",
     image:
       "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=85",
   },
 ];
 
 export const industryStats = [
-  { value: "200+", label: "Factory Installations" },
-  { value: "50K+", label: "Devices Connected" },
-  { value: "99.8%", label: "System Uptime" },
-  { value: "24/7", label: "Operational Monitoring" },
+  { value: "200+", label: "Factory Deployments" },
+  { value: "50K+", label: "Connected Machines" },
+  { value: "99.8%", label: "Reliable Uptime" },
+  { value: "24/7", label: "Live Factory View" },
 ];
 
 export const useCases = [
   {
     icon: ClipboardCheck,
-    title: "End-of-Line Testing",
-    text: "Automate test execution and capture results in real time.",
+    title: "Automated Final Testing",
+    text: "Run product checks automatically and lock faulty items before dispatch.",
   },
   {
     icon: QrCode,
-    title: "Production Traceability",
-    text: "Track components and assemblies across the production flow.",
+    title: "Product Traceability",
+    text: "Track components and finished units across every factory station.",
   },
   {
     icon: ShieldCheck,
-    title: "Quality Inspection",
-    text: "Perform in-line and final inspections with digital workflows.",
+    title: "Paperless Quality Checks",
+    text: "Replace manual inspection registers with guided digital checklists.",
   },
   {
     icon: BarChart3,
-    title: "Rejection Analytics",
-    text: "Analyze rejection trends and identify root causes faster.",
+    title: "Rejection Analysis",
+    text: "See why defects happen most often and fix quality issues faster.",
   },
   {
     icon: Workflow,
-    title: "Reliability Lab Records",
-    text: "Manage lab tests and traceable reliability records.",
+    title: "Quality Lab Records",
+    text: "Store reliability and lab test results cleanly under serial history.",
   },
   {
     icon: Siren,
-    title: "Smart ANDON Monitoring",
-    text: "Detect issues instantly and trigger responsive actions.",
+    title: "Floor Displays & Alerts",
+    text: "Highlight machine stops on TV boards and WhatsApp so teams respond fast.",
   },
   {
     icon: Gauge,
-    title: "OEE Monitoring",
-    text: "Track OEE by line, machine and shift.",
+    title: "Machine Efficiency (OEE)",
+    text: "Track running hours, speed, and output across lines and shifts.",
   },
   {
     icon: TimerReset,
     title: "Downtime Analysis",
-    text: "Identify repeated causes and reduce production losses.",
+    text: "Spot repeated stoppage causes and cut wasted production hours.",
   },
   {
     icon: QrCode,
-    title: "Label Printing",
-    text: "Generate and print product, rating plate, QR and MRP labels directly from production data.",
-    preview: "Product Data → Label Generate → Print → Apply",
+    title: "Automatic Label Printing",
+    text: "Print QR, barcode, MRP, and rating labels only after units pass all checks.",
+    preview: "Check Passed → Print Label → Apply",
   },
   {
     icon: FileSpreadsheet,
-    title: "Daily Reporting",
-    text: "Automate daily production and quality reports.",
+    title: "Automated Daily Reports",
+    text: "Send clean production and quality summaries daily with zero typing.",
   },
   {
     icon: RadioTower,
-    title: "Live Data",
-    text: "See production and process data as it happens.",
+    title: "Live Production Data",
+    text: "View machine counts, test values, and line progress as it happens.",
   },
   {
     icon: Factory,
-    title: "Plant Visibility",
-    text: "Unify machine, line and plant-level performance views.",
+    title: "Multi-Plant Visibility",
+    text: "Check machine, line, and plant performance from one screen.",
   },
 ];
 

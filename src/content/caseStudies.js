@@ -14,90 +14,90 @@ import {
 } from "lucide-react";
 
 export const caseStudiesHero = {
-  eyebrow: "Factory Solution Stories",
-  title: "From Shop-Floor Challenge to Connected Operation",
+  eyebrow: "Real Customer Results",
+  title: "How Factories Solve Daily Production & Quality Challenges",
   description:
-    "Explore practical manufacturing solution patterns across digital quality, test automation, live production data, serial traceability and reporting. Each story shows the problem, connected workflow and operational outcome.",
+    "See how manufacturers use Aplos Logix to automate testing, track every product by serial number, print accurate QR labels, and replace scattered spreadsheets with clear daily reports.",
 };
 
 export const caseStudies = [
   {
     tag: "Case Study 01",
-    title: "White Goods Manufacturing — Digital End-of-Line Quality & Test Traceability",
+    title: "White Goods Manufacturing — Digital Quality Checks & Product Tracking",
     summary:
-      "A connected end-of-line quality workflow that links product identity, model-specific limits, safety and performance tests, PASS/FAIL decisions, alerts and daily reporting.",
+      "A connected end-of-line quality setup that links product identity, model test limits, automated safety checks, PASS/FAIL blocking, WhatsApp alerts, and daily reporting.",
     challenge:
-      "Test results were spread across stations and files, making serial-wise history difficult to retrieve and increasing manual effort for daily quality reporting.",
+      "Test records were scattered across stations and paper files, making it slow to look up product history and tiring to prepare daily quality reports manually.",
     solution:
-      "DigiQA connected serial scanning, model master rules, tester and panel data capture, limit validation, result storage, serial search and automated report generation.",
+      "DigiQA connected barcode scanning, product rules, and automated safety/performance test panels — saving every check under the product serial number and generating daily reports automatically.",
     industry: "White Goods & Home Appliances",
     image: "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1400&q=90",
-    modules: ["DigiQA", "Serial Search", "Safety Test Panel", "Automated Reports", "ANDON", "Traceability"],
+    modules: ["DigiQA", "Serial Search", "SARAL Test Panel", "Auto Reports", "Floor Alerts", "Product Tracking"],
     outcomes: [
-      "One searchable quality history for every product serial number",
-      "Consistent test validation against model-specific limits",
-      "Automated shift and daily quality reporting",
-      "Live rejection and station-status visibility for faster response",
+      "Complete searchable quality history for every product serial number",
+      "Consistent automatic test checking for every model variant",
+      "Daily and shift quality reports created automatically",
+      "Live rejection and station status visible right on the shop floor",
     ],
-    flow: ["Scan Serial", "Load Test Plan", "Run Tests", "Validate Limits", "Save History", "Report & Alert"],
+    flow: ["Scan Serial", "Load Model Rules", "Run Auto Tests", "Check Limits", "Save History", "Print & Alert"],
   },
   {
     tag: "Case Study 02",
-    title: "Rotating Component Production — Balancing, Runout & Reliability Data Intelligence",
+    title: "Rotating Components — Unified Testing & Reliability History",
     summary:
-      "A unified data layer for balancing, runout and reliability records so production and quality teams can follow one part across process stages and review results from a single interface.",
+      "One organized system combining balancing, runout, and reliability test results so quality and production teams can check a part's full history from a single screen.",
     challenge:
-      "Balancing, runout and reliability information existed in separate machine tables and manual records, slowing serial-level investigation and consolidated reporting.",
+      "Balancing, runout, and lab reliability numbers sat in separate machines and manual logs, slowing down quality investigations and combined reporting.",
     solution:
-      "Aplos Logix centralized machine data, test outcomes and reliability records, added search and filters, standardized PASS/FAIL logic and enabled dashboard and report views.",
-    industry: "Automotive / Rotating Components",
+      "Aplos Logix brought machine measurements, automated pass/fail results, and lab records together around the part serial number with instant search and easy export.",
+    industry: "Automotive / Precision Components",
     image: "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1400&q=90",
-    modules: ["Live Data", "Balancing Data", "Runout", "Reliability Lab", "Serial Search", "Daily Reports"],
+    modules: ["Live Data", "Balancing Checks", "Runout History", "Lab Records", "Serial Search", "Daily Reports"],
     outcomes: [
-      "Consolidated process and reliability history around the part identity",
-      "Faster investigation of abnormal balancing and runout results",
-      "Consistent dashboard views with search, filters and export",
-      "Reduced dependence on manually combining records from multiple sources",
+      "All process and lab history linked clearly to each part serial number",
+      "Much faster root-cause checks when balancing or runout fails",
+      "Clear dashboard with instant search, filters, and Excel export",
+      "No more manually merging files from multiple test benches",
     ],
-    flow: ["Scan Part", "Capture Machine Data", "Validate Result", "Add Reliability Record", "Search History", "Export Report"],
+    flow: ["Scan Part", "Capture Readings", "Verify Pass/Fail", "Add Lab Record", "Search Anytime", "Export Report"],
   },
   {
     tag: "Case Study 03",
-    title: "Regulatory QR & Label Operations — Controlled Batch Printing and Traceable Export",
+    title: "QR & Product Labelling — Error-Free Batch Printing & Tracking",
     summary:
-      "A structured XML-to-print workflow for QR batch ingestion, duplicate prevention, active-batch control, recoverable print queues and status-based export.",
+      "A controlled QR and barcode labelling workflow that prevents duplicate prints, tracks approved active batches, resumes safely after pauses, and exports verified dispatch lists.",
     challenge:
-      "Large QR batches required safe upload, queue control, duplicate protection, print-state recovery and final export without losing the original batch relationships.",
+      "High-volume QR label batches needed strict control to prevent duplicate QR codes, avoid printing from wrong batches, and track printed vs pending counts cleanly.",
     solution:
-      "The workflow parses XML batches, stores QR records, validates duplicates, prints only from active batches, manages PENDING/PRINTING/PRINTED states and exports filtered records back into the required XML structure.",
+      "Our system manages approved label batches automatically, blocks duplicate QR codes, prints strictly from active verified jobs, and keeps clean batch completion records.",
     industry: "Regulated Product Labelling",
     image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1400&q=90",
-    modules: ["XML Batch Ingestion", "QR Mapping", "Print Queue", "Duplicate Control", "Status Recovery", "XML Export"],
+    modules: ["Batch Control", "QR Label Printing", "Print Queue", "Duplicate Prevention", "Progress Tracking", "Verified Export"],
     outcomes: [
-      "Controlled printing from approved active batches",
-      "Duplicate prevention across queued and printed QR records",
-      "Clear batch, status and printed-count visibility",
-      "Traceable filtered export for downstream compliance workflows",
+      "Strict label printing strictly from approved active production batches",
+      "Zero duplicate QR labels across queued and printed runs",
+      "Live visibility of batch size, pending counts, and printed totals",
+      "Clean, verified export records ready for dispatch and compliance",
     ],
-    flow: ["Upload XML", "Parse Batch", "Validate Duplicate", "Queue", "Print", "Export XML"],
+    flow: ["Load Batch", "Verify Unique Codes", "Approve Batch", "Queue Print", "Print Labels", "Export Records"],
   },
 ];
 
 export const caseStudyProcess = [
-  { step: "01", title: "Understand", text: "Map the process, current data sources, controls, reports and operational pain points." },
-  { step: "02", title: "Connect", text: "Integrate machines, panels, scanners, databases and existing shop-floor workflows." },
-  { step: "03", title: "Digitize", text: "Create structured master data, validations, serial history, dashboards and reports." },
-  { step: "04", title: "Improve", text: "Use live data, downtime, rejection and test trends to support continuous improvement." },
+  { step: "01", title: "Understand", text: "Study your line workflow, current paperwork, test stations, and daily pain points." },
+  { step: "02", title: "Connect", text: "Connect cleanly with your existing machines, testers, scanners, and label printers." },
+  { step: "03", title: "Simplify", text: "Set up digital checklists, product rules, live screens, and automatic reports." },
+  { step: "04", title: "Improve", text: "Use clear delay, rejection, and efficiency views to keep improving daily output." },
 ];
 
 export const deliveredSolutions = [
-  { icon: ClipboardCheck, title: "DigiQA / QMS", text: "Digital quality workflows and controlled records" },
-  { icon: Gauge, title: "OEE", text: "Availability, performance and quality visibility" },
-  { icon: TimerReset, title: "Downtime", text: "Reason capture, loss trends and response visibility" },
-  { icon: FileSpreadsheet, title: "Daily Reports", text: "Automated shift and daily insight delivery" },
-  { icon: QrCode, title: "Serial Mapping", text: "Unit and component traceability across process stages" },
-  { icon: RadioTower, title: "Live Data", text: "Real-time machine, tester and process visibility" },
-  { icon: BarChart3, title: "Analytics", text: "Trends, comparisons and operational decisions" },
+  { icon: ClipboardCheck, title: "DigiQA Quality", text: "Paperless inspections and audit-ready records" },
+  { icon: Gauge, title: "Machine Efficiency", text: "Live uptime, running speed, and output tracking" },
+  { icon: TimerReset, title: "Downtime Tracking", text: "Clear stoppage reasons and faster issue resolution" },
+  { icon: FileSpreadsheet, title: "Daily Reports", text: "Automated shift and daily summaries with zero typing" },
+  { icon: QrCode, title: "Serial Tracking", text: "Product and part tracking across every station" },
+  { icon: RadioTower, title: "Live Floor Data", text: "Real-time machine and tester status anywhere" },
+  { icon: BarChart3, title: "Clear Trends", text: "Shift comparisons, top delays, and quality insights" },
   { icon: Workflow, title: "Automation", text: "Queue, alert, validation and reporting workflows" },
   { icon: Search, title: "Fast Search", text: "Serial-wise product and test history retrieval" },
   { icon: ShieldCheck, title: "Controlled Access", text: "Role-based screens and secure operational actions" },

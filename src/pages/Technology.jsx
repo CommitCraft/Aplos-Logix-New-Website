@@ -25,7 +25,7 @@ export default function Technology() {
       <section className="relative overflow-hidden bg-gradient-to-br from-white via-blue-50/50 to-sky-100/70 soft-grid">
         <Container className="grid gap-10 py-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:py-14">
           <div className="relative z-10">
-            <Breadcrumbs current="Technology" />
+            <Breadcrumbs current="How It Works" />
             <p className="mt-5 inline-flex rounded-md border border-blue-200 bg-white px-3 py-1 text-xs font-black uppercase tracking-[0.18em] text-blue-700">
               {technologyHero.eyebrow}
             </p>
@@ -39,8 +39,8 @@ export default function Technology() {
               {technologyHero.description}
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <ButtonLink to="/contact" variant="primary" arrow>
-                Discuss Integration
+              <ButtonLink to="/contact?type=demo" variant="primary" arrow>
+                Book a Demo
               </ButtonLink>
               <ButtonLink to="/solutions" variant="secondary">
                 Explore Solutions
@@ -75,10 +75,10 @@ export default function Technology() {
 
             <div className="lg:sticky lg:top-24">
               <SectionHeading
-                eyebrow="Reference Architecture"
-                title="A Layered System from"
-                highlight="Device to Decision"
-                description="Each layer has a clear job. Equipment keeps running locally, data stays structured, applications remain modular and users see only the information and actions they need."
+                eyebrow="Step by Step"
+                title="How Your Factory"
+                highlight="Connects Safely"
+                description="Every part has a clear purpose. Machines keep running uninterrupted on the shop floor, records stay safe and organized, and your team gets clear live visibility."
               />
             </div>
 
@@ -91,27 +91,25 @@ export default function Technology() {
 
               <div className="aplos-grid rounded-3xl bg-blue-950 p-6 text-white">
                 <p className="text-xs font-black uppercase tracking-[0.18em] text-orange-400">
-                  Design Principle
+                  Our Approach
                 </p>
 
                 <h3 className="mt-2 text-xl font-black leading-tight">
-                  Decouple the shop floor from the dashboard.
+                  Keep machines running smoothly — even without internet.
                 </h3>
 
                 <p className="mt-3 text-sm leading-6 text-blue-100/80">
-                  Machines, gateways, databases and applications should be
-                  independently maintainable. This makes upgrades safer and
-                  expansion easier.
+                  Testing, quality checks, and machine monitoring never rely on fragile connections. Everything keeps working cleanly on site and grows easily as you add more lines.
                 </p>
 
                 {/* PRINCIPLES */}
 
                 <div className="mt-5 grid gap-3 sm:grid-cols-2">
                   {[
-                    "Local operation first",
-                    "Structured data contracts",
-                    "Modular applications",
-                    "Controlled integrations",
+                    "Works smoothly offline too",
+                    "Organized audit-ready records",
+                    "Add modules at your pace",
+                    "Syncs cleanly with ERP",
                   ].map((item) => (
                     <div
                       key={item}
@@ -136,10 +134,10 @@ export default function Technology() {
         <Container>
           <SectionHeading
             center
-            eyebrow="Integration Coverage"
-            title="Connect the Real"
-            highlight="Factory Floor"
-            description="Aplos Logix can collect identity, status, measurements, counts, test results and events from heterogeneous shop-floor sources."
+            eyebrow="Equipment Coverage"
+            title="Connects Everything on"
+            highlight="Your Shop Floor"
+            description="Collect counts, live machine status, test results, and meter readings from the equipment you already have."
           />
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {integrationSources.map((item) => (
@@ -155,10 +153,10 @@ export default function Technology() {
       <section className="py-12">
         <Container>
           <SectionHeading
-            eyebrow="Data Journey"
-            title="From Raw Signal to"
-            highlight="Operational Action"
-            description="The data pipeline is designed to make live information dependable enough for quality decisions, traceability and automated workflows."
+            eyebrow="Step-by-Step Flow"
+            title="From Machine Signal to"
+            highlight="Daily Action"
+            description="Built so plant teams always have accurate, trustworthy data for quality checks, tracking, and reports."
           />
           <div className="mt-2 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
             {dataPipeline.map((item, index) => (
@@ -194,10 +192,10 @@ export default function Technology() {
           <SectionHeading
             center
             light
-            eyebrow="Deployment"
-            title="Choose the Right"
-            highlight="Deployment Model"
-            description="The architecture can remain plant-local, operate in hybrid mode or connect to centralized services based on network, governance and business requirements."
+            eyebrow="Deployment Options"
+            title="Choose How You Want to"
+            highlight="Run the System"
+            description="Run everything privately inside your factory network, access it securely online, or combine both."
           />
 
           {/* CARDS */}
@@ -298,9 +296,9 @@ export default function Technology() {
       <section className="bg-slate-50 py-12">
         <Container>
           <SectionHeading
-            eyebrow="Technology Capabilities"
-            title="Built for Integration, Resilience and"
-            highlight="Continuous Improvement"
+            eyebrow="Built for Factories"
+            title="Reliable, Safe, and Ready to"
+            highlight="Grow With Your Plant"
           />
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {technologyHighlights.map((item) => (
@@ -315,10 +313,10 @@ export default function Technology() {
           <div className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:items-center">
             <div>
               <SectionHeading
-                eyebrow="Reliability & Governance"
-                title="Keep Industrial Data"
-                highlight="Dependable"
-                description="A connected factory is valuable only when its data flow is resilient, traceable and controlled."
+                eyebrow="Reliability & Data Safety"
+                title="Keep Factory Data"
+                highlight="Accurate & Safe"
+                description="Your testing, production, and quality records stay dependable, traceable, and controlled."
               />
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -336,9 +334,9 @@ export default function Technology() {
       </section>
 
       <CTASection
-        title="Future-Ready. Secure. Industrial."
-        text="Let’s design a practical integration architecture for your machines, test panels, data systems and operational dashboards."
-        button="Request Technology Consultation"
+        title="Simple. Reliable. Factory-Ready."
+        text="Let’s discuss the simplest way to connect your machines, test stations, and daily reporting."
+        button="Book a Live Demo"
       />
     </main>
   );

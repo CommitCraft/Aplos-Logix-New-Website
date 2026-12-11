@@ -19,7 +19,7 @@ export default function CaseStudies() {
               <p className="mt-5 max-w-3xl text-base leading-7 text-slate-600">{caseStudiesHero.description}</p>
             </div>
             <div className="grid grid-cols-2 gap-3">
-              {["Quality & Test Automation", "Production Intelligence", "Traceability & Search", "Reports & Alerts"].map((item) => (
+              {["Automated Quality Testing", "Live Production Tracking", "Serial Product History", "Instant Reports & Alerts"].map((item) => (
                 <div key={item} className="rounded-2xl border border-blue-100 bg-white p-4 text-sm font-black text-blue-950 shadow-sm">{item}</div>
               ))}
             </div>
@@ -29,14 +29,14 @@ export default function CaseStudies() {
 
       <section className="py-12">
         <Container>
-          <SectionHeading eyebrow="Featured Story" title="Connected Quality from Serial Scan to" highlight="Final Report" description="A detailed example of how identity, test automation, validation, traceability and reporting can work as one connected flow." />
+          <SectionHeading eyebrow="Featured Story" title="Connected Quality from Serial Scan to" highlight="Final Report" description="See how product scanning, automated testing, pass/fail limits, serial tracking, and daily reports work together smoothly." />
           <div className="mt-8"><CaseStudyCard item={caseStudies[0]} featured /></div>
         </Container>
       </section>
 
       <section className="bg-slate-50 py-12">
         <Container>
-          <SectionHeading eyebrow="More Solution Stories" title="Different Factory Problems." highlight="One Connected Approach." description="The architecture stays modular while the workflow adapts to the actual production, test and compliance requirement." />
+          <SectionHeading eyebrow="More Solution Stories" title="Different Factory Problems." highlight="One Practical Approach." description="Start with the exact workflow you need — whether it is testing records, machine monitoring, or error-free label printing." />
           <div className="mt-8 grid gap-6 xl:grid-cols-2">
             {caseStudies.slice(1).map((item) => <CaseStudyCard key={item.title} item={item} />)}
           </div>
@@ -45,7 +45,7 @@ export default function CaseStudies() {
 
       <section className="py-12">
         <Container>
-          <SectionHeading center eyebrow="Delivery Method" title="From Plant Problem to" highlight="Operational Improvement" description="Case studies become credible when the page explains the actual system journey, not just a list of marketing percentages." />
+          <SectionHeading center eyebrow="How We Deliver" title="From Plant Problem to" highlight="Daily Improvement" description="We follow a clear four-step path to solve shop-floor bottlenecks without disturbing active production." />
           <div className="mt-8 grid gap-4 lg:grid-cols-4">
             {caseStudyProcess.map((item, index) => (
               <article key={item.title} className="relative rounded-3xl border border-slate-200 bg-white p-6">
@@ -61,7 +61,7 @@ export default function CaseStudies() {
 
       <section className="bg-blue-950 py-12 text-white aplos-grid">
         <Container>
-          <SectionHeading light center eyebrow="Capabilities Delivered" title="Solutions Across Quality, Production and" highlight="Traceability" description="Mix only the modules required for the plant problem—without forcing a monolithic rollout." />
+          <SectionHeading light center eyebrow="Solutions Delivered" title="Everything Across Quality, Production and" highlight="Product Tracking" description="Pick only what your plant needs today — without forcing a heavy all-at-once setup." />
           <div className="mt-8 grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
             {deliveredSolutions.map((item) => {
               const Icon = item.icon;
@@ -77,7 +77,7 @@ export default function CaseStudies() {
         </Container>
       </section>
 
-      <CTASection title="Your Factory Story Can Be Next" text="Bring us one production, quality, test, traceability or reporting problem. We’ll map the data flow and propose a practical connected solution." button="Discuss Your Use Case" />
+      <CTASection title="Your Factory Story Can Be Next" text="Share your production, testing, tracking, or daily reporting challenge. We will suggest a simple, practical solution for your lines." button="Discuss Your Requirement" />
     </main>
   );
 }

@@ -12,7 +12,7 @@ export default function ArchitectureStack({ layers }) {
               <div className="flex gap-4">
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-50 to-blue-100 text-blue-700"><Icon size={23} /></span>
                 <div>
-                  <p className="text-[11px] font-black uppercase tracking-[0.2em] text-orange-500">Layer {layers.length - index}</p>
+                  <p className="text-[11px] font-black uppercase tracking-[0.2em] text-orange-500">Step {layers.length - index}</p>
                   <h3 className="mt-1 text-xl font-black text-blue-950">{layer.title}</h3>
                   <p className="mt-2 text-sm leading-6 text-slate-600">{layer.text}</p>
                 </div>

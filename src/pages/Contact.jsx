@@ -19,9 +19,9 @@ export default function Contact() {
 
   // Determine initial selected requirement based on typeParam
   const getInitialRequirement = () => {
-    if (typeParam === "assessment") return "Factory Assessment & IIoT Audit";
-    if (typeParam === "demo") return "Book Live IIoT & DigiQA Demo";
-    if (typeParam === "support") return "Technical Support & SLA Inquiry";
+    if (typeParam === "assessment") return requirementOptions[1];
+    if (typeParam === "demo") return requirementOptions[0];
+    if (typeParam === "support") return requirementOptions[2];
     return "";
   };
 
@@ -94,20 +94,20 @@ export default function Contact() {
 
   // Dynamic header titles based on inquiry type
   const formHeadline = typeParam === "assessment"
-    ? "Schedule On-site Factory Assessment"
+    ? "Schedule a Factory Visit & Study"
     : typeParam === "demo"
-    ? "Book a Live IIoT Platform Demo"
+    ? "Book a Live Demo"
     : typeParam === "support"
-    ? "Contact Technical Support & Engineering"
+    ? "Contact Support Team"
     : "Send Us a Message";
 
   const formSubtext = typeParam === "assessment"
-    ? "Request an on-site audit of your shop-floor machines, test panels & quality workflows."
+    ? "Request a factory visit to review your machines, test stations, and daily quality workflow."
     : typeParam === "demo"
-    ? "Schedule a live 1-on-1 walkthrough of DigiQA, OEE telemetry, ANDON & test rig features."
+    ? "Schedule a live walkthrough of DigiQA, live production tracking, label printing, and SARAL test panels."
     : typeParam === "support"
-    ? "Direct engineering support line for existing deployments, SLA inquiries & hardware sync."
-    : "Fill in the form and our engineering team will get back to you promptly.";
+    ? "Reach our support team quickly for help with your existing factory setup."
+    : "Fill in your details and our team will get back to you promptly.";
 
   // Form Submit Handler
   const onSubmit = async (event) => {
@@ -243,14 +243,14 @@ export default function Contact() {
                     <MessageCircle size={20} />
                   </span>
                   <div>
-                    <h2 className="font-black text-[#04264c]">WhatsApp Engineering Desk</h2>
+                    <h2 className="font-black text-[#04264c]">Chat on WhatsApp</h2>
                     <p className="mt-1 text-xs text-slate-600 leading-relaxed font-medium">
-                      Need immediate help with DigiQA, PLC connectivity, or SARAL Test Panels?
+                      Need quick help with DigiQA, machine connection, or SARAL test panels?
                     </p>
                   </div>
                 </div>
                 <a
-                  href="https://wa.me/918448055732?text=Hi%20Aplos%20Logix%20Team%2C%20I%20would%20like%20to%20discuss%20IIoT%20%2F%20DigiQA%20%2F%20Test%20Rig%20solutions."
+                  href="https://wa.me/918448055732?text=Hi%20Aplos%20Logix%20Team%2C%20I%20would%20like%20to%20discuss%20DigiQA%20%2F%20Test%20Panels%20%2F%20Factory%20Automation%20solutions."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-black text-white shadow-sm transition hover:bg-emerald-700"

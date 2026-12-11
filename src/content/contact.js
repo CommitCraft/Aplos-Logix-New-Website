@@ -3,8 +3,8 @@ import { company } from "./site";
 import contactBanner from "../assets/image/contect.svg";
 
 export const contactHero = {
-  title: "Let’s Build Something Smart Together",
-  description: "Tell us about your DigiQA, EMS, QMS, ANDON, OEE, downtime, traceability, live data or test automation requirement. We will help shape the right factory-ready solution.",
+  title: "Let’s Improve Your Factory Operations Together",
+  description: "Tell us what you want to solve — live production monitoring, automated safety testing, paperless quality checks, machine downtime reduction, energy tracking, or custom factory automation.",
   image: contactBanner,
 };
 
@@ -51,24 +51,24 @@ export const contactCards = [
 ];
 
 export const helpCards = [
-  { icon: ClipboardCheck, title: "Factory Assessment", text: "Review current processes and identify opportunities for digitization, quality control and visibility." },
-  { icon: BarChart3, title: "DigiQA Demo", text: "See dashboards, serial search, reports, alerts and quality workflows in a focused demo." },
+  { icon: ClipboardCheck, title: "Factory Visit & Study", text: "Review your current lines and identify clear ways to automate testing, tracking, and daily reports." },
+  { icon: BarChart3, title: "Live DigiQA Demo", text: "See live dashboards, serial number search, label printing, and digital quality checks." },
   {
     icon: Workflow,
-    title: "EMS / QMS Consultation",
-    text: "Improve energy monitoring and quality processes with connected data, digital workflows and actionable insights.",
+    title: "Paperless Quality & Energy",
+    text: "Replace paper checklists and monitor electricity or utility usage across machines.",
   },
-  { icon: Gauge, title: "Production & OEE Monitoring", text: "Improve OEE, reduce downtime and gain real-time visibility across production lines." },
-  { icon: PanelTop, title: "Test Panel Consultation", text: "Discuss safety, RPM, runout, performance, HV, LC and IR test automation." },
+  { icon: Gauge, title: "Production & Downtime Tracking", text: "Track line output live, reduce machine delays, and improve daily productivity." },
+  { icon: PanelTop, title: "Automated Testing Panel", text: "Discuss SARAL automated electrical safety and performance testing for your products." },
 ];
 
 export const requirementOptions = [
-  "Book Live IIoT & DigiQA Demo",
-  "Factory Assessment & IIoT Audit",
-  "Technical Support & SLA Inquiry",
-  "OEE & Downtime Monitoring",
-  "EMS Energy Dashboard",
-  "QMS Quality Suite",
-  "Safety / Performance Test Panel",
-  "Custom IIoT Integration",
+  "Book a Live Demo",
+  "Factory Visit & Requirement Study",
+  "Support & Service Inquiry",
+  "Live Production & Downtime Monitoring",
+  "Automated Quality Testing Panel",
+  "Paperless Quality & Product Tracking (DigiQA)",
+  "Energy & Utility Monitoring",
+  "Custom Factory Automation",
 ];

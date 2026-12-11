@@ -142,13 +142,13 @@ export default function About() {
           <Container>
             <div className="mb-10 text-center">
               <span className="inline-block rounded-full bg-blue-100 px-4 py-1 text-[11px] font-bold uppercase tracking-widest text-blue-800">
-                The Platform Architecture
+                What We Deliver
               </span>
               <h2 className="mt-3 text-3xl font-black text-blue-950 sm:text-4xl">
-                Unified IIoT, Quality &amp; Execution Platform for Every Plant Team
+                Simple, Practical Solutions for Every Factory Team
               </h2>
               <p className="mt-2 text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">
-                Connect PLCs, automated test benches, energy meters, and shop-floor operators into one real-time manufacturing intelligence layer.
+                Connect your machines, automated test panels, energy meters, and shop-floor teams into one clear daily view.
               </p>
             </div>
 
@@ -286,10 +286,10 @@ export default function About() {
                 <div className="space-y-4">
                   <div className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
                     <span className="text-[10px] font-extrabold text-orange-400 uppercase tracking-widest block mb-1">
-                      01. Physical Field Devices
+                      01. Your Factory Equipment
                     </span>
-                    <p className="text-sm font-bold text-white">PLCs, Safety Test Panels &amp; Sensor Array</p>
-                    <p className="mt-1 text-xs text-blue-200/80">Siemens, Allen Bradley, Mitsubishi, Fanuc, Omron, Temperature/Pressure/Flow Meters</p>
+                    <p className="text-sm font-bold text-white">Machines, Safety Test Panels &amp; Utility Meters</p>
+                    <p className="mt-1 text-xs text-blue-200/80">Works smoothly with Siemens, Allen Bradley, Mitsubishi, Fanuc, Omron, and legacy testers</p>
                   </div>
 
                   <div className="flex justify-center -my-2">
@@ -298,10 +298,10 @@ export default function About() {
 
                   <div className="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur">
                     <span className="text-[10px] font-extrabold text-orange-400 uppercase tracking-widest block mb-1">
-                      02. Aplos Edge Node Computing
+                      02. Reliable Data Capture &amp; Checks
                     </span>
-                    <p className="text-sm font-bold text-white">High-Frequency Ingestion &amp; Protocol Conversion</p>
-                    <p className="mt-1 text-xs text-blue-200/80">OPC-UA, Modbus TCP/RTU, MQTT, Store-and-Forward Memory Buffer</p>
+                    <p className="text-sm font-bold text-white">Automatic Collection &amp; Quality Rules</p>
+                    <p className="mt-1 text-xs text-blue-200/80">Captures counts and test values accurately — works smoothly even if internet disconnects</p>
                   </div>
 
                   <div className="flex justify-center -my-2">
@@ -310,16 +310,16 @@ export default function About() {
 
                   <div className="rounded-2xl border border-orange-400/40 bg-orange-500/10 p-4 backdrop-blur">
                     <span className="text-[10px] font-extrabold text-orange-400 uppercase tracking-widest block mb-1">
-                      03. Production Intelligence &amp; Action
+                      03. Clear Dashboards &amp; Daily Action
                     </span>
-                    <p className="text-sm font-bold text-white">Live OEE, Rejection Pareto, ANDON &amp; ERP Sync</p>
-                    <p className="mt-1 text-xs text-blue-200/80">WhatsApp Alerts, Serial Barcode Printing, SAP REST API Connector</p>
+                    <p className="text-sm font-bold text-white">Live Output, Downtime Tracking, Labels &amp; ERP Sync</p>
+                    <p className="mt-1 text-xs text-blue-200/80">Instant WhatsApp Alerts, Automatic Label Printing, Daily Excel Reports &amp; SAP Sync</p>
                   </div>
                 </div>
 
                 <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-blue-200 font-bold">
-                  <span>Plant-Wide Visibility</span>
-                  <span className="text-emerald-400 font-black">99.8% System Uptime SLA</span>
+                  <span>Clear Factory Visibility</span>
+                  <span className="text-emerald-400 font-black">99.8% Reliable Operation</span>
                 </div>
               </div>
             </div>
@@ -373,19 +373,19 @@ export default function About() {
                 </p>
 
                 <div className="mt-8 rounded-2xl border border-orange-200/80 bg-white p-6 shadow-sm">
-                  <p className="text-xs font-bold uppercase tracking-widest text-orange-600 mb-2">Pillars of Vision 2030</p>
+                  <p className="text-xs font-bold uppercase tracking-widest text-orange-600 mb-2">Key Focus Areas</p>
                   <ul className="space-y-3 text-xs font-bold text-slate-800">
                     <li className="flex items-center gap-2.5">
                       <span className="h-2 w-2 rounded-full bg-orange-500" />
-                      <span>Empower 1,000+ Manufacturing Plants across Asia &amp; Global Hubs</span>
+                      <span>Support 1,000+ Factories With Practical Automation</span>
                     </li>
                     <li className="flex items-center gap-2.5">
                       <span className="h-2 w-2 rounded-full bg-orange-500" />
-                      <span>100% Serial Number Traceability &amp; Digital Quality Gates</span>
+                      <span>100% Serial-Number Product Tracking &amp; Quality Checks</span>
                     </li>
                     <li className="flex items-center gap-2.5">
                       <span className="h-2 w-2 rounded-full bg-orange-500" />
-                      <span>AI Predictive Maintenance &amp; ESG Carbon Neutrality Support</span>
+                      <span>Proactive Machine Care &amp; Lower Energy Waste</span>
                     </li>
                   </ul>
                 </div>
@@ -527,13 +527,13 @@ export default function About() {
               {/* Info pills */}
               <div className="mt-6 flex flex-wrap gap-2.5">
                 <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-blue-100">
-                  Connected Factory
+                  Zero Paperwork
                 </span>
                 <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-blue-100">
-                  Real-Time Intelligence
+                  Live Factory View
                 </span>
                 <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-blue-100">
-                  AI-Ready Architecture
+                  Reliable Daily Results
                 </span>
               </div>
 

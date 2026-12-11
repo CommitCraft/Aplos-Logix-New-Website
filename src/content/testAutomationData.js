@@ -24,10 +24,10 @@ export const testAutomationData = {
   /* =========================================================
      INTRO
   ========================================================= */
-  eyebrow: "IIoT Test Automation",
+  eyebrow: "SARAL Automated Testing",
   title: "Automatic Safety & Performance Test Panel",
   description:
-    "An IIoT-enabled testing solution designed to automate electrical safety and performance testing, digitally log results, enforce pass/fail gates, and provide real-time production visibility.",
+    "An automated factory testing system designed to run electrical safety and performance checks, save digital test records automatically, lock faulty items from moving forward, and print labels only when units pass.",
 
   /* =========================================================
      BENEFITS
@@ -35,33 +35,33 @@ export const testAutomationData = {
   benefits: [
     {
       title: "Fully Automated Testing",
-      description: "Automate complete testing cycles with minimal operator intervention and sub-second pass/fail gating.",
+      description: "Runs complete product test cycles automatically with instant PASS / FAIL verification.",
       icon: Zap,
-      badge: "100% Automated",
+      badge: "Automated",
     },
     {
-      title: "Zero Dependency on Skilled Labour",
-      description: "Standardized automated workflows reduce human error, manual dependency, and operator variation.",
+      title: "Consistent, Error-Free Checks",
+      description: "Standardized test limits remove guesswork and manual operator error.",
       icon: ShieldCheck,
       badge: "Standardized",
     },
     {
-      title: "Digitally Logged Test Data",
-      description: "Every measured parameter (V, I, R, Ω) is securely captured with serial timestamp traceability.",
+      title: "Saved Serial Test Records",
+      description: "Every reading (voltage, current, resistance) is saved cleanly under the unit serial number.",
       icon: Database,
-      badge: "Full Audit Trail",
+      badge: "Full History",
     },
     {
-      title: "Automated BIS Reports & Alerts",
-      description: "Generate BIS compliance reports automatically and broadcast instant WhatsApp failure alerts.",
+      title: "Ready BIS Certificates & Alerts",
+      description: "Creates ready-to-share compliance PDFs automatically and sends WhatsApp alerts on failures.",
       icon: BellRing,
-      badge: "Instant Sync",
+      badge: "Auto Reports",
     },
     {
-      title: "ANDON Live Dashboards",
-      description: "Monitor testing status, line yield, OEE metrics, and defect pareto charts in real time.",
+      title: "Live Line Status Screens",
+      description: "Shows test pass rate, daily output, and common failure reasons on shop-floor displays.",
       icon: Monitor,
-      badge: "Real-time Telemetry",
+      badge: "Live View",
     },
   ],
 
@@ -69,47 +69,47 @@ export const testAutomationData = {
      PANEL VISUAL & SIMULATION DATA
   ========================================================= */
   panelVisual: {
-    eyebrow: "IIoT Smart Test Bench Simulator",
-    title: "Connected Testing Intelligence",
+    eyebrow: "Interactive Test Panel Preview",
+    title: "Connected Product Testing",
     description:
-      "A centralized IIoT test rig controlling test sequencing, sensor signal acquisition, automated pass/fail validation, cloud telemetry, and real-time alerts.",
+      "See how the SARAL test bench runs automatic checks, verifies safety limits, saves digital proof, and alerts teams immediately.",
 
     metrics: [
-      { value: "100%", label: "Digital Traceability" },
-      { value: "0.15s", label: "Pass Gating Speed" },
-      { value: "Auto", label: "BIS Compliance PDFs" },
+      { value: "100%", label: "Serial Tracking" },
+      { value: "0.15s", label: "Pass Check Speed" },
+      { value: "Auto", label: "BIS PDF Reports" },
     ],
 
     capabilities: [
       {
-        title: "Automatic Test Sequence",
-        description: "Run predefined electrical safety and load tests automatically with programmable voltage & current profiles.",
+        title: "Automatic Test Steps",
+        description: "Runs pre-set safety and load checks for each product model automatically.",
       },
       {
-        title: "Real-Time Sensor Telemetry",
-        description: "Capture high-frequency electrical measurements (V, A, W, PF, Hz, Ω) with continuous waveform analysis.",
+        title: "Live Test Readings",
+        description: "Shows voltage, current, wattage, power factor, and electrical resistance clearly in real time.",
       },
       {
-        title: "Serial Number Gating",
-        description: "Store serial numbers, model variants, measured values, operator ID, timestamp, and final pass/fail state.",
+        title: "Serial Number Locking",
+        description: "Links serial number, model name, readings, operator, and PASS/FAIL result automatically.",
       },
       {
-        title: "Automated BIS Reports",
-        description: "Generate structured production, quality, and regulatory compliance reports automatically without manual entry.",
+        title: "Automatic BIS & Audit Reports",
+        description: "Generates clean PDF and Excel quality compliance reports with zero manual typing.",
       },
       {
-        title: "Remote ANDON Screens",
-        description: "Cast live test bench yield, daily throughput, and line breakdown status to factory floor ANDON TVs.",
+        title: "Shop-Floor TV Status Boards",
+        description: "Displays daily passed counts, line yield, and stoppage alerts on factory TV screens.",
       },
       {
-        title: "WhatsApp & Cloud Alerts",
-        description: "Instantly alert quality engineers via WhatsApp and SMS when consecutive test failures occur.",
+        title: "Instant WhatsApp Alerts",
+        description: "Messages quality supervisors on WhatsApp right away if repeated failures occur.",
       },
     ],
 
     status: {
-      label: "IIoT Test Rig Connected",
-      flow: "Scan → Auto-Sequence → Measure → Validate → Log → Alert",
+      label: "SARAL Test Panel Active",
+      flow: "Scan Serial → Auto Test → Check Limits → Save Record → Print Label",
     },
   },
 

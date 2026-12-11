@@ -3,9 +3,9 @@ import { Link } from "react-router-dom";
 import Container from "./Container";
 
 export default function CTASection({
-  title = "Ready to Transform Your Factory?",
-  text = "Bring quality, production, traceability, and live shop-floor intelligence into one connected ecosystem.",
-  button = "Book a Focused Consultation",
+  title = "Ready to Upgrade Your Factory?",
+  text = "Bring live production monitoring, automated testing, product tracking, and daily digital reports together in one easy system.",
+  button = "Book a Live Demo",
 }) {
   return (
     <section className="py-16 lg:py-20">
@@ -23,7 +23,7 @@ export default function CTASection({
             <div className="max-w-2xl">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-amber-400">
                 <Sparkles size={14} className="animate-pulse" />
-                <span>Smart Manufacturing &amp; IIoT</span>
+                <span>Start Your Factory Upgrade</span>
               </div>
 
               <h2 className="text-3xl font-black leading-[1.1] tracking-tight text-white sm:text-4xl lg:text-5xl">
@@ -38,19 +38,19 @@ export default function CTASection({
               <div className="mt-8 grid gap-3 sm:grid-cols-2">
                 <div className="flex items-center gap-2.5 rounded-2xl border border-white/10 bg-white/5 px-4 py-2.5 backdrop-blur transition hover:border-amber-400/40 hover:bg-white/10">
                   <CheckCircle2 size={16} className="text-emerald-400 shrink-0" />
-                  <span className="text-xs font-extrabold text-blue-100">Quality Digitization &amp; DigiQA</span>
+                  <span className="text-xs font-extrabold text-blue-100">Paperless Quality &amp; DigiQA</span>
                 </div>
                 <div className="flex items-center gap-2.5 rounded-2xl border border-white/10 bg-white/5 px-4 py-2.5 backdrop-blur transition hover:border-amber-400/40 hover:bg-white/10">
                   <CheckCircle2 size={16} className="text-emerald-400 shrink-0" />
-                  <span className="text-xs font-extrabold text-blue-100">Live OEE &amp; Production Data</span>
+                  <span className="text-xs font-extrabold text-blue-100">Live Production &amp; Downtime</span>
                 </div>
                 <div className="flex items-center gap-2.5 rounded-2xl border border-white/10 bg-white/5 px-4 py-2.5 backdrop-blur transition hover:border-amber-400/40 hover:bg-white/10">
                   <CheckCircle2 size={16} className="text-emerald-400 shrink-0" />
-                  <span className="text-xs font-extrabold text-blue-100">Multi-Protocol IIoT Integration</span>
+                  <span className="text-xs font-extrabold text-blue-100">Connects to Existing Machines</span>
                 </div>
                 <div className="flex items-center gap-2.5 rounded-2xl border border-white/10 bg-white/5 px-4 py-2.5 backdrop-blur transition hover:border-amber-400/40 hover:bg-white/10">
                   <CheckCircle2 size={16} className="text-emerald-400 shrink-0" />
-                  <span className="text-xs font-extrabold text-blue-100">ANDON &amp; WhatsApp Escalations</span>
+                  <span className="text-xs font-extrabold text-blue-100">Instant WhatsApp &amp; Floor Alerts</span>
                 </div>
               </div>
             </div>
@@ -60,15 +60,15 @@ export default function CTASection({
               <div className="w-full max-w-md rounded-3xl border border-white/15 bg-white/5 p-6 backdrop-blur-xl shadow-xl space-y-4">
                 <div className="flex items-center justify-between border-b border-white/10 pb-3">
                   <span className="text-xs font-extrabold uppercase tracking-widest text-amber-400 flex items-center gap-2">
-                    <PhoneCall size={14} /> Direct Consultation
+                    <PhoneCall size={14} /> Free Consultation
                   </span>
                   <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-400/20 px-2 py-0.5 rounded-full">
-                    ● 24/7 SLA Response
+                    ● Fast Response
                   </span>
                 </div>
 
                 <p className="text-xs text-blue-200 leading-relaxed">
-                  Book a 1-on-1 session with our senior IIoT architects for DigiQA, EMS, QMS, OEE, ANDON, or test automation requirements.
+                  Talk to our team about production monitoring, automated testing, paperless quality checks, energy tracking, or custom factory solutions.
                 </p>
 
                 <div className="space-y-3 pt-2">
@@ -84,7 +84,7 @@ export default function CTASection({
                     to="/solutions"
                     className="flex w-full items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/10 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/20"
                   >
-                    Explore IIoT Solutions
+                    Explore All Solutions
                   </Link>
                 </div>
               </div>

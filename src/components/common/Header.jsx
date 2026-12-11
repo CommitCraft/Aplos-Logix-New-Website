@@ -33,7 +33,7 @@ export default function Header() {
         <Container className="flex flex-wrap items-center justify-between gap-x-4 gap-y-0.5 py-1 text-[10.5px] sm:text-[11px] font-semibold">
           <div className="hidden md:flex items-center gap-2 text-blue-200">
             <span className="h-1.5 w-1.5 rounded-full bg-orange-400 shadow-[0_0_0_3px_rgba(251,146,60,0.2)]" />
-            <span>{company.hours} • Direct Engineering &amp; Sales Desk</span>
+            <span>{company.hours} • Talk to Our Team</span>
           </div>
 
           <div className="flex w-full md:w-auto flex-wrap items-center justify-center md:justify-end gap-x-3.5 gap-y-0.5">

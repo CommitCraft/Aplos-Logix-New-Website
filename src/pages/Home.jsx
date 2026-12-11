@@ -2,8 +2,12 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
+  CheckCircle2,
+  ChevronDown,
   ChevronRight,
+  ClipboardCheck,
   Cpu,
+  QrCode,
   Quote,
   Shield,
   Star,
@@ -19,13 +23,15 @@ import HeroMagicSlider from "../components/common/HeroMagicSlider";
 import {
   animatedStats,
   solutionModules,
-  platformFeatures,
+  implementationSteps,
   industryUseCases,
   benefitsList,
   securityPillars,
   integrationPartners,
   customerTrustQuotes,
+  homeFaqs,
 } from "../content/home";
+import { caseStudies } from "../content/caseStudies";
 import { customers } from "../content/customers";
 
 /* ─────────────────────────────────────────────
@@ -44,9 +50,8 @@ const COLOR = {
    HOME PAGE
 ═══════════════════════════════════════════ */
 export default function Home() {
-  const [activeTab, setActiveTab] = useState("machine-monitoring");
-  const activeFeature = platformFeatures.find((f) => f.id === activeTab) || platformFeatures[0];
   const [activeIndustryFilter, setActiveIndustryFilter] = useState("all");
+  const [openFaq, setOpenFaq] = useState(0);
 
   return (
     <main className="overflow-hidden">
@@ -107,7 +112,7 @@ export default function Home() {
               Proven at Scale — Across Industries
             </p>
             <span className="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-blue-200/90">
-              Live Edge &amp; Cloud Telemetry Fleet
+              Proven Across Indian Factories
             </span>
           </div>
 
@@ -138,8 +143,8 @@ export default function Home() {
               },
               {
                 ...animatedStats[2],
-                trend: "SLA Guaranteed",
-                desc: "24/7 cloud infrastructure",
+                trend: "Reliable & Proven",
+                desc: "24/7 dependable operation",
                 topBar: "from-cyan-400 to-sky-300",
                 iconCls: "text-cyan-300 bg-cyan-500/12 ring-cyan-400/25",
                 badgeCls: "text-cyan-200 bg-cyan-500/12 border-cyan-400/25",
@@ -148,7 +153,7 @@ export default function Home() {
               {
                 ...animatedStats[3],
                 trend: "365 Days Active",
-                desc: "Continuous monitoring",
+                desc: "Continuous live tracking",
                 topBar: "from-violet-400 to-indigo-300",
                 iconCls: "text-violet-300 bg-violet-500/12 ring-violet-400/25",
                 badgeCls: "text-violet-200 bg-violet-500/12 border-violet-400/25",
@@ -251,13 +256,13 @@ export default function Home() {
           {/* Section header */}
           <div className="mb-12 text-center">
             <span className="inline-block rounded-full border border-blue-200 bg-blue-50 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-blue-700">
-              Complete Platform
+              Our Solutions
             </span>
             <h2 className="mt-3.5 text-3xl font-black tracking-tight text-blue-950 sm:text-5xl">
-              One Platform for <span className="text-blue-700">Every Industrial Need</span>
+              Simple Solutions for <span className="text-blue-700">Every Factory Need</span>
             </h2>
             <p className="mt-3 mx-auto max-w-2xl text-sm sm:text-base leading-7 text-slate-600">
-              From MES and IIoT connectivity to OEE, energy monitoring and quality management — built for modern smart factories.
+              From live production monitoring and automatic testing to energy savings and paperless quality checks — built to solve real factory problems.
             </p>
           </div>
 
@@ -374,35 +379,107 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════
-          § 4 — IIOT TEST RIG SPOTLIGHT BANNER (Light Redesign)
+          § 4 — OUR VALUED CUSTOMERS (WIRE-PULLING CONVEYOR)
       ══════════════════════════════════════ */}
-      <section className="py-24 bg-gradient-to-b from-slate-50 via-white to-blue-50/70 soft-grid border-y border-slate-200/60">
+      <CustomerShowcase compact />
+
+      {/* ══════════════════════════════════════
+          § 5 — HOW IT WORKS (3-STEP SHOP-FLOOR ROLLOUT)
+      ══════════════════════════════════════ */}
+      <section className="py-16 lg:py-20 bg-white border-y border-slate-200/70">
+        <Container>
+          <div className="mb-12 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <span className="inline-block rounded-full border border-cyan-200 bg-cyan-50 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-cyan-800">
+                Shop-Floor Rollout
+              </span>
+              <h2 className="mt-3.5 text-3xl font-black tracking-tight text-[#04264c] sm:text-4xl">
+                From Machine Signal to{" "}
+                <span className="text-blue-700">Live Plant Intelligence</span>
+              </h2>
+              <p className="mt-2.5 max-w-2xl text-sm sm:text-base text-slate-600">
+                Connect existing PLCs, meters and test benches without disturbing active production lines.
+              </p>
+            </div>
+            <Link
+              to="/technology"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-extrabold text-blue-950 transition hover:border-blue-300 hover:bg-blue-50"
+            >
+              See How It Works <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div className="relative grid gap-6 lg:grid-cols-3">
+            {implementationSteps.map((item) => {
+              const Icon = item.icon;
+              return (
+                <article
+                  key={item.step}
+                  className="group relative flex flex-col rounded-3xl border border-slate-200 bg-slate-50/70 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-300 hover:bg-white hover:shadow-xl"
+                >
+                  <div className="flex items-center justify-between gap-3">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#04264c] text-cyan-300 shadow-sm">
+                      <Icon size={20} />
+                    </div>
+                    <span className="font-mono text-2xl font-black text-slate-300 group-hover:text-orange-500 transition">
+                      {item.step}
+                    </span>
+                  </div>
+
+                  <h3 className="mt-5 text-lg font-black text-blue-950">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">
+                    {item.text}
+                  </p>
+
+                  <div className="mt-5 flex flex-wrap gap-1.5 border-t border-slate-200/70 pt-4">
+                    {item.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-bold text-slate-700"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      {/* ══════════════════════════════════════
+          § 6 — FLAGSHIP ECOSYSTEM SPOTLIGHT (TEST RIG + DIGIQA)
+      ══════════════════════════════════════ */}
+      <section className="py-16 lg:py-20 bg-gradient-to-b from-slate-50 via-white to-blue-50/70 soft-grid border-b border-slate-200/60">
         <Container>
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             {/* Left Column: Text & Features (HIGH CONTRAST LIGHT THEME) */}
             <div>
               <span className="inline-flex items-center gap-2 rounded-full border border-cyan-200 bg-cyan-50 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-cyan-800 shadow-sm">
                 <Cpu size={14} className="text-cyan-700" />
-                IIoT Test Automation Infrastructure
+                SARAL Automated Testing
               </span>
 
               <h2 className="mt-5 text-3xl font-black tracking-tight text-[#04264c] sm:text-5xl leading-tight">
-                IIoT Smart Test Rig &amp; <br />
-                <span className="bg-gradient-to-r from-orange-600 to-amber-600 bg-clip-text text-transparent">Automated Inspection Suite</span>
+                Automated Product Testing &amp; <br />
+                <span className="bg-gradient-to-r from-orange-600 to-amber-600 bg-clip-text text-transparent">Safety Inspection Panel</span>
               </h2>
 
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-slate-700 font-medium">
-                End-of-line electrical safety testing (HV Withstand, Insulation Res, Earth Bond), live oscilloscope signal telemetry, automated BIS report compliance, and instant WhatsApp alerts.
+                Automate product safety and performance checks before dispatch. Reduce human error, block faulty items automatically, generate ready reports, and send instant WhatsApp alerts.
               </p>
 
               <div className="mt-6 grid grid-cols-2 gap-3 text-xs">
                 {[
-                  "HV Withstand (5.00 kV AC)",
-                  "Earth Bond Resistance (25A)",
-                  "Thermal Barcode Printing",
-                  "WhatsApp Defect Dispatch",
-                  "Oscilloscope Waveform Sync",
-                  "IEC 60601-1 / IS 302-1 Standards",
+                  "Automatic Safety Checks",
+                  "Earth & Insulation Validation",
+                  "Automatic Label Printing",
+                  "WhatsApp Failure Alerts",
+                  "Live Test Measurements",
+                  "Ready Audit Certificates",
                 ].map((feat) => (
                   <div key={feat} className="flex items-center gap-2 font-bold text-slate-800 bg-white border border-slate-200 p-2.5 rounded-xl shadow-sm">
                     <span className="h-2 w-2 rounded-full bg-cyan-600 shrink-0" />
@@ -416,10 +493,10 @@ export default function Home() {
                   to="/test-rig"
                   className="inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 px-6 py-3.5 text-sm font-black text-white shadow-lg shadow-orange-600/25 transition hover:shadow-xl hover:scale-[1.02]"
                 >
-                  Launch Interactive Test Rig Simulator <ArrowRight size={16} />
+                  Explore Test Panel &amp; Simulator <ArrowRight size={16} />
                 </Link>
                 <Link
-                  to="/contact"
+                  to="/contact?type=demo"
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-extrabold text-slate-800 shadow-sm transition hover:bg-slate-50"
                 >
                   Book Demo <ChevronRight size={16} />
@@ -486,16 +563,50 @@ export default function Home() {
               </div>
             </div>
           </div>
+
+          {/* Companion Flagship Strip: DigiQA & Label Traceability */}
+          <div className="mt-12 rounded-3xl border border-blue-200/80 bg-white p-6 sm:p-8 shadow-sm">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+              <div className="max-w-2xl">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-blue-700 border border-blue-200">
+                    <ClipboardCheck size={13} /> Flagship Software • DigiQA
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-orange-700 border border-orange-200">
+                    <QrCode size={13} /> Auto Label &amp; Genealogy
+                  </span>
+                </div>
+                <h3 className="mt-3 text-xl sm:text-2xl font-black text-[#04264c]">
+                  Combine Automated Testing with DigiQA Paperless Tracking &amp; Labels
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  Every test result saves directly against the product serial number — so only verified PASS items get QR or rating-plate labels printed automatically, and you can look up any unit’s full check history in seconds.
+                </p>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 shrink-0">
+                <Link
+                  to="/digiqa"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#04264c] px-5 py-3 text-sm font-black text-white shadow-md transition hover:bg-blue-900"
+                >
+                  Explore DigiQA Suite <ArrowRight size={15} />
+                </Link>
+                <Link
+                  to="/solutions#label-printing"
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-extrabold text-slate-800 transition hover:bg-white"
+                >
+                  Label Automation
+                </Link>
+              </div>
+            </div>
+          </div>
         </Container>
       </section>
 
       {/* ══════════════════════════════════════
-          § 6 — INDUSTRY USE CASES
+          § 7 — INDUSTRY USE CASES
       ══════════════════════════════════════ */}
-      {/* ══════════════════════════════════════
-          § 6 — INDUSTRY USE CASES (Light Redesign)
-      ══════════════════════════════════════ */}
-      <section className="py-24 bg-gradient-to-b from-white via-slate-50 to-blue-50/50 soft-grid">
+      <section className="py-16 lg:py-20 bg-gradient-to-b from-white via-slate-50 to-blue-50/50 soft-grid">
         <Container>
           {/* Header */}
           <div className="mb-12 text-center">
@@ -513,10 +624,10 @@ export default function Home() {
           {/* Industry & Solutions Category Filter Pills */}
           <div className="mb-10 flex flex-wrap justify-center gap-2">
             {[
-              { id: "all", label: "All Solutions & Verticals" },
-              { id: "oee", label: "OEE & Downtime" },
-              { id: "ems", label: "Energy (EMS)" },
-              { id: "qms", label: "Quality (QMS)" },
+              { id: "all", label: "All Solutions & Industries" },
+              { id: "oee", label: "Downtime & Efficiency" },
+              { id: "ems", label: "Energy Savings" },
+              { id: "qms", label: "Paperless Quality" },
               { id: "white-goods", label: "White Goods" },
               { id: "battery", label: "EV & Battery" },
               { id: "automotive", label: "Automotive" },
@@ -540,7 +651,7 @@ export default function Home() {
             {industryUseCases
               .filter((ind) => {
                 if (activeIndustryFilter === "all") return true;
-                if (activeIndustryFilter === "oee") return ind.industry.includes("OEE");
+                if (activeIndustryFilter === "oee") return ind.industry.includes("Efficiency") || ind.industry.includes("OEE");
                 if (activeIndustryFilter === "ems") return ind.industry.includes("EMS") || ind.industry.includes("Energy");
                 if (activeIndustryFilter === "qms") return ind.industry.includes("QMS") || ind.industry.includes("Quality");
                 if (activeIndustryFilter === "white-goods") return ind.industry.includes("White Goods");
@@ -607,9 +718,94 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════
-          § 7 — WHY APLOS LOGIX (premium redesign)
+          § 8 — PROVEN SHOP-FLOOR IMPACT (CASE STUDY SNAPSHOTS)
       ══════════════════════════════════════ */}
-      <section className="relative overflow-hidden py-24 bg-gradient-to-b from-slate-50 via-white to-blue-50/60 soft-grid">
+      <section className="py-16 lg:py-20 bg-white border-t border-slate-200/70">
+        <Container>
+          <div className="mb-12 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <span className="inline-block rounded-full border border-emerald-200 bg-emerald-50 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-emerald-700">
+                Proven Deployments
+              </span>
+              <h2 className="mt-3.5 text-3xl font-black tracking-tight text-[#04264c] sm:text-4xl">
+                Real Shop-Floor Workflows{" "}
+                <span className="text-orange-600">Delivered at Scale</span>
+              </h2>
+              <p className="mt-2.5 max-w-2xl text-sm sm:text-base text-slate-600">
+                See how manufacturers replace scattered spreadsheets and manual logs with connected testing, traceability and reporting.
+              </p>
+            </div>
+            <Link
+              to="/case-studies"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#04264c] px-5 py-2.5 text-xs font-black text-white shadow-sm transition hover:bg-blue-900"
+            >
+              View All Case Studies <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-3">
+            {caseStudies.map((cs) => (
+              <article
+                key={cs.tag}
+                className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-slate-50/70 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-300 hover:bg-white hover:shadow-xl"
+              >
+                <div className="relative h-44 overflow-hidden bg-slate-900">
+                  <img
+                    src={cs.image}
+                    alt={cs.title}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#021329]/90 via-[#021329]/30 to-transparent" />
+                  <div className="absolute left-4 top-3 flex items-center gap-2">
+                    <span className="rounded-full bg-orange-500 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-white">
+                      {cs.tag}
+                    </span>
+                    <span className="rounded-full border border-white/20 bg-slate-950/70 px-2.5 py-0.5 text-[10px] font-bold text-cyan-200 backdrop-blur-sm">
+                      {cs.industry}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="flex flex-1 flex-col p-6">
+                  <h3 className="text-base font-black leading-snug text-blue-950 group-hover:text-orange-600 transition">
+                    {cs.title}
+                  </h3>
+                  <p className="mt-2.5 text-xs leading-5 text-slate-600">
+                    {cs.summary}
+                  </p>
+
+                  <div className="mt-4 space-y-1.5 border-t border-slate-200/80 pt-3.5 flex-1">
+                    {cs.outcomes.slice(0, 3).map((outcome) => (
+                      <div key={outcome} className="flex items-start gap-2 text-xs font-medium text-slate-700">
+                        <CheckCircle2 size={14} className="mt-0.5 shrink-0 text-emerald-600" />
+                        <span>{outcome}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="mt-4 flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-200/70">
+                    {cs.modules.slice(0, 4).map((m) => (
+                      <span
+                        key={m}
+                        className="rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-bold text-slate-700"
+                      >
+                        {m}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* ══════════════════════════════════════
+          § 9 — WHY APLOS LOGIX + SECURITY STRIP
+      ══════════════════════════════════════ */}
+      <section className="relative overflow-hidden py-16 lg:py-20 bg-gradient-to-b from-slate-50 via-white to-blue-50/60 soft-grid">
         <Container>
           {/* Centered section header */}
           <div className="mb-14 text-center">
@@ -803,60 +999,66 @@ export default function Home() {
 
             </div>
           </div>
-        </Container>
-      </section>
 
-      {/* ══════════════════════════════════════
-          § 8 — SECURITY & COMPLIANCE
-      ══════════════════════════════════════ */}
-      <section className="py-20 bg-[#04264c] aplos-grid">
-        <Container>
-          <div className="mb-14 text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-orange-400">
-              <Shield size={12} /> Security &amp; Compliance
-            </span>
-            <h2 className="mt-4 text-4xl font-black tracking-tight text-white sm:text-5xl">
-              Enterprise-Grade Security
-            </h2>
-            <p className="mt-4 mx-auto max-w-xl text-blue-200">
-              Built with a security-first architecture — from encrypted data transmission to role-based access and complete audit trails.
-            </p>
-          </div>
-
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {securityPillars.map((pillar) => {
-              const Icon = pillar.icon;
-              return (
-                <div
-                  key={pillar.title}
-                  className="glass-card rounded-3xl p-7 transition hover:bg-white/10"
-                >
-                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-orange-500/15">
-                    <Icon size={22} className="text-orange-400" />
-                  </div>
-                  <h3 className="font-black text-white">{pillar.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-blue-200">{pillar.text}</p>
+          {/* Integrated Compact Enterprise Security & Compliance Strip */}
+          <div className="mt-14 rounded-3xl bg-[#04264c] p-6 sm:p-8 aplos-grid shadow-xl border border-blue-900/60">
+            <div className="mb-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-2.5">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-orange-500/20 text-orange-400">
+                  <Shield size={16} />
+                </span>
+                <div>
+                  <p className="text-[10px] font-extrabold uppercase tracking-widest text-orange-400">
+                    Reliability &amp; Data Safety
+                  </p>
+                  <h3 className="text-lg font-black text-white">
+                    Safe, Reliable &amp; Built for Daily Factory Shifts
+                  </h3>
                 </div>
-              );
-            })}
+              </div>
+              <Link
+                to="/technology"
+                className="text-xs font-bold text-cyan-300 hover:text-cyan-200 transition"
+              >
+                See How Our System Protects Data →
+              </Link>
+            </div>
+
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {securityPillars.map((pillar) => {
+                const Icon = pillar.icon;
+                return (
+                  <div
+                    key={pillar.title}
+                    className="glass-card rounded-2xl p-5 transition hover:bg-white/10"
+                  >
+                    <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl bg-orange-500/15">
+                      <Icon size={18} className="text-orange-400" />
+                    </div>
+                    <h4 className="text-sm font-black text-white">{pillar.title}</h4>
+                    <p className="mt-1.5 text-xs leading-5 text-blue-200">{pillar.text}</p>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </Container>
       </section>
 
       {/* ══════════════════════════════════════
-          § 9 — INTEGRATIONS MARQUEE
+          § 10 — INTEGRATIONS & CUSTOMER STORIES
       ══════════════════════════════════════ */}
-      <section className="border-y border-slate-100 py-16 bg-white">
+      <section className="border-y border-slate-100 py-14 bg-white">
         <Container>
           <div className="mb-10 text-center">
             <span className="inline-block rounded-full bg-slate-100 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-slate-600">
-              Integrations
+              Works Together
             </span>
             <h2 className="mt-4 text-3xl font-black text-blue-950">
-              Works with Your Infrastructure
+              Connects Smoothly With Your Existing Factory Setup
             </h2>
             <p className="mt-3 text-slate-600">
-              Connects to the PLCs, SCADA systems, ERPs, databases and test equipment you already use.
+              Works alongside the machines, testers, label printers, energy meters, and business software you already use.
             </p>
           </div>
 
@@ -875,16 +1077,13 @@ export default function Home() {
         </Container>
       </section>
 
-      {/* ══════════════════════════════════════
-          § 10 — CUSTOMER TESTIMONIALS
-      ══════════════════════════════════════ */}
-      <section className="py-20 bg-slate-50">
+      <section className="py-16 lg:py-20 bg-slate-50">
         <Container>
           <div className="mb-12 text-center">
             <span className="inline-block rounded-full bg-blue-100 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-blue-700">
               Customer Stories
             </span>
-            <h2 className="mt-4 text-4xl font-black tracking-tight text-blue-950 sm:text-5xl">
+            <h2 className="mt-4 text-3xl font-black tracking-tight text-blue-950 sm:text-4xl">
               Trusted by Manufacturers Across India
             </h2>
           </div>
@@ -920,16 +1119,70 @@ export default function Home() {
               </blockquote>
             ))}
           </div>
+        </Container>
+      </section>
 
-          {/* Customer logo showcase */}
-          <div className="mt-14">
-            <CustomerShowcase compact />
+      {/* ══════════════════════════════════════
+          § 11 — FREQUENTLY ASKED QUESTIONS
+      ══════════════════════════════════════ */}
+      <section className="py-16 lg:py-20 bg-white border-t border-slate-200/70">
+        <Container>
+          <div className="mx-auto max-w-3xl">
+            <div className="mb-10 text-center">
+              <span className="inline-block rounded-full border border-slate-200 bg-slate-100 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-slate-700">
+                Common Questions
+              </span>
+              <h2 className="mt-3.5 text-3xl font-black tracking-tight text-[#04264c] sm:text-4xl">
+                Before You Book a Demo
+              </h2>
+              <p className="mt-2.5 text-sm sm:text-base text-slate-600">
+                Quick answers on PLC compatibility, edge reliability, deployment options and hardware integration.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              {homeFaqs.map((faq, idx) => {
+                const isOpen = openFaq === idx;
+                return (
+                  <div
+                    key={faq.question}
+                    className={`rounded-2xl border transition-colors ${
+                      isOpen
+                        ? "border-blue-300 bg-blue-50/40 shadow-sm"
+                        : "border-slate-200 bg-white hover:border-slate-300"
+                    }`}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaq(isOpen ? -1 : idx)}
+                      aria-expanded={isOpen}
+                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+                    >
+                      <span className="text-sm sm:text-base font-black text-blue-950">
+                        {faq.question}
+                      </span>
+                      <ChevronDown
+                        size={18}
+                        className={`shrink-0 text-blue-700 transition-transform duration-200 ${
+                          isOpen ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+                    {isOpen && (
+                      <div className="px-5 pb-4 text-sm leading-6 text-slate-600">
+                        {faq.answer}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </Container>
       </section>
 
       {/* ══════════════════════════════════════
-          § 11 — CTA (existing component)
+          § 12 — CTA (existing component)
       ══════════════════════════════════════ */}
       <CTASection />
     </main>

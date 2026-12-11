@@ -22,7 +22,7 @@ export const customerSection = {
   title: "Our Valued",
   highlight: "Customers",
   description:
-    "Aplos Logix partners with leading manufacturing and industrial organizations across India to deliver reliable automation, DigiQA quality systems, traceability, and live shop-floor intelligence.",
+    "Aplos Logix partners with leading manufacturers across India to automate quality testing, track products, monitor live production, and remove manual paperwork.",
 };
 
 export const customers = [

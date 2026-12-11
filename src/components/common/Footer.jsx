@@ -17,7 +17,7 @@ export default function Footer() {
           <BrandLogo light />
 
           <p className="mt-4 max-w-xs text-xs leading-6 text-slate-300 font-medium">
-            Aplos Logix delivers IIoT, digital quality, smart automation and production intelligence solutions for connected Industry 4.0 manufacturing.
+            Aplos Logix helps factories automate product testing, monitor live production, reduce machine downtime, and replace manual paperwork.
           </p>
 
           {/* Social & Direct Contact */}
