@@ -1,10 +1,9 @@
 import { useId, useState } from "react";
-import { Check, Pause, Play } from "lucide-react";
+import { Pause, Play } from "lucide-react";
 
 import {
   customerSection,
   customers,
-  customerTrustPoints,
 } from "../../content/customers";
 
 import Container from "./Container";
@@ -325,27 +324,6 @@ export default function CustomerShowcase({ compact = false }) {
               <span className="font-mono text-[10px] text-slate-500">
                 Hover anywhere on conveyor to pause mechanism
               </span>
-            </div>
-          </div>
-
-          {/* ══════════════════════════════════════
-              § 2 — CUSTOMER TRUST POINTS GRID
-          ══════════════════════════════════════ */}
-          <div className="mt-10 rounded-3xl border border-blue-100 bg-white p-6 shadow-sm lg:p-8">
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {customerTrustPoints.map((item) => (
-                <div
-                  key={item}
-                  className="flex items-center gap-3 rounded-2xl bg-slate-50/80 p-3 border border-slate-100"
-                >
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white shadow-xs">
-                    <Check size={16} strokeWidth={3} />
-                  </span>
-                  <span className="text-xs font-bold leading-snug text-slate-800">
-                    {item}
-                  </span>
-                </div>
-              ))}
             </div>
           </div>
         </div>
