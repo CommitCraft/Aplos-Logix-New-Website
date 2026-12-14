@@ -354,26 +354,32 @@ export const customerTrustQuotes = [
 export const implementationSteps = [
   {
     step: "01",
+    phase: "Step 01 • Connect",
     icon: Cable,
     accent: "cyan",
     title: "Connect Your Machines & Stations",
     text: "We connect cleanly to your existing factory machines, energy meters, safety testers, scanners, and label printers without disturbing daily production.",
+    outcome: "Zero production downtime during setup",
     tags: ["Existing Machines", "Safety Testers", "Meters & Printers"],
   },
   {
     step: "02",
+    phase: "Step 02 • Verify",
     icon: Cpu,
     accent: "blue",
     title: "Collect Data & Check Quality",
     text: "Production counts, test measurements, and checks are captured automatically against product quality rules — and stay safe even if internet drops.",
+    outcome: "Catches faulty units before packing",
     tags: ["Automatic Checks", "Error Prevention", "Safe Local Storage"],
   },
   {
     step: "03",
+    phase: "Step 03 • Act",
     icon: RadioTower,
     accent: "orange",
     title: "Track Live, Print & Report",
     text: "Supervisors see live factory status, verified products receive labels automatically, and management receives daily reports and instant WhatsApp alerts.",
+    outcome: "Live visibility & automated daily reports",
     tags: ["Live Dashboards", "Product Tracking", "WhatsApp & Excel"],
   },
 ];

@@ -384,60 +384,143 @@ export default function Home() {
       <CustomerShowcase compact />
 
       {/* ══════════════════════════════════════
-          § 5 — HOW IT WORKS (3-STEP SHOP-FLOOR ROLLOUT)
+          § 5 — HOW IT WORKS (LIGHT TIMELINE CARDS)
       ══════════════════════════════════════ */}
-      <section className="py-16 lg:py-20 bg-white border-y border-slate-200/70">
+      <section className="py-16 lg:py-20 bg-gradient-to-b from-slate-50/70 via-white to-white border-y border-slate-200/70 soft-grid">
         <Container>
           <div className="mb-12 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <div>
-              <span className="inline-block rounded-full border border-cyan-200 bg-cyan-50 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-cyan-800">
-                Shop-Floor Rollout
+              <span className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-blue-700 shadow-xs">
+                <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
+                Simple 3-Step Setup
               </span>
               <h2 className="mt-3.5 text-3xl font-black tracking-tight text-[#04264c] sm:text-4xl">
-                From Machine Signal to{" "}
-                <span className="text-blue-700">Live Plant Intelligence</span>
+                How Aplos Logix Works in{" "}
+                <span className="text-blue-700">Your Factory</span>
               </h2>
               <p className="mt-2.5 max-w-2xl text-sm sm:text-base text-slate-600">
-                Connect existing PLCs, meters and test benches without disturbing active production lines.
+                Connect your existing machines, check quality automatically, and get live visibility — without stopping daily production.
               </p>
             </div>
             <Link
               to="/technology"
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-extrabold text-blue-950 transition hover:border-blue-300 hover:bg-blue-50"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-extrabold text-blue-950 shadow-xs transition hover:border-blue-300 hover:bg-blue-50"
             >
               See How It Works <ArrowRight size={14} />
             </Link>
           </div>
 
-          <div className="relative grid gap-6 lg:grid-cols-3">
-            {implementationSteps.map((item) => {
-              const Icon = item.icon;
+          {/* Horizontal Connected Timeline Track (Desktop) */}
+          <div className="relative mb-6 hidden lg:grid lg:grid-cols-3 lg:gap-7">
+            <div
+              className="pointer-events-none absolute left-[16.666%] right-[16.666%] top-1/2 -translate-y-1/2 h-[3px] rounded-full bg-gradient-to-r from-cyan-400 via-blue-500 to-orange-500 opacity-35"
+              aria-hidden="true"
+            />
+            {implementationSteps.map((item, idx) => {
+              const stepStyle = {
+                cyan: "bg-cyan-600 text-white ring-cyan-100",
+                blue: "bg-blue-700 text-white ring-blue-100",
+                orange: "bg-orange-500 text-white ring-orange-100",
+              }[item.accent || "blue"];
+
               return (
-                <article
-                  key={item.step}
-                  className="group relative flex flex-col rounded-3xl border border-slate-200 bg-slate-50/70 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-300 hover:bg-white hover:shadow-xl"
-                >
-                  <div className="flex items-center justify-between gap-3">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#04264c] text-cyan-300 shadow-sm">
-                      <Icon size={20} />
-                    </div>
-                    <span className="font-mono text-2xl font-black text-slate-300 group-hover:text-orange-500 transition">
-                      {item.step}
+                <div key={item.step} className="relative flex items-center justify-center">
+                  <div className={`relative z-10 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-black tracking-wider shadow-md ring-4 ${stepStyle}`}>
+                    <span>{item.step}</span>
+                    <span className="text-[11px] font-bold opacity-90">
+                      {item.phase?.split("•")[1]?.trim()}
                     </span>
                   </div>
 
-                  <h3 className="mt-5 text-lg font-black text-blue-950">
+                  {idx < implementationSteps.length - 1 && (
+                    <div
+                      className="pointer-events-none absolute -right-6 top-1/2 z-10 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white text-blue-700 shadow-xs"
+                      aria-hidden="true"
+                    >
+                      <ChevronRight size={14} />
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          {/* 3-Column Light Timeline Cards */}
+          <div className="grid gap-6 lg:grid-cols-3 lg:gap-7">
+            {implementationSteps.map((item) => {
+              const Icon = item.icon;
+              const tone = {
+                cyan: {
+                  bar: "from-cyan-500 to-teal-400",
+                  icon: "bg-cyan-50 text-cyan-700 ring-cyan-200 group-hover:bg-cyan-600 group-hover:text-white",
+                  badge: "border-cyan-200 bg-cyan-50 text-cyan-800",
+                  outcome: "bg-cyan-50/70 border-cyan-200/70 text-cyan-900",
+                  dot: "bg-cyan-500",
+                  cardBorder: "hover:border-cyan-300",
+                },
+                blue: {
+                  bar: "from-blue-600 to-indigo-500",
+                  icon: "bg-blue-50 text-blue-700 ring-blue-200 group-hover:bg-blue-700 group-hover:text-white",
+                  badge: "border-blue-200 bg-blue-50 text-blue-800",
+                  outcome: "bg-blue-50/70 border-blue-200/70 text-blue-950",
+                  dot: "bg-blue-600",
+                  cardBorder: "hover:border-blue-300",
+                },
+                orange: {
+                  bar: "from-orange-500 to-amber-400",
+                  icon: "bg-orange-50 text-orange-600 ring-orange-200 group-hover:bg-orange-500 group-hover:text-white",
+                  badge: "border-orange-200 bg-orange-50 text-orange-800",
+                  outcome: "bg-orange-50/70 border-orange-200/70 text-orange-950",
+                  dot: "bg-orange-500",
+                  cardBorder: "hover:border-orange-300",
+                },
+              }[item.accent || "blue"];
+
+              return (
+                <article
+                  key={item.step}
+                  className={`group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-6 pt-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl ${tone.cardBorder}`}
+                >
+                  {/* Color-coded Top Accent Bar */}
+                  <div className={`absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r ${tone.bar}`} />
+
+                  {/* Top Row: Icon Badge + Step Pill */}
+                  <div className="flex items-center justify-between gap-3">
+                    <div className={`flex h-12 w-12 items-center justify-center rounded-2xl ring-1 transition duration-300 ${tone.icon}`}>
+                      <Icon size={22} />
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                      <span className={`rounded-full border px-3 py-1 text-[10.5px] font-extrabold uppercase tracking-wider lg:hidden ${tone.badge}`}>
+                        {item.phase}
+                      </span>
+                      <span className="font-mono text-3xl font-black tracking-tight text-slate-200 transition group-hover:text-slate-300">
+                        {item.step}
+                      </span>
+                    </div>
+                  </div>
+
+                  <h3 className="mt-5 text-xl font-black text-blue-950">
                     {item.title}
                   </h3>
-                  <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">
+                  <p className="mt-2.5 flex-1 text-sm leading-6 text-slate-600">
                     {item.text}
                   </p>
 
-                  <div className="mt-5 flex flex-wrap gap-1.5 border-t border-slate-200/70 pt-4">
+                  {/* Customer Outcome Callout */}
+                  {item.outcome && (
+                    <div className={`mt-5 flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-extrabold ${tone.outcome}`}>
+                      <span className={`h-2 w-2 shrink-0 rounded-full ${tone.dot}`} />
+                      <span>{item.outcome}</span>
+                    </div>
+                  )}
+
+                  {/* Clean Capability Chips */}
+                  <div className="mt-4 flex flex-wrap gap-1.5 border-t border-slate-100 pt-4">
                     {item.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-bold text-slate-700"
+                        className="rounded-lg border border-slate-200/80 bg-slate-50 px-2.5 py-1 text-[11px] font-bold text-slate-700"
                       >
                         {tag}
                       </span>
