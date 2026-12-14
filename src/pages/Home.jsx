@@ -19,6 +19,7 @@ import Container from "../components/common/Container";
 import CTASection from "../components/common/CTASection";
 import CustomerShowcase from "../components/common/CustomerShowcase";
 import HeroMagicSlider from "../components/common/HeroMagicSlider";
+import saralTestSceneImg from "../assets/image/saral_test_rig_card.webp";
 
 import {
   animatedStats,
@@ -546,9 +547,11 @@ export default function Home() {
                 SARAL Automated Testing
               </span>
 
-              <h2 className="mt-5 text-3xl font-black tracking-tight text-[#04264c] sm:text-5xl leading-tight">
-                Automated Product Testing &amp; <br />
-                <span className="bg-gradient-to-r from-orange-600 to-amber-600 bg-clip-text text-transparent">Safety Inspection Panel</span>
+              <h2 className="mt-5 text-3xl font-black tracking-tight text-[#04264c] sm:text-4xl xl:text-[2.75rem] leading-[1.12]">
+                Automated Product Testing <br className="hidden sm:block" />
+                <span className="bg-gradient-to-r from-orange-600 to-amber-600 bg-clip-text text-transparent">
+                  &amp; Safety Inspection Panel
+                </span>
               </h2>
 
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-slate-700 font-medium">
@@ -587,61 +590,70 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Right Column: Dark Telemetry Screen Pod for Oscilloscope Visibility */}
-            <div className="relative rounded-3xl border border-slate-800 bg-[#021329] p-6 shadow-2xl">
-              <div className="flex items-center justify-between border-b border-cyan-500/20 pb-3 mb-4">
+            {/* Right Column: Complete SARAL Panel + Connected Appliance Under Test */}
+            <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-[#021329] via-[#042144] to-[#02152b] p-5 sm:p-6 shadow-2xl">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-500/20 pb-3.5 mb-4">
                 <div className="flex items-center gap-2">
-                  <span className="h-3 w-3 rounded-full bg-emerald-400 animate-pulse" />
-                  <span className="text-xs font-mono font-bold text-cyan-300">BENCH-IIOT-01 [PASS GATED]</span>
+                  <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse" />
+                  <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-cyan-300">
+                    SARAL TEST PANEL • DEVICE UNDER TEST
+                  </span>
                 </div>
                 <span className="rounded-full bg-emerald-500/20 px-3 py-1 text-[10px] font-black text-emerald-400 border border-emerald-500/30">
-                  SYSTEM READY
+                  PASS LOCKED
                 </span>
               </div>
 
-              {/* Mini SVG Oscilloscope */}
-              <div className="h-28 w-full rounded-xl border border-cyan-500/20 bg-slate-950/80 p-3 relative overflow-hidden">
-                <div className="absolute inset-0 bg-[linear-gradient(to_right,#0f172a_1px,transparent_1px),linear-gradient(to_bottom,#0f172a_1px,transparent_1px)] bg-[size:16px_16px] opacity-40" />
-                <svg className="w-full h-full relative z-10" viewBox="0 0 300 80" preserveAspectRatio="none">
-                  <path
-                    d="M 0 40 Q 30 10, 60 40 T 120 40 T 180 40 T 240 40 T 300 40"
-                    fill="none"
-                    stroke="#22d3ee"
-                    strokeWidth="2.5"
-                    className="animate-pulse"
-                  />
-                  <path
-                    d="M 0 40 Q 30 70, 60 40 T 120 40 T 180 40 T 240 40 T 300 40"
-                    fill="none"
-                    stroke="#34d399"
-                    strokeWidth="1.5"
-                    strokeDasharray="4 4"
-                  />
-                </svg>
+              {/* Full Widescreen Connected Device Testing Scene */}
+              <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-cyan-400/25 bg-[#02152b] shadow-lg">
+                <img
+                  src={saralTestSceneImg}
+                  alt="Appliance under automated testing connected to the SARAL Test Panel"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover object-center"
+                />
               </div>
 
-              {/* Mini Numerical Gauges */}
-              <div className="mt-4 grid grid-cols-3 gap-2 text-center text-xs font-mono">
-                <div className="rounded-lg bg-slate-900/90 p-2 border border-slate-800">
-                  <p className="text-[10px] text-slate-400">HV WITHSTAND</p>
-                  <p className="text-sm font-bold text-cyan-400">1.48 kV</p>
+              {/* Final Status + 3 Verified Check Metrics */}
+              <div className="mt-4 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2.5">
+                  <span className="text-xs font-bold text-blue-100">
+                    All automatic safety &amp; load checks passed — saved to serial number
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500 px-2.5 py-0.5 text-[10px] font-black text-slate-950 shrink-0">
+                    <CheckCircle2 size={11} /> PASSED
+                  </span>
                 </div>
-                <div className="rounded-lg bg-slate-900/90 p-2 border border-slate-800">
-                  <p className="text-[10px] text-slate-400">EARTH BOND</p>
-                  <p className="text-sm font-bold text-emerald-400">0.042 Ω</p>
+
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-3 text-xs font-mono">
+                  <div className="rounded-xl border border-slate-700/80 bg-slate-900/90 px-3 py-2.5 text-center">
+                    <p className="text-[10px] font-sans font-bold text-slate-400">High-Voltage Safety</p>
+                    <p className="mt-0.5 text-sm font-black text-cyan-400">PASS</p>
+                  </div>
+
+                  <div className="rounded-xl border border-slate-700/80 bg-slate-900/90 px-3 py-2.5 text-center">
+                    <p className="text-[10px] font-sans font-bold text-slate-400">Earth Continuity</p>
+                    <p className="mt-0.5 text-sm font-black text-emerald-400">0.042 Ω</p>
+                  </div>
+
+                  <div className="rounded-xl border border-slate-700/80 bg-slate-900/90 px-3 py-2.5 text-center">
+                    <p className="text-[10px] font-sans font-bold text-slate-400">Insulation Check</p>
+                    <p className="mt-0.5 text-sm font-black text-amber-400">540 MΩ</p>
+                  </div>
                 </div>
-                <div className="rounded-lg bg-slate-900/90 p-2 border border-slate-800">
-                  <p className="text-[10px] text-slate-400">INSULATION</p>
-                  <p className="text-sm font-bold text-amber-400">540 MΩ</p>
+
+                <div className="rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-center text-[10.5px] font-bold text-blue-200">
+                  Scan Serial → Connect Device → Auto Test → Save Record → Print Label
                 </div>
               </div>
 
-              <div className="mt-4 text-center">
+              <div className="mt-4 pt-3 border-t border-white/10 text-center">
                 <Link
                   to="/test-rig"
                   className="inline-flex items-center gap-1.5 text-xs font-black text-cyan-400 hover:text-cyan-300 transition"
                 >
-                  Open Full Interactive Test Console <ChevronRight size={14} />
+                  Open Interactive Test Panel Simulator <ChevronRight size={14} />
                 </Link>
               </div>
             </div>
@@ -656,7 +668,7 @@ export default function Home() {
                     <ClipboardCheck size={13} /> Flagship Software • DigiQA
                   </span>
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-orange-700 border border-orange-200">
-                    <QrCode size={13} /> Auto Label &amp; Genealogy
+                    <QrCode size={13} /> Auto Label &amp; Product Tracking
                   </span>
                 </div>
                 <h3 className="mt-3 text-xl sm:text-2xl font-black text-[#04264c]">
