@@ -286,10 +286,10 @@ export default function Home() {
                     aria-label={mod.ctaLabel || mod.title}
                   >
                     <div
-                      className={`relative h-48 w-full overflow-hidden rounded-2xl border border-slate-200/80 ${
+                      className={`relative aspect-video w-full overflow-hidden rounded-2xl border border-slate-200/80 ${
                         mod.imageContain
                           ? "bg-gradient-to-br from-[#02152b] via-[#04264c] to-slate-900 p-2.5"
-                          : "bg-slate-100"
+                          : "bg-[#031830]"
                       }`}
                     >
                       <img
@@ -300,7 +300,7 @@ export default function Home() {
                         className={`h-full w-full transition-transform duration-500 group-hover:scale-105 ${
                           mod.imageContain
                             ? "object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.45)]"
-                            : "object-cover object-top"
+                            : "object-cover object-center"
                         }`}
                       />
                       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent" />

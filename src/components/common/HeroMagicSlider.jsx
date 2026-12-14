@@ -7,11 +7,10 @@ import saralHeroImg from "../../assets/image/saral_test_rig_hero.webp";
 import saralCardImg from "../../assets/image/saral_test_rig_card.webp";
 import oeeHeroImg from "../../assets/image/oee_hero_bg.webp";
 import oeeCardImg from "../../assets/image/oee_card_preview.webp";
-import mesBannerImg from "../../assets/image/mes_banner.jpg";
-import modLineImg from "../../assets/image/mod_line.webp";
-import modEnergyImg from "../../assets/image/mod_energy.webp";
-import modQualityImg from "../../assets/image/mod_quality.webp";
-import modMaintImg from "../../assets/image/mod_maint.webp";
+import prodCardImg from "../../assets/image/prod_card_preview.webp";
+import modEnergyImg from "../../assets/image/energy_card_preview.webp";
+import modQualityImg from "../../assets/image/digiqa_card_preview.webp";
+import modMaintImg from "../../assets/image/maint_card_preview.webp";
 
 const HERO_SLIDES = [
   {
@@ -44,9 +43,8 @@ const HERO_SLIDES = [
     pills: ["Daily Order Tracking", "Clear Operator Steps", "Live Line Output", "Progress Visibility"],
     thumbTitle: "Live Production",
     thumbTag: "02 • Output",
-    thumbImage: mesBannerImg,
-    thumbContain: true,
-    image: modLineImg,
+    thumbImage: prodCardImg,
+    image: prodCardImg,
     metricLabel: "Target Met",
     metricValue: "98.2%",
     metricSub: "Real-time shift tracking",
