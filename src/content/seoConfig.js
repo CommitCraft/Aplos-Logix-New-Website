@@ -1,21 +1,23 @@
 export const defaultSEO = {
   siteName: "Aplos Logix",
   domain: "https://aploslogix.com",
-  defaultTitle: "Aplos Logix | Factory Automation, Quality Testing & Live Production Monitoring",
+  defaultTitle: "Aplos Logix | Home Appliance Testing, Quality Control & Factory Automation",
   titleTemplate: "%s | Aplos Logix",
   defaultDescription:
-    "Aplos Logix helps factories automate product testing, monitor live production, track products by serial number, cut machine downtime, and remove paper logs.",
+    "Automate home appliance safety & end-of-line testing with SARAL test panels and DigiQA. Monitor washing machine, refrigerator, AC, cooler, fan, and kitchen appliance lines with serial traceability and automatic label printing.",
   defaultKeywords: [
-    "Factory Automation",
-    "Live Production Monitoring",
-    "DigiQA Software",
+    "Home Appliance Testing",
+    "Home Appliance Quality Control",
+    "White Goods Factory Automation",
+    "End of Line Appliance Testing",
     "SARAL Automated Test Panel",
-    "Quality Inspection System",
-    "Product Traceability",
-    "Machine Downtime Monitoring",
-    "Energy Monitoring",
-    "Automatic Label Printing",
-    "Paperless Factory Reports",
+    "Washing Machine Safety Testing",
+    "Refrigerator Air Conditioner Fan Testing",
+    "BIS IS 302-1 IEC 60335 Testing",
+    "Appliance Serial Traceability",
+    "DigiQA Software",
+    "Automatic Rating Plate Label Printing",
+    "Factory Automation India",
     "Gurugram Industrial Automation"
   ].join(", "),
   ogImage: "https://aploslogix.com/og-image.png",
@@ -29,6 +31,16 @@ export const defaultSEO = {
     salesEmail: "sales@aploslogix.com",
     sameAs: [
       "https://www.linkedin.com/company/aplos-logix"
+    ],
+    knowsAbout: [
+      "Home Appliance End-of-Line Testing",
+      "White Goods Factory Automation",
+      "Electrical Safety Testing IS 302-1 IEC 60335",
+      "Washing Machine, Refrigerator, AC, Cooler & Fan Testing Rigs",
+      "Appliance Serial Number Traceability",
+      "DigiQA Paperless Quality Management",
+      "Automatic Rating Plate & QR Label Printing",
+      "Live Production & Machine Downtime Monitoring"
     ],
     address: {
       streetAddress: "D-1207, 12th Floor, The Light House Vatika Town Square, Sector-82",
@@ -49,32 +61,25 @@ export const notFoundSEO = {
 
 export const routesSEO = {
   "/": {
-    title: "Aplos Logix | Factory Automation, Quality Testing & Live Production Monitoring",
+    title: "Aplos Logix | Home Appliance Testing, Quality Control & Factory Automation",
     description:
-      "Automate quality testing with SARAL & DigiQA, track live machine output, cut unplanned downtime, monitor energy usage, and replace paper logs.",
+      "Automate home appliance safety & performance testing with SARAL & DigiQA. Track washing machines, refrigerators, ACs, coolers, fans & kitchen appliances by serial number, monitor live production & cut downtime.",
     keywords:
-      "Factory Automation, Live Production Monitoring, DigiQA, Automated Testing Panel, Machine Downtime Tracking, Energy Monitoring, Product Traceability, Automatic Label Printing",
+      "Home Appliance Testing, Home Appliance Quality Automation, White Goods EOL Testing, SARAL Automated Test Panel, Washing Machine Testing Panel, Refrigerator AC Fan Testing Rig, Appliance Serial Traceability, DigiQA Software, Rating Plate Label Printing, BIS IS 302-1 Testing India",
     canonical: "https://aploslogix.com/",
     schemaType: "WebPage",
     extraGraph: [
       {
         "@type": "OfferCatalog",
         "@id": "https://aploslogix.com/#services",
-        name: "Aplos Logix Factory Automation & Quality Solutions",
+        name: "Home Appliance Testing & Factory Automation Solutions",
         itemListElement: [
           {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
-              name: "DigiQA Paperless Quality & Traceability",
-              url: "https://aploslogix.com/digiqa"
-            }
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "SARAL Automated Safety & Performance Testing",
+              name: "Home Appliance Safety & End-of-Line Testing (SARAL Panel)",
+              description: "Automated earth continuity, high-voltage withstand, insulation resistance, leakage current, wattage, and RPM testing for washing machines, refrigerators, ACs, air coolers, fans, and kitchen appliances.",
               url: "https://aploslogix.com/test-rig"
             }
           },
@@ -82,7 +87,16 @@ export const routesSEO = {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
-              name: "Machine Efficiency & Downtime Monitoring",
+              name: "DigiQA Home Appliance Quality & Serial Traceability",
+              description: "Paperless assembly-line quality checklists, serial-number traceability, defect locking, and automatic QR/rating-plate label printing.",
+              url: "https://aploslogix.com/digiqa"
+            }
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Live Appliance Line Production & Downtime Monitoring",
               url: "https://aploslogix.com/solutions#oee"
             }
           },
@@ -98,8 +112,70 @@ export const routesSEO = {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
-              name: "Digital Checklists, Floor Displays & Automatic Label Printing",
-              url: "https://aploslogix.com/solutions#qms"
+              name: "Automatic QR, MRP & Rating-Plate Label Printing",
+              url: "https://aploslogix.com/solutions#label-printing"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://aploslogix.com/#faq",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Which home appliances can be tested with the SARAL automated test panel?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "SARAL test panels automate electrical safety and performance checks (Earth Continuity, High Voltage, Insulation Resistance, Leakage Current, Low-Voltage Start, Wattage, and RPM) for washing machines, refrigerators, air conditioners, air coolers, ceiling fans, kitchen chimneys, mixer grinders, irons, vacuum cleaners, and water heaters per IS 302-1 and IEC 60335."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "How does automatic rating-plate and QR label printing stop faulty home appliances from shipping?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "DigiQA and SARAL lock the barcode and label printer to real-time test results. Only units that pass every required safety and performance check receive their rating-plate, MRP, or QR label automatically — preventing duplicate or unverified dispatch."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Can Aplos Logix work with our older machines and existing factory equipment?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. Our setup connects smoothly to both modern automated lines and older factory machines, energy meters, and test stations without replacing the equipment you already use."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "What happens on the shop floor if our factory internet stops working?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Testing, quality checks, label printing, and machine data collection keep running inside your factory automatically. As soon as your connection returns, everything syncs cleanly."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Can we keep everything inside our factory network instead of the cloud?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. You can run the system inside your factory network for internal IT control, use secure cloud access to monitor multiple plants from anywhere, or combine both."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "Does it connect with safety test panels, barcode scanners, and label printers?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. DigiQA and our SARAL test panels work directly with electrical safety testers, barcode/QR scanners, and industrial label printers so only PASS-verified products get labelled."
+            }
+          },
+          {
+            "@type": "Question",
+            name: "How can we get started or see a live demo for our plant?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Click Book a Live Demo or Request Factory Study to share what you manufacture and what challenges you want to solve. Our team will walk you through a tailored demo."
             }
           }
         ]
@@ -108,11 +184,11 @@ export const routesSEO = {
   },
 
   "/about": {
-    title: "About Us - Practical Factory Automation & Quality Systems | Aplos Logix",
+    title: "About Aplos Logix - Home Appliance Testing & Factory Automation | Gurugram",
     description:
-      "Based in Gurugram, Aplos Logix helps manufacturers automate product testing, replace paper inspection logs, monitor live output, and track every product.",
+      "Based in Gurugram, Aplos Logix helps home appliance and discrete manufacturers automate end-of-line safety testing, replace paper inspection logs, monitor live production, and track every serial number.",
     keywords:
-      "About Aplos Logix, Factory Automation Gurugram, DigiQA Team, Manufacturing Digitization India",
+      "About Aplos Logix, Home Appliance Automation Gurugram, White Goods Testing Partner India, DigiQA Team, Manufacturing Digitization India",
     canonical: "https://aploslogix.com/about",
     schemaType: "AboutPage",
     breadcrumb: [
@@ -122,11 +198,11 @@ export const routesSEO = {
   },
 
   "/solutions": {
-    title: "Factory Solutions - Live Production, Quality, Downtime & Energy | Aplos Logix",
+    title: "Home Appliance & Factory Solutions - Production, Quality, OEE & Labels | Aplos Logix",
     description:
-      "Explore practical factory solutions: live production monitoring, downtime tracking, energy monitoring, paperless quality checklists, label printing & maintenance.",
+      "Explore practical automation for home appliance and discrete plants: live production monitoring, automated safety testing, downtime tracking, energy monitoring, digital quality checks & automatic label printing.",
     keywords:
-      "Production Monitoring, Machine Downtime Tracking, Energy Monitoring, Digital Checklists, Automatic Label Printing, Maintenance Tracking, Floor Alert Displays",
+      "Home Appliance Line Monitoring, Production Monitoring, Machine Downtime Tracking, Energy Monitoring, Digital Quality Checklists, Automatic Rating Plate Label Printing, Floor Alert Displays",
     canonical: "https://aploslogix.com/solutions",
     schemaType: "Service",
     extraGraph: [
@@ -167,20 +243,20 @@ export const routesSEO = {
   },
 
   "/digiqa": {
-    title: "DigiQA - Paperless Quality, Testing & Product Tracking Software | Aplos Logix",
+    title: "DigiQA - Home Appliance Quality Control, Traceability & Label Software | Aplos Logix",
     description:
-      "DigiQA replaces paper quality logs with digital station checks, serial-number product tracking, automatic QR label printing & instant reports.",
+      "DigiQA replaces paper quality logs on home appliance and assembly lines with digital station checks, serial-number traceability, automatic rating-plate & QR label printing, and BIS PDF reports.",
     keywords:
-      "DigiQA, Digital Quality Checks, Serial Number Tracking, Component Traceability, Defect Tracking, Automatic Label Printing, Paperless Factory Quality",
+      "DigiQA, Home Appliance Quality Software, Appliance Serial Number Traceability, White Goods Digital Quality Checks, Automatic Rating Plate Label Printing, BIS Audit Reports, Paperless Factory Quality",
     canonical: "https://aploslogix.com/digiqa",
     schemaType: "SoftwareApplication",
     jsonLdExtra: {
       applicationCategory: "BusinessApplication",
       operatingSystem: "Windows, Web, Plant Network",
       featureList: [
-        "Product & Test Rules Setup",
-        "Paperless Station Quality Records",
-        "Serial Number Search & Component Tracking",
+        "Home Appliance Model & Test Rules Setup",
+        "Paperless Assembly Station Quality Records",
+        "Serial Number Search & Component Traceability",
         "Floor TV Status Boards & WhatsApp Alerts",
         "Automatic QR, Rating Plate & MRP Label Printing",
         "Automated BIS, Excel & PDF Daily Reports"
@@ -189,7 +265,7 @@ export const routesSEO = {
         "@type": "Offer",
         price: "0",
         priceCurrency: "INR",
-        description: "Customized Factory Deployment"
+        description: "Customized Home Appliance & Factory Deployment"
       }
     },
     breadcrumb: [
@@ -200,39 +276,41 @@ export const routesSEO = {
   },
 
   "/test-rig": {
-    title: "SARAL Automated Safety & Performance Testing Panel | Aplos Logix",
+    title: "SARAL Home Appliance Automated Safety & EOL Testing Panel | Aplos Logix",
     description:
-      "Automate electrical safety, load, RPM, and end-of-line quality checks with instant pass/fail locking, saved serial history & ready BIS PDF certificates.",
+      "Automate electrical safety & performance testing for home appliances — washing machines, refrigerators, ACs, air coolers, ceiling fans, chimneys, irons & water heaters. Earth, HV, IR, leakage, wattage & RPM checks per IS 302-1 / IEC 60335.",
     keywords:
-      "Automated Test Panel, SARAL Test Rig, Appliance Safety Testing, Electrical Quality Check, Earth Bond & High Voltage Test, End-of-Line Testing",
+      "Home Appliance Testing Panel, White Goods End of Line Test Rig, SARAL Test Panel, Washing Machine Testing Machine, Refrigerator AC EOL Tester, Ceiling Fan & Mixer Grinder Test Rig, Earth Continuity & High Voltage Test, IS 302-1 IEC 60335 Testing India",
     canonical: "https://aploslogix.com/test-rig",
     schemaType: "Product",
     jsonLdExtra: {
-      category: "Automated Factory Testing Hardware & Software",
+      category: "Home Appliance End-of-Line Automated Testing Panel",
       brand: {
         "@type": "Brand",
         name: "Aplos Logix"
       },
       additionalProperty: [
+        { "@type": "PropertyValue", name: "Appliances Supported", value: "Washing Machines, Refrigerators, Air Conditioners, Air Coolers, Ceiling Fans, Chimneys, Mixer Grinders, Irons, Water Heaters" },
         { "@type": "PropertyValue", name: "High Voltage Check", value: "0 - 5000V AC/DC Automatic Protection" },
         { "@type": "PropertyValue", name: "Earth Continuity Check", value: "Up to 30A AC Precision Test" },
         { "@type": "PropertyValue", name: "Insulation Check", value: "500V / 1000V DC Verification" },
+        { "@type": "PropertyValue", name: "Performance & Load Tests", value: "Wattage, Current, Power Factor, Low-Voltage Start, Vibration & RPM" },
         { "@type": "PropertyValue", name: "Standards Ready", value: "IS 302-1, IEC 60335, IEC 60601-1" }
       ]
     },
     breadcrumb: [
       { name: "Home", item: "https://aploslogix.com/" },
       { name: "Solutions", item: "https://aploslogix.com/solutions" },
-      { name: "Automated Testing", item: "https://aploslogix.com/test-rig" }
+      { name: "Home Appliance Automated Testing", item: "https://aploslogix.com/test-rig" }
     ]
   },
 
   "/industries": {
-    title: "Industries Served - Appliances, EV Battery, Auto & Manufacturing | Aplos Logix",
+    title: "Home Appliances, White Goods, EV Battery & Factory Automation | Aplos Logix",
     description:
-      "Practical factory automation, automated safety testing, and serial tracking for appliances, EV battery manufacturing, automotive parts & assembly plants.",
+      "Automated end-of-line safety testing, serial tracking, and live factory monitoring for home appliances (washing machines, refrigerators, ACs, coolers, fans), EV batteries, and automotive components.",
     keywords:
-      "Appliance Testing Automation, EV Battery Quality Tracking, Automotive Component Traceability, Factory Monitoring India",
+      "Home Appliance Testing Automation, White Goods Quality Control India, Washing Machine Refrigerator AC Line Automation, EV Battery Quality Tracking, Automotive Component Traceability",
     canonical: "https://aploslogix.com/industries",
     schemaType: "Service",
     breadcrumb: [
@@ -242,11 +320,11 @@ export const routesSEO = {
   },
 
   "/technology": {
-    title: "How It Works - Reliable Factory Integration & Data Safety | Aplos Logix",
+    title: "How It Works - Appliance Line Integration & Offline Reliability | Aplos Logix",
     description:
-      "See how Aplos Logix connects with existing factory machines, keeps testing running offline during internet cuts, and protects plant records.",
+      "See how Aplos Logix connects with existing assembly machines, home appliance test rigs, barcode scanners & label printers — and keeps production running offline during internet cuts.",
     keywords:
-      "How Factory Automation Works, Machine Connection, Offline Factory Reliability, Plant Network & Cloud Deployment, ERP Sync",
+      "How Factory Automation Works, Home Appliance Test Rig Integration, Offline Factory Reliability, Plant Network & Cloud Deployment, ERP Sync",
     canonical: "https://aploslogix.com/technology",
     schemaType: "WebPage",
     breadcrumb: [
@@ -256,11 +334,11 @@ export const routesSEO = {
   },
 
   "/case-studies": {
-    title: "Customer Case Studies - Real Factory Solutions | Aplos Logix",
+    title: "White Goods & Manufacturing Case Studies - Real Factory Results | Aplos Logix",
     description:
-      "See how factories solved scattered test records, improved product tracking, printed error-free QR label batches, and removed manual daily reporting.",
+      "See how white goods, home appliance, and component factories automated safety testing, solved serial tracking, printed error-free QR label batches, and removed manual daily reporting.",
     keywords:
-      "Factory Case Studies, Quality Tracking Story, QR Label Printing Workflow, Paperless Inspection Case Study",
+      "White Goods Case Study, Home Appliance Quality Automation Story, QR Label Printing Workflow, Paperless Inspection Case Study India",
     canonical: "https://aploslogix.com/case-studies",
     schemaType: "CollectionPage",
     breadcrumb: [
@@ -270,11 +348,11 @@ export const routesSEO = {
   },
 
   "/contact": {
-    title: "Contact Us & Book a Live Factory Demo | Aplos Logix",
+    title: "Book a Home Appliance Testing & Factory Automation Demo | Aplos Logix",
     description:
-      "Contact Aplos Logix in Gurugram to book a live demo of DigiQA and automated test panels, schedule a factory study, or reach our support team.",
+      "Contact Aplos Logix in Gurugram to book a live demo of SARAL home appliance test panels and DigiQA software, schedule a factory study, or reach our engineering team.",
     keywords:
-      "Contact Aplos Logix, Book Factory Demo, Gurugram Automation Office, Factory Visit Study, Support Team",
+      "Book Home Appliance Test Rig Demo, Contact Aplos Logix, Gurugram Automation Office, White Goods Factory Visit Study",
     canonical: "https://aploslogix.com/contact",
     schemaType: "ContactPage",
     breadcrumb: [

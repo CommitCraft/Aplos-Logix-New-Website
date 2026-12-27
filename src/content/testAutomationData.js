@@ -25,9 +25,9 @@ export const testAutomationData = {
      INTRO
   ========================================================= */
   eyebrow: "SARAL Automated Testing",
-  title: "Automatic Safety & Performance Test Panel",
+  title: "Home Appliance Safety & Performance Test Panel",
   description:
-    "An automated factory testing system designed to run electrical safety and performance checks, save digital test records automatically, lock faulty items from moving forward, and print labels only when units pass.",
+    "An automated end-of-line testing panel built for home appliances and white goods — running electrical safety (Earth, HV, IR, Leakage) and performance checks for washing machines, refrigerators, ACs, coolers, fans & kitchen appliances per IS 302-1 / IEC 60335, locking faulty units and printing labels automatically.",
 
   /* =========================================================
      BENEFITS

@@ -54,13 +54,15 @@ export default function SEO({ title, description, keywords, canonical, robots, s
     setMetaTag("property", "og:type", "website");
     setMetaTag("property", "og:site_name", defaultSEO.siteName);
     setMetaTag("property", "og:image", defaultSEO.ogImage);
-    setMetaTag("property", "og:locale", "en_US");
+    setMetaTag("property", "og:image:alt", `${seoTitle} — Aplos Logix`);
+    setMetaTag("property", "og:locale", "en_IN");
 
     setMetaTag("name", "twitter:card", "summary_large_image");
     setMetaTag("name", "twitter:site", defaultSEO.twitterHandle);
     setMetaTag("name", "twitter:title", seoTitle);
     setMetaTag("name", "twitter:description", seoDescription);
     setMetaTag("name", "twitter:image", defaultSEO.ogImage);
+    setMetaTag("name", "twitter:image:alt", `${seoTitle} — Aplos Logix`);
 
     setLinkTag("canonical", seoCanonical);
 
@@ -86,6 +88,7 @@ export default function SEO({ title, description, keywords, canonical, robots, s
           height: 512
         },
         sameAs: defaultSEO.company.sameAs,
+        knowsAbout: defaultSEO.company.knowsAbout,
         contactPoint: [
           {
             "@type": "ContactPoint",

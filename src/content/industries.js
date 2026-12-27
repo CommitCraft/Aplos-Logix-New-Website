@@ -27,7 +27,7 @@ export const industriesHero = {
 export const industryCards = [
   {
     title: "White Goods & Home Appliances",
-    text: "Automated safety testing, load validation, label printing, and live line monitoring for appliance manufacturing.",
+    text: "Automated safety testing, load & RPM validation, rating-plate label printing, and live line monitoring for washing machines, refrigerators, ACs, air coolers, fans, chimneys & kitchen appliances.",
     image:
       "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1000&q=85",
   },

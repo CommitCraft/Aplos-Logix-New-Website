@@ -204,11 +204,11 @@ export const industryUseCases = [
     image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=85",
   },
   {
-    industry: "White Goods & Appliances",
+    industry: "White Goods & Home Appliances",
     icon: Zap,
     color: "blue",
     description:
-      "Automated end-of-line safety testing, label printing, and full product tracking for appliance lines.",
+      "Automated end-of-line safety testing, load checks, rating-plate printing, and serial tracking for washing machines, refrigerators, ACs, coolers, fans & kitchen appliances.",
     metrics: ["99.2% First Pass Yield", "40% Faster Testing", "100% Tracked"],
     image: "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=900&q=85",
   },
@@ -385,9 +385,19 @@ export const implementationSteps = [
 ];
 
 /* ──────────────────────────────────────────
-   PRE-SALES FAQ — 5 Common Buyer Questions
+   PRE-SALES FAQ — 7 Common Buyer Questions
 ────────────────────────────────────────── */
 export const homeFaqs = [
+  {
+    question: "Which home appliances can be tested with the SARAL automated test panel?",
+    answer:
+      "SARAL test panels automate electrical safety and performance checks (Earth Continuity, High Voltage, Insulation Resistance, Leakage Current, Low-Voltage Start, Wattage, and RPM) for washing machines, refrigerators, air conditioners, air coolers, ceiling fans, kitchen chimneys, mixer grinders, irons, vacuum cleaners, and water heaters per IS 302-1 and IEC 60335.",
+  },
+  {
+    question: "How does automatic rating-plate and QR label printing stop faulty home appliances from shipping?",
+    answer:
+      "DigiQA and SARAL lock the barcode and label printer to real-time test results. Only units that pass every required safety and performance check receive their rating-plate, MRP, or QR label automatically — preventing duplicate or unverified dispatch.",
+  },
   {
     question: "Can Aplos Logix work with our older machines and existing factory equipment?",
     answer:

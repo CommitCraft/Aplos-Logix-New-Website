@@ -548,14 +548,14 @@ export default function Home() {
               </span>
 
               <h2 className="mt-5 text-3xl font-black tracking-tight text-[#04264c] sm:text-4xl xl:text-[2.75rem] leading-[1.12]">
-                Automated Product Testing <br className="hidden sm:block" />
+                Home Appliance Testing <br className="hidden sm:block" />
                 <span className="bg-gradient-to-r from-orange-600 to-amber-600 bg-clip-text text-transparent">
                   &amp; Safety Inspection Panel
                 </span>
               </h2>
 
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-slate-700 font-medium">
-                Automate product safety and performance checks before dispatch. Reduce human error, block faulty items automatically, generate ready reports, and send instant WhatsApp alerts.
+                Automate end-of-line safety and performance testing for washing machines, refrigerators, air conditioners, coolers, ceiling fans, and kitchen appliances — with automatic fault locking, BIS PDF reports, and WhatsApp alerts.
               </p>
 
               <div className="mt-6 grid grid-cols-2 gap-3 text-xs">
@@ -608,7 +608,7 @@ export default function Home() {
               <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-cyan-400/25 bg-[#02152b] shadow-lg">
                 <img
                   src={saralTestSceneImg}
-                  alt="Appliance under automated testing connected to the SARAL Test Panel"
+                  alt="Washing machine home appliance undergoing automated electrical safety and end-of-line performance testing connected to the SARAL Test Panel"
                   loading="lazy"
                   decoding="async"
                   className="h-full w-full object-cover object-center"
